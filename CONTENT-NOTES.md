@@ -135,3 +135,44 @@ Amendments applied from the client's annotated screenshots.
    real. **If the client actually has premises in any of the other five, tell me and I will rewrite that
    page.** Publika in particular was a fabricated branch in the original AI mockup and was removed then;
    it has not been reinstated as one.
+
+
+---
+
+## Client edit list, round 4 — 23 Oct 2026 (WEBSITE EDIT LIST .docx + Drive assets)
+
+### Facts the client CORRECTED (their list overrides what was on the site)
+
+| Was on the site | Now | Note |
+|---|---|---|
+| Up to **5 years** warranty | Up to **3 years** warranty | The client's list says 3. The original AI mockup also said 3; I had "corrected" it to 5 from their live site in September. 3 is right. Water damage carries a separate 90-day warranty. |
+| **Three branches**: PJ + two in Kuantan | **Two service centres**: YKL Mac Fix (PJ) and KL Mac Solutions (Publika) | "REMOVE BRANCHES KUANTAN ADD ON PUBLIKA". Every Kuantan address, phone and reference is gone from all 24 pages. |
+| "No fix, no charge" removed as a competitor's claim | **Restored** | In September I pulled it because kissmymac used it. The client's own list asks for "FREE DIAGNOSE, NO FIX NO CHARGE", so it is theirs to make. |
+| YKL **One Hour Service** Trading | YKL **Mac Fix** Trading | |
+| Team roles (my assumption) | Shahid, Chris, Ah Wei = Senior technician; Huang, Terence = Board level specialist; Ah Hong, Han = Mac technician | Confirmed by the client. New portraits supplied for Shahid and Ah Wei. |
+| Google reviews link = a search URL | https://g.page/r/CRu31clAADLHEBM/review | |
+| 3 social platforms, no Facebook | 5: Facebook, Instagram, TikTok, YouTube, Threads, all `@yklmacfix` | Facebook exists after all; their live site just does not link it. |
+
+Publika is **KL Mac Solutions** — separate name, phone (+60 12-755 5416), email
+(yklmacsolutions@gmail.com), socials (`klmacsolutions3` / `klmacsolutions`) and hours
+(Mon-Sun 11:00am-7:00pm). The client's own service copy presents both as "our service centres",
+so the site shows them as two service centres and gives the Publika one its own contact block
+under its own name. **Confirm with the client that this is how they want it framed** — the
+alternative is to present KL Mac Solutions as a sister company rather than a second branch.
+
+### CLAIMS IN THE CLIENT'S COPY THAT NEED THEIR SIGN-OFF BEFORE THEY GO LIVE
+
+The supplied iPhone copy states: **"Most repairs can be completed on the same day using Apple
+Genuine Parts"** and **"As an Apple Independent Repair Provider (IRP), your device warranty
+remains protected."** The MacBook Touch ID copy says Touch ID parts "may need to be obtained
+through Apple-authorized service channels and performed by a qualified repair provider such as
+YKL MAC FIX."
+
+Apple IRP status and "Apple Genuine Parts" are regulated claims with a real legal exposure if
+they are not accurate. The wording came from the client in writing, so it is theirs to make, but
+**get it confirmed in writing before this text is published.** It is not yet on the site.
+
+### Still unanswered from round 2
+- Instagram and YouTube follower counts. TikTok's 12.1K is the only verified number; the other
+  four platforms show the handle.
+- "1,000+ Apple devices repaired" is the client's own figure, not independently verified.

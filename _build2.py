@@ -19,7 +19,7 @@ def aside_block():
         <ul>
           <li><b>Free</b><span>diagnostics and quote</span></li>
           <li><b>In-house</b><span>repaired at our own bench</span></li>
-          <li><b>Up to 5 years</b><span>warranty on selected repairs</span></li>
+          <li><b>Up to 3 years</b><span>warranty on selected repairs</span></li>
           <li><b>Tested</b><span>full function check before collection</span></li>
         </ul>
       </div>
@@ -92,9 +92,9 @@ detail('mac-screen-repair.html',
 <h2>How long it takes</h2>
 <p>Most MacBook screen replacements are finished the same day, often while you wait, because we keep common panels in stock. iMac panels and less common models may take an extra working day. You get the timeline with your quote.</p>
 <h2>After the repair</h2>
-<p>We run a full function test: brightness across the range, True Tone where the model supports it, camera, Wi-Fi and hinge tension. Selected screen repairs carry up to 5 years warranty, stated on your invoice.</p>""",
- 'Mac &amp; iPad Screen Replacement in PJ and Kuantan | YKL Mac Fix',
- 'Cracked, flickering or dark MacBook, iMac and iPad screens replaced. Same-day on most models, free diagnostics, up to 5 years warranty.',
+<p>We run a full function test: brightness across the range, True Tone where the model supports it, camera, Wi-Fi and hinge tension.</p>""",
+ 'Mac &amp; iPad Screen Replacement in PJ and Publika | YKL Mac Fix',
+ 'Cracked, flickering or dark MacBook, iMac and iPad screens replaced. Same-day on most models, free diagnostics, up to 3 years warranty.',
  faq=[('Will the replacement screen look the same?','Yes. We fit original-grade panels and check brightness and colour against the model spec before you collect. On models with True Tone we verify it still works.'),
       ('My glass is fine but there are lines. Is that the panel?','Sometimes. Lines can also come from the display cable or the graphics side of the logic board. The free diagnosis tells us which, so you are not paying for a panel you did not need.'),
       ('Can you replace just the glass on an iPad?','Often yes. If the LCD underneath is undamaged we replace the glass and digitiser only, which costs less. We confirm after testing.')])
@@ -121,8 +121,8 @@ detail('mac-battery-replacement.html',
 </ul>
 <h2>Turnaround</h2>
 <p>Most MacBook Air and MacBook Pro batteries are replaced the same day. Older models where the pack is glued into the top case take longer, because the old adhesive has to come out cleanly. Either way you get a timeline with the quote.</p>""",
- 'MacBook Battery Replacement in PJ and Kuantan | YKL Mac Fix',
- 'Swollen or worn MacBook batteries replaced the same day. Free diagnostics, tested cells, up to 5 years warranty on selected repairs.',
+ 'MacBook Battery Replacement in PJ and Publika | YKL Mac Fix',
+ 'Swollen or worn MacBook batteries replaced the same day. Free diagnostics, tested cells, up to 3 years warranty on selected repairs.',
  faq=[('How do I know if my battery is swollen?','The trackpad stops clicking properly, the Mac rocks on a flat table, or you can see a gap between the bottom case and the frame. Any of those means stop charging it and bring it in.'),
       ('Will I lose my data?','No. A battery replacement does not touch your storage. We still recommend a backup before any repair, as a general habit.'),
       ('Can you replace an iPad or iPhone battery too?','Yes. Both use glued packs, so they take longer than a MacBook, but the process and the free diagnosis are the same.')])
@@ -149,13 +149,13 @@ detail('mac-logicboard-repair.html',
 <h2>Be honest about what happened</h2>
 <p>Liquid, a bad charger, a power surge, a drop. Whatever it was, tell us. It narrows the search enormously, which means a faster diagnosis and a lower bill. Nobody here is going to judge a spilled coffee.</p>
 <h2>How long it takes</h2>
-<p>Board work is the one job we will not rush. Expect two to three working days for most cases, longer if a component has to come in. The device is tested under load afterwards, not just powered on once, because an intermittent fault that reappears a week later helps nobody.</p>
+<p>Board work is the one job we will not rush. Expect one to three working days for most cases, longer if a component has to come in. The device is tested under load afterwards, not just powered on once, because an intermittent fault that reappears a week later helps nobody.</p>
 <h2>When it is not worth it</h2>
 <p>Sometimes it is not. If the damage is spread across the board, or the cost of repair approaches the value of the machine, we will tell you that plainly at the quote stage. The diagnosis is still free.</p>""",
  'Mac Logic Board Repair &amp; Micro-Soldering | YKL Mac Fix',
- 'Board-level Mac repair in Petaling Jaya and Kuantan. Micro-soldering, BGA reballing and liquid damage recovery. Free diagnostics before any quote.',
+ 'Board-level Mac repair in Petaling Jaya and Publika. Micro-soldering, BGA reballing and liquid damage recovery. Free diagnostics before any quote.',
  faq=[('Another shop said the board cannot be repaired. Can you check?','Yes, and it costs nothing to look. Board-level repair is a different skill set from part swapping, so a board written off elsewhere is often repairable here.'),
-      ('How long does board repair take?','Usually two to three working days. Fault tracing takes time, and we test under load afterwards rather than just powering the machine on once.'),
+      ('How long does board repair take?','Usually one to three working days. Fault tracing takes time, and we test under load afterwards rather than just powering the machine on once.'),
       ('Is my data safe during board repair?','Your storage is a separate component and is not touched by the board work itself. On Macs with soldered storage we take extra care, and we will tell you up front if a fault puts data at risk.')])
 
 # ---------------------------------------------------------------- water
@@ -181,7 +181,7 @@ detail('mac-water-damage-repair.html',
 <p>Liquid damage is the one repair where no honest shop guarantees the outcome in advance. What we can promise is a free, thorough diagnosis and a straight answer. If the board is recoverable we will quote it. If it is not, we will say so, and we will still try to get your data off the storage.</p>
 <h2>Sugar is worse than water</h2>
 <p>Coffee, soft drinks and sweetened tea leave a conductive residue that keeps bridging contacts long after the liquid has dried. If that is what went in, treat it as urgent even if the machine still seems fine.</p>""",
- 'MacBook Water Damage Repair in PJ and Kuantan | YKL Mac Fix',
+ 'MacBook Water Damage Repair in PJ and Publika | YKL Mac Fix',
  'Spilled on your Mac or iPad? Ultrasonic cleaning, corrosion treatment and board-level recovery. Free diagnostics and honest answers.',
  faq=[('It still works. Do I need to bring it in?','Yes, ideally today. Corrosion continues after the liquid dries, so machines that survive the spill often fail days or weeks later. Cleaning it now is far cheaper than board repair later.'),
       ('Should I put it in rice?','No. Rice only touches surface moisture and leaves dust in the ports. Power the device off, stop charging it, and bring it to us.'),

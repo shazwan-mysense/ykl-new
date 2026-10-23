@@ -32,8 +32,8 @@ detail('mac-keyboard-trackpad-repair.html',
 <p>A keyboard that started misbehaving after a spill is a liquid damage job, not a keyboard job. The keys are simply the first thing you notice. Bring it in quickly and read <a href="mac-water-damage-repair.html">what we do with a liquid-damaged Mac</a>, because the board underneath keeps corroding while the machine sits.</p>
 <h2>How long it takes</h2>
 <p>Single keys and trackpads are usually same-day. A full top-case replacement depends on the model and whether the part is in stock, and you get that timeline with the quote.</p>""",
- 'MacBook Keyboard &amp; Trackpad Repair in PJ and Kuantan | YKL Mac Fix',
- 'Sticky keys, repeating characters, dead rows and trackpads that will not click. Free diagnostics, most jobs same-day, up to 5 years warranty.',
+ 'MacBook Keyboard &amp; Trackpad Repair in PJ and Publika | YKL Mac Fix',
+ 'Sticky keys, repeating characters, dead rows and trackpads that will not click. Free diagnostics, most jobs same-day, up to 3 years warranty.',
  faq=[('My trackpad will not click. Is that the trackpad?','Usually not. On most MacBooks the battery sits under the trackpad, and a swollen battery presses on it until it cannot click. We check the battery first, and that is often the whole repair.'),
       ('Can you replace just one key?','Where the mechanism under the key is intact, yes. If the mechanism itself has failed, the key is part of the top case and that is a larger job. The free diagnosis tells us which.'),
       ('My keyboard went strange after a spill. Is that a keyboard repair?','No, treat it as liquid damage. The keys are just what you noticed first. Bring it in the same day if you can, because the board keeps corroding.')])
@@ -60,7 +60,7 @@ detail('mac-ssd-ram-upgrade.html',
 <p>We clone the existing drive across, so you get the same desktop, the same apps and the same files. Back up first anyway if the machine still boots. If it does not boot, tell us at drop-off that the data matters and we will treat recovery as the priority.</p>
 <h2>How long it takes</h2>
 <p>Most upgrades are done within a working day. The variable is the migration: a nearly-full 2TB drive takes considerably longer to copy than a half-empty 256GB one, and we would rather it copied properly than quickly.</p>""",
- 'Mac SSD &amp; RAM Upgrades in PJ and Kuantan | YKL Mac Fix',
+ 'Mac SSD &amp; RAM Upgrades in PJ and Publika | YKL Mac Fix',
  'Storage and memory upgrades for MacBook, iMac and Mac mini, with full data migration. Free diagnostics before you spend anything.',
  faq=[('Can every Mac be upgraded?','No. Newer Macs have storage and memory soldered to the logic board and cannot be changed. We check your exact model during the free diagnosis and tell you before you commit to anything.'),
       ('Will I lose my files?','No. We clone your existing drive across so the machine comes back as you left it. Back up first as a habit, and tell us if the data is the priority.'),
@@ -87,7 +87,7 @@ detail('mac-speaker-audio-repair.html',
 <h2>Before you book</h2>
 <p>Try another audio source and check the output device in System Settings first. Software accounts for a fair share of the audio faults people bring in, and if that is all it is we will tell you and send you home without a bill.</p>""",
  'Mac Speaker, Microphone &amp; Audio Repair | YKL Mac Fix',
- 'Crackling, muted or one-sided Mac speakers, failed microphones and headphone jack faults. Free diagnostics in Petaling Jaya and Kuantan.',
+ 'Crackling, muted or one-sided Mac speakers, failed microphones and headphone jack faults. Free diagnostics in Petaling Jaya and Publika.',
  faq=[('One speaker stopped working. Do both need replacing?','Not necessarily. We test each channel and replace what has actually failed. On some models the pair is a single assembly, and we will tell you if yours is one of them.'),
       ('My Mac thinks headphones are plugged in.','The switch inside the jack has failed or something is holding it open. It is a small repair, usually same-day.'),
       ('Could this be a software problem?','Often, yes. Check your output device in System Settings first. If that is all it is, we will say so and there is nothing to pay.')])
@@ -141,7 +141,7 @@ detail('ipad-iphone-repair.html',
 <p>Some components on an iPhone are paired to the specific device at the factory. Where a repair affects one of those we will explain exactly what will and will not still work before you agree to anything, rather than after you collect it. That conversation happens at the quote, every time.</p>
 <h2>Back up first</h2>
 <p>If the device still powers on, back it up before you bring it in. Screen and battery work does not touch your data, but a backup costs you nothing and removes the only real risk in the whole process.</p>""",
- 'iPad &amp; iPhone Repair in Petaling Jaya and Kuantan | YKL Mac Fix',
+ 'iPad &amp; iPhone Repair in Petaling Jaya and Publika | YKL Mac Fix',
  'Screens, batteries, charging ports, speakers and board-level repair for iPad and iPhone. Free diagnostics, most jobs same-day.',
  faq=[('Can you replace just the glass on my iPad?','Often yes. If the LCD underneath is undamaged we replace the glass and digitiser only, which costs less. The free diagnosis confirms it.'),
       ('Will Face ID still work after a screen repair?','Some components are paired to the device at the factory. We explain exactly what will and will not still work before you agree to the repair, not after.'),
@@ -150,7 +150,7 @@ detail('ipad-iphone-repair.html',
 print('five service pages written')
 
 # ---------------------------------------------------------------- area landing pages
-# NOTE: YKL has three branches (Petaling Jaya HQ + two in Kuantan). The other five
+# NOTE: YKL has two service centres (Petaling Jaya HQ + KL Mac Solutions at Publika). The other
 # areas below are SERVICE AREAS reached from the PJ workshop, not shopfronts, and the
 # copy must never imply otherwise. See CONTENT-NOTES.md.
 SERVICE_LINKS = [
@@ -176,8 +176,8 @@ AREAS = [
          geo='We cover the whole of Kuala Lumpur from our workshop in Section 14, Petaling Jaya, which is minutes from the city boundary.',
          branch=False),
     dict(art='ykl-work-5.jpg', slug='publika', name='Publika', where='Solaris Dutamas, Kuala Lumpur',
-         geo='Publika sits in Solaris Dutamas next to Mont Kiara. Our workshop is in Section 14, Petaling Jaya, an easy drive across.',
-         branch=False),
+         geo='Our KL Mac Solutions service centre is here, at B2-1-1, 1 Jalan Dutamas, 50480 Kuala Lumpur. Walk in during opening hours, Monday to Sunday, 11:00am to 7:00pm.',
+         branch=True),
     dict(art='ykl-work-2.jpg', slug='ampang', name='Ampang', where='Kuala Lumpur',
          geo='Ampang is east of the city centre. It is the far side of the Klang Valley from our Section 14 workshop, which is exactly what the free pickup is for.',
          branch=False),
@@ -186,7 +186,7 @@ AREAS = [
 def location(a):
     name, slug, where, geo = a['name'], a['slug'], a['where'], a['geo']
     fname = f'apple-repair-{slug}.html'
-    lead = (f'Free diagnostics, a quote before anything is opened, and up to 5 years warranty. '
+    lead = (f'Free diagnostics, a quote before anything is opened, and up to 3 years warranty. '
             f'Mac, iPad and iPhone repair for {name} and the rest of the Klang Valley.')
     b = phero(f'{name}', f'Apple repair in {name}', lead,
               art=a['art'], script='free pickup,<br>free diagnosis')
@@ -226,10 +226,11 @@ def location(a):
         <li>Free diagnostics on every device, walk-in or collected</li>
         <li>A written quote before anything is opened</li>
         <li>Same-day service on most screen and battery jobs</li>
-        <li>Up to 5 years warranty on selected repairs and upgrades</li>
+        <li>Up to 3 years warranty on selected repairs and upgrades</li>
         <li>Free pickup across the Klang Valley on jobs above RM500</li>
         <li>Interest-free instalments with SPay Later</li>
         <li>1,190+ Google reviews, rated Excellent</li>
+        <li>No fix, no charge</li>
       </ul>
     </div>
     {aside_block()}
@@ -252,7 +253,7 @@ def location(a):
       <div class="faq-i"><button class="faq-q">Do you collect from {name}?{PLUS}</button><div class="faq-a"><p>Yes. Pickup is free across the Klang Valley on jobs above RM500. Send us a photo of the problem on WhatsApp with your location and we will arrange a time.</p></div></div>
       <div class="faq-i"><button class="faq-q">How much does a diagnosis cost?{PLUS}</button><div class="faq-a"><p>Nothing. We test the device, find the actual fault and give you a price. Nothing is opened until you approve the quote.</p></div></div>
       <div class="faq-i"><button class="faq-q">Can you do a MacBook Pro battery replacement the same day?{PLUS}</button><div class="faq-a"><p>Most MacBook Air and MacBook Pro batteries are replaced the same day. Older models where the pack is glued into the top case take longer, and you get the timeline with your quote.</p></div></div>
-      <div class="faq-i"><button class="faq-q">Is macbook repair in Malaysia covered by a warranty here?{PLUS}</button><div class="faq-a"><p>Selected repairs and upgrades carry up to 5 years of warranty on the work and the parts we fitted. The exact term for your job is stated on your invoice.</p></div></div>
+      <div class="faq-i"><button class="faq-q">Is macbook repair in Malaysia covered by a warranty here?{PLUS}</button><div class="faq-a"><p>Selected repairs and upgrades carry up to 3 years of warranty on the work and the parts we fitted. The exact term for your job is stated on your invoice.</p></div></div>
       <div class="faq-i"><button class="faq-q">Another shop said my Mac cannot be repaired. Can you check?{PLUS}</button><div class="faq-a"><p>Yes, and it costs nothing to look. Board-level repair is a different skill set from swapping parts, so a board written off elsewhere is often repairable here.</p></div></div>
     </div>
   </div>

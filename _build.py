@@ -126,7 +126,7 @@ CTA = '''<!-- CTA -->
     <div class="cta rv">
       <div>
         <h2 class="h2">Send us a photo. <span class="acc">Get a price today.</span></h2>
-        <p>Free diagnostics at all three branches. Tell us the symptom and we will tell you what it takes to fix it.</p>
+        <p>Free diagnosis at both service centres, and no fix means no charge. Tell us the symptom and we will tell you what it takes to fix it.</p>
       </div>
       <div class="cta-btns">
         <a class="btn btn--wa" href="''' + WA + '''" target="_blank" rel="noopener">WhatsApp us</a>
@@ -166,7 +166,7 @@ SERVICES = [
 ]
 
 body = phero('Mac Repair', 'Every Apple repair, under one roof',
-  'Screens, batteries, boards and spills. Diagnosed free at our own bench, quoted before anything is opened, and covered by up to 5 years warranty.',
+  'Screens, batteries, boards and spills. Diagnosed free at our own bench, quoted before anything is opened, and covered by up to 3 years warranty.',
   art='ykl-work-6.jpg', script='we open it,<br>we own it')
 body += f'''
 <section class="sec sec--airy sec--band">
@@ -191,7 +191,7 @@ body += f'''
 
 {PROCESS}'''
 write('services.html', 'Mac Repair Services | YKL Mac Fix',
-      'Screen, battery, logic board, water damage, keyboard, SSD and RAM repairs for Mac, iPad and iPhone in Petaling Jaya and Kuantan.', body)
+      'Screen, battery, logic board, water damage, keyboard, SSD and RAM repairs for Mac, iPad and iPhone in Petaling Jaya and Publika.', body)
 
 # ============================================================ DEVICES
 DEVICES = [
@@ -251,17 +251,17 @@ body += f'''
 </section>
 '''
 write('devices.html', 'Apple Devices We Repair | YKL Mac Fix',
-      'MacBook Air, MacBook Pro, iMac, Mac mini, iPad and iPhone repair in Petaling Jaya and Kuantan. Free diagnostics, up to 5 years warranty.', body)
+      'MacBook Air, MacBook Pro, iMac, Mac mini, iPad and iPhone repair in Petaling Jaya and Publika. Free diagnostics, up to 3 years warranty.', body)
 
 # ============================================================ ABOUT
 TEAM = [
+ ('ykl-team-shahid.jpg','Shahid','Senior technician'),
  ('ykl-team-chris.jpg','Chris','Senior technician'),
- ('ykl-team-shahid.jpg','Shahid','Board-level specialist'),
- ('ykl-team-huang.jpg','Huang','Mac technician'),
- ('ykl-team-ah-wei.jpg','Ah Wei','Mac technician'),
- ('ykl-team-terence.jpg','Terence','Diagnostics'),
- ('ykl-team-ah-hong.jpg','Ah Hong','Workshop lead'),
- ('ykl-team-han.jpg','Han','Front of house'),
+ ('ykl-team-ah-wei.jpg','Ah Wei','Senior technician'),
+ ('ykl-team-huang.jpg','Huang','Board level specialist'),
+ ('ykl-team-terence.jpg','Terence','Board level specialist'),
+ ('ykl-team-ah-hong.jpg','Ah Hong','Mac technician'),
+ ('ykl-team-han.jpg','Han','Mac technician'),
 ]
 team_html = '<div class="team-grid reveal-group">'
 for i,(img,name,role) in enumerate(TEAM):
@@ -277,16 +277,16 @@ STORES = [
 ]
 
 body = phero('About Us', 'Mac specialists, not a general phone shop',
-  'Three branches, one bench standard. We diagnose free, quote before we open anything, and back selected repairs with up to 5 years warranty.',
-  art='ykl-work-8.jpg', script='three branches,<br>one standard')
+  'Two service centres, one bench standard. We diagnose free, quote before we open anything, and back selected repairs with up to 3 years warranty.',
+  art='ykl-work-8.jpg', script='two service centres,<br>one standard')
 body += f'''
 <section class="sec sec--band">
   <div class="wrap">
     <div class="statrow reveal-group" id="stats">
-      <div class="statrow-i rv"><span class="statrow-n n" data-count="1190" data-suffix="+">0</span><b>Google reviews</b><small>Rated Excellent across all three branches</small></div>
+      <div class="statrow-i rv"><span class="statrow-n n" data-count="1190" data-suffix="+">0</span><b>Google reviews</b><small>Rated Excellent across both service centres</small></div>
       <div class="statrow-i rv"><span class="statrow-n n" data-count="1000" data-suffix="+">0</span><b>Apple devices repaired</b><small>And counting, at our own bench</small></div>
-      <div class="statrow-i rv"><span class="statrow-n n" data-count="3" data-suffix="">0</span><b>Branches in Malaysia</b><small>Petaling Jaya and two in Kuantan</small></div>
-      <div class="statrow-i rv"><span class="statrow-n n" data-count="5" data-suffix="">0</span><b>Years of warranty, up to</b><small>On selected repairs and upgrades</small></div>
+      <div class="statrow-i rv"><span class="statrow-n n" data-count="2" data-suffix="">0</span><b>Service centres</b><small>Petaling Jaya and Publika, Kuala Lumpur</small></div>
+      <div class="statrow-i rv"><span class="statrow-n n" data-count="3" data-suffix="">0</span><b>Years of warranty, up to</b><small>On selected repairs and upgrades</small></div>
     </div>
   </div>
 </section>
@@ -296,13 +296,13 @@ body += f'''
     <div class="split-media rv"><img src="assets/img/ykl-work-2.jpg" alt="YKL Mac Fix technician at the repair bench" loading="lazy"></div>
     <div class="split-copy">
       <p class="script rv" style="font-size:24px;color:var(--blue)">who we are</p>
-      <h2 class="h2 mask"><span>YKL One Hour Service Trading</span></h2>
-      <p class="rv" style="--d:.1s">YKL Mac Fix started as a walk-in repair counter and grew into three branches across Petaling Jaya and Kuantan. We chose to specialise. Everything on our bench is an Apple device, which means our technicians see the same faults often enough to recognise them quickly.</p>
+      <h2 class="h2 mask"><span>YKL Mac Fix Trading</span></h2>
+      <p class="rv" style="--d:.1s">YKL Mac Fix started as a walk-in repair counter and grew into two service centres, in Petaling Jaya and at Publika in Kuala Lumpur. We chose to specialise. Everything on our bench is an Apple device, which means our technicians see the same faults often enough to recognise them quickly.</p>
       <p class="rv" style="--d:.14s">That is also why we can repair at board level instead of reselling you a machine. More than 1,190 Google reviews and a million views on TikTok come from people watching us do exactly that.</p>
       <ul class="ticks rv" style="--d:.2s">
         <li>Free diagnostics on every device, walk-in or sent to us</li>
         <li>A written quote before anything is opened</li>
-        <li>Up to 5 years warranty on selected repairs and upgrades</li>
+        <li>Up to 3 years warranty on selected repairs and upgrades</li>
         <li>Interest-free instalments with SPay Later</li>
       </ul>
     </div>
@@ -325,25 +325,26 @@ body += f'''
 
 {PROCESS}'''
 write('about.html', 'About YKL Mac Fix | Apple Repair Specialists in Malaysia',
-      'YKL One Hour Service Trading, trading as YKL Mac Fix. Three branches, board-level Apple repair, free diagnostics and up to 5 years warranty.', body)
+      'YKL Mac Fix Trading, trading as YKL Mac Fix. Two service centres, board-level Apple repair, free diagnostics and up to 3 years warranty.', body)
 
 # ============================================================ CONTACT
 BRANCHES = [
- ('pj','Petaling Jaya (HQ)','ykl-store-3.jpg','No 16, 3rd &amp; 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya, Selangor',
-  'Mon&ndash;Fri 10:30am&ndash;7:30pm &middot; Sat&ndash;Sun 10:30am&ndash;6:00pm','+60 3-7495 9092','+60374959092','60374959092'),
- ('pandan-damai','Kuantan @ Pandan Damai','ykl-store-2.jpg','No A3, Jalan Pandan Damai 2/2, Perumahan Pandan Damai, 25150 Kuantan, Pahang',
-  'Mon&ndash;Sat 11:00am&ndash;9:00pm','+60 19-987 3386','+60199873386','60199873386'),
- ('kuantan-parade','Kuantan Parade','ykl-store-5.jpg','Lot F22, 1st Floor, Kuantan Parade, Jalan Haji Abdul Rahman, 25000 Kuantan, Pahang',
-  'Mon&ndash;Sat 11:00am&ndash;9:00pm','+60 11-2625 6581','+601126256581','601126256581'),
+ ('pj','YKL Mac Fix &mdash; Petaling Jaya (HQ)','ykl-store-3.jpg','No 16, 3rd &amp; 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya, Selangor',
+  'Mon&ndash;Fri 10:30am&ndash;7:30pm &middot; Sat&ndash;Sun 10:30am&ndash;6:00pm','+60 3-7495 9092','+60374959092','60374959092',
+  'https://maps.app.goo.gl/6yDADgfPHVcnMYFh7','yklonehour@gmail.com'),
+ ('publika','KL Mac Solutions &mdash; Publika','ykl-store-publika.jpg','B2-1-1, 1 Jalan Dutamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur',
+  'Mon&ndash;Sun 11:00am&ndash;7:00pm','+60 12-755 5416','+60127555416','60127555416',
+  'https://maps.google.com/?q=B2-1-1,+1+Jalan+Dutamas,+50480+Kuala+Lumpur','yklmacsolutions@gmail.com'),
 ]
 CLOCK = '<svg viewBox="0 0 24 24" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
 PHONE = '<svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>'
+MAIL = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>'
 PIN = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>'
 
 branch_cards = '<div class="tiles reveal-group">'
-for i,(anchor,name,img,addr,hours,tel_disp,tel,wa) in enumerate(BRANCHES):
+for i,(anchor,name,img,addr,hours,tel_disp,tel,wa,maps,email) in enumerate(BRANCHES):
     d = f' style="--d:{i*0.07:.2f}s"' if i else ''
-    q = re.sub(r'&amp;|&ndash;|&middot;','',addr).replace(' ','+')
+
     branch_cards += f'''
       <article class="tile rv" id="{anchor}"{d}>
         <div class="tile-img zoom"><img src="assets/img/{img}" alt="{name} branch" loading="lazy"></div>
@@ -352,9 +353,10 @@ for i,(anchor,name,img,addr,hours,tel_disp,tel,wa) in enumerate(BRANCHES):
           <p class="loc-row">{PIN}<span>{addr}</span></p>
           <p class="loc-row">{CLOCK}<span>{hours}</span></p>
           <p class="loc-row">{PHONE}<a href="tel:{tel}">{tel_disp}</a></p>
+          <p class="loc-row">{MAIL}<a href="mailto:{email}">{email}</a></p>
           <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:12px">
             <a class="btn btn--wa" href="https://wa.me/{wa}" target="_blank" rel="noopener">WhatsApp</a>
-            <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener">Directions</a>
+            <a class="btn btn--line" href="{maps}" target="_blank" rel="noopener">Directions</a>
           </div>
         </div>
       </article>'''
@@ -381,7 +383,7 @@ body += f'''
             </select></div>
           <div class="f"><label for="b">Branch</label>
             <select id="b" name="branch">
-              <option>Petaling Jaya (HQ)</option><option>Kuantan @ Pandan Damai</option><option>Kuantan Parade</option><option>Arrange a pickup</option>
+              <option>YKL Mac Fix, Petaling Jaya</option><option>KL Mac Solutions, Publika</option><option>Arrange a pickup</option>
             </select></div>
           <div class="f"><label for="s">Service needed</label>
             <select id="s" name="service">
@@ -406,7 +408,7 @@ body += f'''
         <ul>
           <li><b>Free</b><span>diagnostics on every device</span></li>
           <li><b>Quote first</b><span>nothing is opened until you approve</span></li>
-          <li><b>Up to 5 years</b><span>warranty on selected repairs</span></li>
+          <li><b>Up to 3 years</b><span>warranty on selected repairs</span></li>
           <li><b>Free pickup</b><span>Klang Valley, jobs above RM500</span></li>
           <li><b>SPay Later</b><span>interest-free instalments</span></li>
         </ul>
@@ -417,13 +419,13 @@ body += f'''
 
 <section class="sec">
   <div class="wrap">
-    {sec_head('three branches', 'Where to find us', 'Walk in during opening hours. No appointment needed.', tier='sub')}
+    {sec_head('two service centres', 'Where to find us', 'Walk in during opening hours. No appointment needed.', tier='sub')}
     {branch_cards}
   </div>
 </section>
 '''
 write('contact.html', 'Contact &amp; Locations | YKL Mac Fix',
-      'Three YKL Mac Fix branches: Petaling Jaya HQ, Kuantan @ Pandan Damai and Kuantan Parade. Phone numbers, opening hours and a booking form.', body)
+      'Two service centres: YKL Mac Fix in Petaling Jaya and KL Mac Solutions at Publika. Addresses, phone numbers, opening hours and a booking form.', body)
 
 # ============================================================ BLOG
 POSTS = [
