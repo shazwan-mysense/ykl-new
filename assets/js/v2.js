@@ -233,6 +233,7 @@
 
 
 
+
   /* ---------- full-width header panel ---------- */
   var mega = document.getElementById('mega');
   var navEl = document.querySelector('.nav');

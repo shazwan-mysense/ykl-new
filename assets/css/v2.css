@@ -1453,3 +1453,64 @@ body{font-size:19px}
 /* narrow laptops are short as well as narrow, so 42vh is not enough room for
    the same six columns; give the panel a little more there rather than scroll */
 @media (max-width:1240px) and (min-width:981px){ .mega{max-height:min(52vh,470px)} }
+
+/* ============================================================================
+   CLIENT ROUND 4 (23 Oct 2026)
+   ========================================================================== */
+
+/* ---- 71. repair gallery: the client's before and after frames are different
+   shots, not the same shot, so they are shown as a labelled pair rather than a
+   wipe. A wipe silently implies the two frames line up, and these do not. ---- */
+.gal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,34px)}
+.gal{margin:0}
+.gal-pair{display:grid;grid-template-columns:1fr 1fr;gap:4px;border-radius:12px;overflow:hidden;background:var(--bar)}
+.gal-shot{position:relative;aspect-ratio:4/3;overflow:hidden}
+.gal-shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--e)}
+.gal:hover .gal-shot img{transform:scale(1.04)}
+.gal-shot span{
+  position:absolute;top:10px;left:10px;z-index:2;font-size:12.5px;font-weight:600;letter-spacing:.02em;
+  padding:5px 11px;border-radius:100px;background:rgba(255,255,255,.93);color:var(--ink);
+}
+.gal-shot:last-child span{background:var(--blue);color:#fff}
+.gal figcaption{display:flex;flex-direction:column;gap:3px;padding:14px 0 0}
+.gal figcaption b{font-size:18px;letter-spacing:-.014em}
+.gal figcaption span{font-size:15px;color:var(--ink-50)}
+@media (max-width:760px){
+  .gal-grid{grid-template-columns:1fr}
+}
+
+/* ---- 72. payment, instalment and delivery marks.
+   These are third-party brand lockups, several with their own background
+   colour, so each sits in its own white tile at a fixed height rather than
+   being recoloured or cut out. ---- */
+.pay-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,46px);
+  border-top:1px solid var(--line);padding-top:clamp(24px,2.8vw,36px)}
+.pay-col h3{font-size:18px;margin-bottom:14px}
+.pay-note{font-size:15px;color:var(--ink-50);line-height:1.55;margin:16px 0 12px;max-width:40ch}
+.pay-note a{color:var(--blue);text-decoration:underline;text-underline-offset:.18em;
+  text-decoration-color:rgba(1,113,253,.34);transition:text-decoration-color .2s}
+.pay-note a:hover{text-decoration-color:var(--blue)}
+.logo-wall{display:flex;flex-wrap:wrap;gap:10px}
+.logo{
+  display:flex;align-items:center;justify-content:center;
+  width:84px;height:52px;padding:8px;background:#fff;
+  border:1px solid var(--line);border-radius:9px;
+  transition:border-color .25s,transform .25s var(--e);
+}
+.logo:hover{border-color:#D7E2F2;transform:translateY(-2px)}
+.logo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.logo--sm{width:70px;height:44px;padding:6px}
+@media (max-width:1100px){
+  .pay-grid{grid-template-columns:1fr 1fr}
+  .pay-col:last-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .pay-grid{grid-template-columns:1fr}
+  .pay-col:last-child{grid-column:auto}
+}
+/* the marks were reading too small inside their tiles */
+.pay-grid{grid-template-columns:1fr 1.35fr 1fr}
+.logo{width:98px;height:60px;padding:9px}
+.logo--sm{width:82px;height:50px;padding:7px}
+@media (max-width:1100px){.pay-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.pay-grid{grid-template-columns:1fr}}

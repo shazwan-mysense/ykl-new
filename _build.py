@@ -309,6 +309,35 @@ body += f'''
   </div>
 </section>
 
+<section class="sec sec--airy">
+  <div class="wrap rich">
+    <div class="prose rv">
+      <h2>Our commitment</h2>
+      <p>At YKL Mac Fix we believe that every device deserves professional care, proper diagnosis and quality workmanship. Our commitment is to provide reliable, transparent and professional repair services, and to make sure every device entrusted to us is handled with the highest level of care.</p>
+      <p>We take the time to understand the problem, perform the necessary diagnostics, and recommend the most appropriate repair solution based on your device&rsquo;s condition.</p>
+      <h3>Quality workmanship</h3>
+      <p>Every repair is carried out by our experienced technicians using professional repair procedures and the appropriate tools. We pay close attention to detail throughout the repair process to get the best possible outcome.</p>
+      <h3>Transparent service</h3>
+      <p>We believe customers should understand what is wrong with their device and what is being repaired. Our team gives clear explanations and recommendations before proceeding with any repair.</p>
+      <h3>Proper diagnostics</h3>
+      <p>We do not simply replace parts without understanding the problem. Our technicians perform appropriate diagnostics to identify the underlying issue and determine the most suitable solution.</p>
+      <h3>Careful handling</h3>
+      <p>Your device is valuable, and we treat every MacBook, iMac, iPhone and Apple device entrusted to us with care. From the initial inspection to the final testing, we follow a careful repair process to minimise unnecessary risks.</p>
+      <h3>Customer satisfaction</h3>
+      <p>Our goal is not simply to complete a repair, but to provide a service you can trust. We stand behind our workmanship and aim to deliver a professional experience from the moment you walk into YKL Mac Fix until your device is returned to you.</p>
+      <p><b>YKL Mac Fix. Professional repair, honest advice, quality workmanship.</b></p>
+    </div>
+    <aside class="aside">
+      <div class="abox rv"><img src="assets/img/ykl-team-group.jpg" alt="The YKL Mac Fix team" loading="lazy" style="width:100%;border-radius:10px;display:block"></div>
+      <div class="abox abox--dark rv" style="--d:.08s">
+        <h4>Free diagnosis, no fix no charge</h4>
+        <p>Send a photo of the problem and describe the fault. Most quotes come back the same day.</p>
+        <a class="btn btn--wa" href="https://wa.me/60374959092" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
 <section class="sec sec--airy sec--band2">
   <div class="wrap">
     {sec_head('the people on the bench', 'Meet the team', 'The same faces you will hand your Mac to.', tier='sub')}
