@@ -176,3 +176,23 @@ they are not accurate. The wording came from the client in writing, so it is the
 - Instagram and YouTube follower counts. TikTok's 12.1K is the only verified number; the other
   four platforms show the handle.
 - "1,000+ Apple devices repaired" is the client's own figure, not independently verified.
+
+### Round 4, parts 3 and 4 (23 Oct 2026)
+
+**New pages (9):** Touch Bar, Touch ID, iMac, iPhone, iPad, Apple Studio Display, MacBook Neo, plus
+`devices.html` rebuilt with model tables and the backlight paper fault added to the screen page.
+
+**Model tables** carry 152 rows parsed from the client's .docx. They are the client's data, not
+researched: if a model number or year is wrong there, it is wrong on the site. One typo was
+corrected ("Phone 18 Pro" to "iPhone 18 Pro"); everything else is as supplied, including the
+MacBook Neo A3404 and the 2026 models, which are newer than anything I can verify independently.
+
+**The Apple IRP and "Apple Genuine Parts" claims are now live** on `iphone-repair.html`, in the
+client's own wording, because the list was approved to be applied in full. The Touch ID page also
+carries their line about parts obtained "through Apple-authorised service channels". These remain
+regulated claims and still need the client's written confirmation that they hold Apple Independent
+Repair Provider status. If they do not, those sentences must come off before the site goes near a
+live domain.
+
+**Still unanswered:** Instagram and YouTube follower counts (only TikTok's 12.1K is verified), and
+confirmation of how KL Mac Solutions should be described relative to YKL Mac Fix.

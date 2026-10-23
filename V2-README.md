@@ -134,3 +134,36 @@ earlier ones as a side effect, but running an earlier one alone leaves the later
 ### The area pages are service areas, not branches
 YKL has three branches. The other five areas have no shopfront and the copy says so. Do not let a future
 edit turn them into branch pages — see CONTENT-NOTES.md.
+
+## Client round 4 (23 Oct 2026)
+
+The site is now 31 pages. Build order matters and has grown again:
+
+```bash
+python3 _build.py && python3 _build2.py && python3 _build3.py && python3 _build4.py && python3 _build5.py
+```
+
+Each builder `exec`s the one before it, so running a later one alone re-runs the earlier ones as a
+side effect, but running an earlier one alone leaves the later pages stale. `_build4.py` rewrites
+`devices.html` after `_build.py` has already written a simpler version of it, so it must run after.
+
+| Builder | Writes |
+|---|---|
+| `_build.py` | services, devices (basic), about, contact, blog — and is the source of HEADER / PROCESS / FOOTER sliced out of `index.html` |
+| `_build2.py` | the four original service pages and the three blog articles |
+| `_build3.py` | five more service pages and the six area landing pages |
+| `_build4.py` | **devices.html with the model-support tables**, overwriting `_build.py`'s version |
+| `_build5.py` | Touch Bar, Touch ID, iMac, iPhone, iPad, Studio Display and MacBook Neo |
+
+### Model support tables
+`models.json` holds 152 rows across eight devices, parsed straight out of the client's .docx rather
+than retyped — the Word file stores MODEL, YEARS and MODEL NUMBERS as three separate runs of
+paragraphs, so the parser zips them and asserts every model number starts with `A` and every year
+with four digits. One obvious typo in their data ("Phone 18 Pro") is corrected in `_build4.py`.
+Tables over six rows put the remainder behind a `<details>` disclosure; the rows stay in the DOM
+either way, and the table collapses to stacked rows under 520px.
+
+### Repair gallery
+`.gal` on the homepage. Deliberately a labelled **side-by-side pair**, not a drag-to-compare wipe.
+A wipe implies the two frames are the same shot; the client's before and after photos were taken at
+different angles and distances, so a wipe produced a composite that misrepresented the work.

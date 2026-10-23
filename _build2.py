@@ -85,10 +85,16 @@ detail('mac-screen-repair.html',
   <li>iMac 21.5&quot;, 24&quot; and 27&quot; panels</li>
   <li>iPad glass and digitiser, with LCD replacement where needed</li>
   <li>Backlight cable repair on the MacBook Pro models known for it</li>
+  <li>Backlight paper replacement on MacBook and iPad, where the panel itself is sound</li>
 </ul>
 <h2>Why screens fail</h2>
 <p>Impact is the obvious one. The rest are quieter. A hinge that has stiffened stresses the display cable every time you open the lid, and on some MacBook Pro models that cable is short enough to wear through on its own. It shows up first as an uneven glow along the bottom of the screen, then the backlight goes completely.</p>
 <p>Lines and flicker usually mean the panel or its connector, but they can also come from the graphics side of the logic board. That difference matters, because replacing a perfectly good panel will not fix a board fault. We test both before quoting.</p>
+<h2>Backlight paper, the fault people describe as a stain</h2>
+<p>A dark blotch or a cloudy patch that looks like liquid under the glass, usually bottom-centre, is often the backlight paper rather than the panel. It sits behind the LCD and diffuses the backlight, and when it creases or delaminates you see it as a shadow that never goes away.</p>
+<p><img src="assets/img/svc-backlight-paper.jpg" alt="MacBook screen showing a backlight paper fault as a pale blotch on a dark background" loading="lazy"></p>
+<p>It is worth having looked at because it is not always a full screen replacement. We check whether the paper alone can be replaced before quoting you for a display assembly. It shows up most on a dark background, so if you are not sure, open a black image full screen.</p>
+
 <h2>How long it takes</h2>
 <p>Most MacBook screen replacements are finished the same day, often while you wait, because we keep common panels in stock. iMac panels and less common models may take an extra working day. You get the timeline with your quote.</p>
 <h2>After the repair</h2>

@@ -57,6 +57,9 @@ ART_ALT = {
  'r-ram-chip.jpg':'Memory module ready for a Mac upgrade',
  'r-iphone-mat.jpg':'Charging port repair on the YKL bench',
  'ykl-work-7.jpg':'YKL technician handling an iPad display',
+ 'svc-iphone.jpg':'iPhone 17 Pro Max after its rear glass was replaced at YKL',
+ 'svc-studio-display.jpg':'YKL technician repairing an Apple Studio Display',
+ 'gal-3-before.jpg':'iMac showing vertical lines across the display',
 }
 
 ARROW = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
@@ -163,6 +166,12 @@ SERVICES = [
   'MagSafe and USB-C ports that will not charge, loose connectors and charging IC faults.','mac-charging-port-repair.html'),
  ('ykl-work-7.jpg','Technician handling a tablet display','iPad &amp; iPhone repair',
   'Screens, batteries, charging ports, speakers, logic boards and water damage on iPad and iPhone.','ipad-iphone-repair.html'),
+ ('ykl-work-5.jpg','Technician working on a MacBook Touch Bar','Touch Bar replacement',
+  'Flickering, odd colours, or a Touch Bar that shows a picture but will not respond to touch.','mac-touch-bar-repair.html'),
+ ('ykl-work-6.jpg','Technician diagnosing a MacBook','Touch ID repair',
+  'A fingerprint sensor that will not read, on a part that is serialised and paired to your logic board.','mac-touch-id-repair.html'),
+ ('svc-studio-display.jpg','Technician repairing an Apple Studio Display','Apple Studio Display',
+  'Panel, backlight and power repair on the 27-inch 5K display, done in-house rather than sent away.','apple-studio-display-repair.html'),
 ]
 
 body = phero('Mac Repair', 'Every Apple repair, under one roof',

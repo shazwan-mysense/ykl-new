@@ -1514,3 +1514,73 @@ body{font-size:19px}
 .logo--sm{width:82px;height:50px;padding:7px}
 @media (max-width:1100px){.pay-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.pay-grid{grid-template-columns:1fr}}
+
+/* ---- 73. the device strip now carries eight devices ---- */
+.dev-grid{grid-template-columns:repeat(8,minmax(0,1fr))}
+.dev{padding-inline:clamp(6px,0.8vw,14px)}
+.dev b{font-size:clamp(14px,1.05vw,17px)}
+.dev-sub{font-size:clamp(12px,.9vw,14px)}
+.dev-ph{height:clamp(62px,6.2vw,86px)}
+@media (max-width:1240px){
+  .dev-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .dev:nth-child(4n+1)::before{display:none}
+}
+@media (max-width:620px){
+  .dev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dev:nth-child(4n+1)::before{display:block}
+  .dev:nth-child(odd)::before{display:none}
+}
+
+/* ---- 74. model support tables ---- */
+.dev-block{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(24px,3.2vw,52px);align-items:center;
+  margin-bottom:clamp(24px,2.8vw,38px)}
+.dev-block-art{display:flex;align-items:center;justify-content:center;padding:clamp(10px,1.4vw,22px)}
+.dev-block-art img{max-width:100%;max-height:230px;width:auto;height:auto;object-fit:contain}
+.dev-block-copy .sym{margin:16px 0 20px}
+.mtable{border-top:1px solid var(--line)}
+.mtable table{width:100%;border-collapse:collapse;font-size:16px}
+.mtable th,.mtable td{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.mtable thead th{
+  font-size:14px;font-weight:600;color:var(--ink-50);letter-spacing:.012em;
+  padding-top:14px;padding-bottom:10px;
+}
+.mtable tbody th{font-weight:600;letter-spacing:-.006em;width:42%}
+.mtable td:nth-child(2){color:var(--ink-70);width:18%;white-space:nowrap}
+.mtable code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;
+  color:var(--ink-70);letter-spacing:.01em;
+}
+.mtable tbody tr{transition:background .2s}
+.mtable tbody tr:hover{background:rgba(1,113,253,.035)}
+.mtable-more summary{
+  list-style:none;cursor:pointer;padding:15px 0;font-size:16px;font-weight:600;color:var(--blue);
+  display:flex;align-items:center;gap:9px;border-bottom:1px solid var(--line);
+}
+.mtable-more summary::-webkit-details-marker{display:none}
+.mtable-more summary::after{
+  content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;
+  transform:rotate(45deg) translateY(-2px);transition:transform .25s var(--e);
+}
+.mtable-more[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.mtable-more summary:hover{color:var(--blue-dark)}
+.mtable-more[open] summary{border-bottom-color:transparent}
+.mtable-more table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:860px){
+  .dev-block{grid-template-columns:1fr;gap:18px}
+  .dev-block-art{justify-content:flex-start;padding-left:0}
+  .dev-block-art img{max-height:150px}
+  .mtable table{font-size:15px}
+  .mtable th,.mtable td{padding:11px 10px 11px 0}
+  .mtable tbody th{width:44%}
+  .mtable td:nth-child(2){width:20%}
+  .mtable code{font-size:13.5px}
+}
+@media (max-width:520px){
+  .mtable table,.mtable tbody,.mtable tr,.mtable th,.mtable td{display:block;width:auto}
+  .mtable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .mtable tbody tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .mtable th,.mtable td{border:0;padding:0 0 3px}
+  .mtable tbody th{font-size:16px}
+  .mtable td:nth-child(2){white-space:normal}
+}
+.dev-block-cta{display:flex;align-items:center;gap:clamp(14px,1.8vw,26px);flex-wrap:wrap}
