@@ -51,6 +51,8 @@ ART_ALT = {
  'ykl-work-8.jpg':'YKL Mac Fix technician at the repair bench',
  'ykl-work-1.jpg':'YKL technician replacing a MacBook display',
  'ykl-work-4.jpg':'YKL technician removing a MacBook battery',
+ 'svc-water-damage.jpg':'Liquid damage and corrosion inside a MacBook',
+ 'svc-battery.jpg':'YKL technician replacing a MacBook battery',
  'ykl-work-3.jpg':'YKL technician inspecting a logic board under a microscope',
  'ykl-work-2.jpg':'YKL technician cleaning a liquid-damaged Mac board',
  'ykl-work-5.jpg':'YKL technician servicing a MacBook keyboard',
@@ -150,11 +152,11 @@ def write(name, title, desc, body):
 SERVICES = [
  ('ykl-work-1.jpg','Technician working on an open MacBook display','Screen replacement',
   'Cracked glass, flickering panels, dead pixels and backlight failure on MacBook, iMac and iPad.','mac-screen-repair.html'),
- ('ykl-work-4.jpg','Technician removing a MacBook battery','Battery replacement',
+ ('svc-battery.jpg','YKL technician replacing a MacBook battery','Battery replacement',
   'Swollen packs pushing the trackpad up, fast drain, or the Service Recommended warning in macOS.','mac-battery-replacement.html'),
  ('ykl-work-3.jpg','Technician inspecting a logic board under a microscope','Logic board repair',
   'Board-level fault finding, micro-soldering and BGA reballing for Macs that will not power on or boot.','mac-logicboard-repair.html'),
- ('ykl-work-2.jpg','Technician cleaning a Mac board at the bench','Water damage recovery',
+ ('svc-water-damage.jpg','Liquid damage and corrosion inside a MacBook','Water damage recovery',
   'Ultrasonic cleaning, corrosion treatment and component replacement after a spill. Bring it in fast.','mac-water-damage-repair.html'),
  ('ykl-work-5.jpg','Technician servicing a MacBook keyboard','Keyboard &amp; trackpad',
   'Sticky or repeating keys, dead rows, and trackpads that will not click or register gestures.','mac-keyboard-trackpad-repair.html'),
@@ -369,18 +371,19 @@ write('about.html', 'About YKL Mac Fix | Apple Repair Specialists in Malaysia',
 BRANCHES = [
  ('pj','YKL Mac Fix &mdash; Petaling Jaya (HQ)','ykl-store-3.jpg','No 16, 3rd &amp; 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya, Selangor',
   'Mon&ndash;Fri 10:30am&ndash;7:30pm &middot; Sat&ndash;Sun 10:30am&ndash;6:00pm','+60 3-7495 9092','+60374959092','60374959092',
-  'https://maps.app.goo.gl/6yDADgfPHVcnMYFh7','yklonehour@gmail.com'),
+  'https://maps.app.goo.gl/6yDADgfPHVcnMYFh7','yklonehour@gmail.com','yklmacfix'),
  ('publika','KL Mac Solutions &mdash; Publika','ykl-store-publika.jpg','B2-1-1, 1 Jalan Dutamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur',
   'Mon&ndash;Sun 11:00am&ndash;7:00pm','+60 12-755 5416','+60127555416','60127555416',
-  'https://maps.google.com/?q=B2-1-1,+1+Jalan+Dutamas,+50480+Kuala+Lumpur','yklmacsolutions@gmail.com'),
+  'https://maps.google.com/?q=B2-1-1,+1+Jalan+Dutamas,+50480+Kuala+Lumpur','yklmacsolutions@gmail.com','klmacsolutions3'),
 ]
 CLOCK = '<svg viewBox="0 0 24 24" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
 PHONE = '<svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>'
+AT = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>'
 MAIL = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>'
 PIN = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>'
 
 branch_cards = '<div class="tiles reveal-group">'
-for i,(anchor,name,img,addr,hours,tel_disp,tel,wa,maps,email) in enumerate(BRANCHES):
+for i,(anchor,name,img,addr,hours,tel_disp,tel,wa,maps,email,social) in enumerate(BRANCHES):
     d = f' style="--d:{i*0.07:.2f}s"' if i else ''
 
     branch_cards += f'''
@@ -392,6 +395,7 @@ for i,(anchor,name,img,addr,hours,tel_disp,tel,wa,maps,email) in enumerate(BRANC
           <p class="loc-row">{CLOCK}<span>{hours}</span></p>
           <p class="loc-row">{PHONE}<a href="tel:{tel}">{tel_disp}</a></p>
           <p class="loc-row">{MAIL}<a href="mailto:{email}">{email}</a></p>
+          <p class="loc-row">{AT}<span>@{social} on Instagram, TikTok, Facebook, YouTube and Threads</span></p>
           <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:12px">
             <a class="btn btn--wa" href="https://wa.me/{wa}" target="_blank" rel="noopener">WhatsApp</a>
             <a class="btn btn--line" href="{maps}" target="_blank" rel="noopener">Directions</a>
