@@ -1584,3 +1584,34 @@ body{font-size:19px}
   .mtable td:nth-child(2){white-space:normal}
 }
 .dev-block-cta{display:flex;align-items:center;gap:clamp(14px,1.8vw,26px);flex-wrap:wrap}
+
+/* ============================================================================
+   CLIENT ROUND 5 (26 Oct 2026) — alignment
+   ========================================================================== */
+
+/* ---- 75. the social row was three columns carrying five platforms, so it
+   broke 3 + 2 and the two on the second row sat at the left of very wide
+   cells. Five columns puts them all on one line, evenly spaced. ---- */
+.socialrow{grid-template-columns:repeat(5,minmax(0,1fr))}
+.social-i{gap:12px;padding-inline:clamp(12px,1.4vw,22px)}
+.social-i:first-child{padding-left:0}
+.social-b b{font-size:17px}
+.social-b small{font-size:15px}
+.social-i svg{width:26px;height:26px}
+@media (max-width:1240px){
+  .socialrow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .social-i:nth-child(3n+1)::before{display:none}
+  .social-i:nth-child(3n+1){padding-left:0}
+}
+@media (max-width:760px){
+  .socialrow{grid-template-columns:1fr}
+  .social-i{padding-left:0}
+  .social-i+.social-i::before{left:0;right:0;top:0;bottom:auto;width:auto;height:1px}
+}
+
+/* ---- 76. block 54 capped .faq-split at the narrow measure but never centred
+   it, so on a wide monitor the whole FAQ sat against the left edge with ~650px
+   of dead space on the right. It is centred now, and a little wider, since the
+   answers have their own measure cap anyway. ---- */
+.faq-split{max-width:min(1180px,100%);margin-inline:auto;grid-template-columns:.75fr 1.25fr}
+@media (max-width:1100px){.faq-split{grid-template-columns:1fr}}
