@@ -1615,3 +1615,22 @@ body{font-size:19px}
    answers have their own measure cap anyway. ---- */
 .faq-split{max-width:min(1180px,100%);margin-inline:auto;grid-template-columns:.75fr 1.25fr}
 @media (max-width:1100px){.faq-split{grid-template-columns:1fr}}
+
+/* ---- 77. the header panel should never scroll. It was capped at 42vh with
+   overflow-y:auto, so on a shorter window the menu grew a scrollbar of its
+   own, which is a horrible thing to hand a visitor. It sizes to its content
+   now and grows sideways instead: Devices splits into two columns the way Mac
+   Repair already did, and the column widths are rebalanced to suit. Only a
+   genuinely short viewport still gets a scroll, as a last resort. ---- */
+.mega{max-height:none;overflow:visible}
+.mega-grid{grid-template-columns:.62fr .62fr 1.75fr 1.5fr 1.2fr .9fr}
+@media (max-height:620px){
+  .mega{max-height:calc(100vh - 96px);overflow-y:auto}
+}
+@media (max-width:1240px) and (min-width:981px){
+  .mega{max-height:none;overflow:visible}
+  .mega-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .mega-col--split .mega-list{grid-template-columns:1fr}
+}
+/* Home and About are a single word each; give that width to the lists that need it */
+.mega-grid{grid-template-columns:.46fr .52fr 2fr 1.62fr 1.18fr .86fr}
