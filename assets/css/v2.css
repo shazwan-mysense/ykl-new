@@ -1634,3 +1634,24 @@ body{font-size:19px}
 }
 /* Home and About are a single word each; give that width to the lists that need it */
 .mega-grid{grid-template-columns:.46fr .52fr 2fr 1.62fr 1.18fr .86fr}
+
+/* ------------------------------------------------------------------ round 6 */
+/* Client asked for justified body copy. Only on the long-form columns, where the
+   measure is wide enough for it to read evenly; hyphenation keeps the rivers out,
+   and it reverts to ragged-right on phones where justify always looks broken. */
+.prose p,
+.split-copy > p:not(.script):not(.lead){text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:680px){
+  .prose p,
+  .split-copy > p:not(.script):not(.lead){text-align:left;hyphens:manual;-webkit-hyphens:manual}
+}
+
+/* Footer branches: name on its own line, number under it */
+.ft-branch{display:flex;flex-direction:column;gap:2px}
+.ft-branch b{color:#fff;font-weight:600}
+.ft-branch a{opacity:.72}
+
+/* The second service centre, named under the team grid */
+.team-note{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);
+  color:var(--ink-70);max-width:72ch}
+.team-note b{color:var(--ink)}

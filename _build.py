@@ -150,27 +150,27 @@ def write(name, title, desc, body):
 
 # ============================================================ SERVICES
 SERVICES = [
- ('ykl-work-1.jpg','Technician working on an open MacBook display','Screen replacement',
+ ('ykl-lcd-macbook.jpg','Technician fitting a replacement MacBook display','Screen replacement',
   'Cracked glass, flickering panels, dead pixels and backlight failure on MacBook, iMac and iPad.','mac-screen-repair.html'),
  ('svc-battery.jpg','YKL technician replacing a MacBook battery','Battery replacement',
   'Swollen packs pushing the trackpad up, fast drain, or the Service Recommended warning in macOS.','mac-battery-replacement.html'),
- ('ykl-work-3.jpg','Technician inspecting a logic board under a microscope','Logic board repair',
+ ('ykl-motherboard.jpg','Technician inspecting a logic board under a microscope','Logic board repair',
   'Board-level fault finding, micro-soldering and BGA reballing for Macs that will not power on or boot.','mac-logicboard-repair.html'),
- ('svc-water-damage.jpg','Liquid damage and corrosion inside a MacBook','Water damage recovery',
+ ('ykl-water-damage.jpg','Liquid damage and corrosion inside a MacBook','Water damage recovery',
   'Ultrasonic cleaning, corrosion treatment and component replacement after a spill. Bring it in fast.','mac-water-damage-repair.html'),
- ('ykl-work-5.jpg','Technician servicing a MacBook keyboard','Keyboard &amp; trackpad',
+ ('ykl-bench-1.jpg','Technician servicing a MacBook keyboard','Keyboard &amp; trackpad',
   'Sticky or repeating keys, dead rows, and trackpads that will not click or register gestures.','mac-keyboard-trackpad-repair.html'),
  ('r-ram-chip.jpg','Memory module ready for a Mac upgrade','SSD &amp; RAM upgrade',
   'More storage and memory for older Intel Macs, with your data migrated across before you collect.','mac-ssd-ram-upgrade.html'),
- ('ykl-work-6.jpg','Technician running diagnostics on a MacBook','Speaker &amp; audio repair',
+ ('ykl-speaker-audio.jpg','MacBook speaker assembly on the bench','Speaker &amp; audio repair',
   'Crackling, muted or one-sided speakers, failed microphones and headphone jack faults.','mac-speaker-audio-repair.html'),
  ('r-iphone-mat.jpg','Charging port repair on the bench','Charging &amp; port repair',
   'MagSafe and USB-C ports that will not charge, loose connectors and charging IC faults.','mac-charging-port-repair.html'),
- ('ykl-work-7.jpg','Technician handling a tablet display','iPad &amp; iPhone repair',
+ ('ykl-ipad-bench.jpg','Technician replacing an iPad display at the bench','iPad &amp; iPhone repair',
   'Screens, batteries, charging ports, speakers, logic boards and water damage on iPad and iPhone.','ipad-iphone-repair.html'),
- ('ykl-work-5.jpg','Technician working on a MacBook Touch Bar','Touch Bar replacement',
+ ('ykl-touch-bar.jpg','MacBook Touch Bar assembly ready for replacement','Touch Bar replacement',
   'Flickering, odd colours, or a Touch Bar that shows a picture but will not respond to touch.','mac-touch-bar-repair.html'),
- ('ykl-work-6.jpg','Technician diagnosing a MacBook','Touch ID repair',
+ ('ykl-touch-id.jpg','Touch ID sensor being paired after replacement','Touch ID repair',
   'A fingerprint sensor that will not read, on a part that is serialised and paired to your logic board.','mac-touch-id-repair.html'),
  ('svc-studio-display.jpg','Technician repairing an Apple Studio Display','Apple Studio Display',
   'Panel, backlight and power repair on the 27-inch 5K display, done in-house rather than sent away.','apple-studio-display-repair.html'),
@@ -182,7 +182,7 @@ body = phero('Mac Repair', 'Every Apple repair, under one roof',
 body += f'''
 <section class="sec sec--airy sec--band">
   <div class="wrap">
-    {sec_head('what we fix', 'Mac repair services', 'Nine of the jobs we handle most. If your symptom is not listed, message us and describe it.')}
+    {sec_head('what we fix', 'Mac repair services', 'Twelve of the jobs we handle most. If your symptom is not listed, message us and describe it.')}
     {tiles(SERVICES, 3)}
   </div>
 </section>
@@ -191,11 +191,13 @@ body += f'''
   <div class="wrap">
     {sec_head('common symptoms', 'Tell us what it is doing', 'Most people describe a symptom, not a part. That is exactly how we take it in.', tier='sub')}
     <div class="sym rv">
-      <span>Will not turn on</span><span>Black screen but the fan runs</span><span>Battery swollen</span>
+      <span>Can&rsquo;t turn on</span><span>Black screen but the fan runs</span><span>Battery swollen</span>
       <span>Trackpad will not click</span><span>Keys repeating</span><span>Spilled water or coffee</span>
       <span>Stuck on the Apple logo</span><span>Overheating and loud fans</span><span>No charge on MagSafe</span>
       <span>Screen flickering or lines</span><span>Storage full</span><span>Random shutdowns</span>
       <span>Crackling speakers</span><span>Wi-Fi keeps dropping</span><span>Very slow since the last update</span>
+      <span>Sticky keyboard</span><span>Touch Bar ghost touch</span><span>Touch ID stopped reading</span>
+      <span>Cracked iPad or iPhone glass</span><span>Dark patch on the screen</span><span>Apple Watch glass chipped</span>
     </div>
   </div>
 </section>
@@ -266,8 +268,7 @@ write('devices.html', 'Apple Devices We Repair | YKL Mac Fix',
 
 # ============================================================ ABOUT
 TEAM = [
- ('ykl-team-shahid.jpg','Shahid','Senior technician'),
- ('ykl-team-chris.jpg','Chris','Senior technician'),
+  ('ykl-team-chris.jpg','Chris','Senior technician'),
  ('ykl-team-ah-wei.jpg','Ah Wei','Senior technician'),
  ('ykl-team-huang.jpg','Huang','Board level specialist'),
  ('ykl-team-terence.jpg','Terence','Board level specialist'),
@@ -280,6 +281,9 @@ for i,(img,name,role) in enumerate(TEAM):
     team_html += f'''
       <div class="team-card rv"{d}><div class="ph"><img src="assets/img/{img}" alt="{name}, {role} at YKL Mac Fix" loading="lazy"></div><b>{name}</b><small>{role}</small></div>'''
 team_html += '\n    </div>'
+team_html += ('\n    <p class="team-note rv">Our second service centre, '
+              '<b>KL Mac Solutions at Publika</b>, is run by the same bench to the same standard. '
+              'Walk in at B2-1-1, 1 Jalan Dutamas, or call +60 12-755 5416.</p>')
 
 STORES = [
  ('ykl-store-6.jpg','YKL Mac Fix entrance','Petaling Jaya','Our head office and main workshop, on the 3rd and 4th floor in Section 14.',None),
@@ -294,8 +298,8 @@ body += f'''
 <section class="sec sec--band">
   <div class="wrap">
     <div class="statrow reveal-group" id="stats">
-      <div class="statrow-i rv"><span class="statrow-n n" data-count="1190" data-suffix="+">0</span><b>Google reviews</b><small>Rated Excellent across both service centres</small></div>
-      <div class="statrow-i rv"><span class="statrow-n n" data-count="1000" data-suffix="+">0</span><b>Apple devices repaired</b><small>And counting, at our own bench</small></div>
+      <div class="statrow-i rv"><span class="statrow-n n" data-count="1300" data-suffix="+">0</span><b>Google reviews</b><small>Rated Excellent across both service centres</small></div>
+      <div class="statrow-i rv"><span class="statrow-n n" data-count="13341" data-suffix="">0</span><b>Apple devices repaired</b><small>And counting, at our own bench</small></div>
       <div class="statrow-i rv"><span class="statrow-n n" data-count="2" data-suffix="">0</span><b>Service centres</b><small>Petaling Jaya and Publika, Kuala Lumpur</small></div>
       <div class="statrow-i rv"><span class="statrow-n n" data-count="3" data-suffix="">0</span><b>Years of warranty, up to</b><small>On selected repairs and upgrades</small></div>
     </div>
@@ -309,12 +313,12 @@ body += f'''
       <p class="script rv" style="font-size:24px;color:var(--blue)">who we are</p>
       <h2 class="h2 mask"><span>YKL Mac Fix Trading</span></h2>
       <p class="rv" style="--d:.1s">YKL Mac Fix started as a walk-in repair counter and grew into two service centres, in Petaling Jaya and at Publika in Kuala Lumpur. We chose to specialise. Everything on our bench is an Apple device, which means our technicians see the same faults often enough to recognise them quickly.</p>
-      <p class="rv" style="--d:.14s">That is also why we can repair at board level instead of reselling you a machine. More than 1,190 Google reviews and a million views on TikTok come from people watching us do exactly that.</p>
+      <p class="rv" style="--d:.14s">That is also why we can repair at board level instead of reselling you a machine. More than 1,300 Google reviews and a million views on TikTok come from people watching us do exactly that.</p>
       <ul class="ticks rv" style="--d:.2s">
         <li>Free diagnostics on every device, walk-in or sent to us</li>
         <li>A written quote before anything is opened</li>
         <li>Up to 3 years warranty on selected repairs and upgrades</li>
-        <li>Interest-free instalments with SPay Later</li>
+        <li>Instalments at the counter with BNPL or a credit card plan</li>
       </ul>
     </div>
   </div>
@@ -370,7 +374,7 @@ write('about.html', 'About YKL Mac Fix | Apple Repair Specialists in Malaysia',
 # ============================================================ CONTACT
 BRANCHES = [
  ('pj','YKL Mac Fix &mdash; Petaling Jaya (HQ)','ykl-store-3.jpg','No 16, 3rd &amp; 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya, Selangor',
-  'Mon&ndash;Fri 10:30am&ndash;7:30pm &middot; Sat&ndash;Sun 10:30am&ndash;6:00pm','+60 3-7495 9092','+60374959092','60374959092',
+  'Mon&ndash;Fri 10:30am&ndash;7:30pm &middot; Sat 10:30am&ndash;6:00pm &middot; Sun closed','+60 3-7495 9092','+60374959092','60374959092',
   'https://maps.app.goo.gl/6yDADgfPHVcnMYFh7','yklonehour@gmail.com','yklmacfix'),
  ('publika','KL Mac Solutions &mdash; Publika','ykl-store-publika.jpg','B2-1-1, 1 Jalan Dutamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur',
   'Mon&ndash;Sun 11:00am&ndash;7:00pm','+60 12-755 5416','+60127555416','60127555416',
@@ -451,8 +455,8 @@ body += f'''
           <li><b>Free</b><span>diagnostics on every device</span></li>
           <li><b>Quote first</b><span>nothing is opened until you approve</span></li>
           <li><b>Up to 3 years</b><span>warranty on selected repairs</span></li>
-          <li><b>Free pickup</b><span>Klang Valley, jobs above RM500</span></li>
-          <li><b>SPay Later</b><span>interest-free instalments</span></li>
+          <li><b>Free pickup</b><span>across the Klang Valley</span></li>
+          <li><b>Instalments</b><span>BNPL or credit card plan</span></li>
         </ul>
       </div>
     </aside>

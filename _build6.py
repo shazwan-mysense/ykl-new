@@ -14,8 +14,8 @@ detail('mac-keyboard-trackpad-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Keyboard &amp; trackpad',
  'MacBook keyboard and trackpad replacement',
  'Keys that repeat, keys that do nothing, or a trackpad that will not click. Diagnosed free, and no fix means no charge.',
- 'ykl-work-5.jpg', 'keys that<br>actually work',
- ['Letters repeating','A key or row is dead','Keys typing by themselves','Sticky or hard to press',
+ 'ykl-bench-1-full.jpg', 'keys that<br>actually work',
+ ['Letters repeating','A key or row is dead','Keys typing by themselves','Sticky keyboard',
   'Trackpad will not click','Cursor jumping','No haptic feedback','Not right since a spill'],
  """<h2>Having problems with your MacBook keyboard?</h2>
 <p>Is your MacBook keyboard behaving strangely? Are some keys not registering when you type, producing duplicate characters, or feeling sticky?</p>
@@ -55,11 +55,11 @@ detail('mac-logicboard-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Logic board repair',
  'MacBook logic board repair',
  'Board-level diagnosis, micro-soldering and reballing. Our goal is to repair the board you have rather than sell you a new one.',
- 'ykl-work-3.jpg', 'under the<br>microscope',
+ 'ykl-motherboard.jpg', 'under the<br>microscope',
  ['Cannot turn on','Shuts down or restarts','Keeps restarting','Does not charge',
   'Liquid or water damage','Burning smell','Becomes unusually hot','No display'],
  """<h2>MacBook logic board problems? We can help.</h2>
-<p>Is your MacBook Air or MacBook Pro experiencing serious hardware problems? Whether it will not turn on, restarts unexpectedly, or has suffered liquid damage, our technicians can diagnose and repair a wide range of logic board faults.</p>
+<p>Is your MacBook Air, MacBook Pro or MacBook Neo experiencing serious hardware problems? Whether it will not turn on, restarts unexpectedly, or has suffered liquid damage, our technicians can diagnose and repair a wide range of logic board faults.</p>
 <h3>Common signs of a logic board problem</h3>
 """ + ul(['MacBook cannot turn on','MacBook suddenly shuts down or restarts','MacBook keeps restarting automatically',
           'MacBook does not charge or power on','Liquid or water damage','Burning smell coming from the MacBook',
@@ -85,7 +85,7 @@ detail('mac-speaker-audio-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Speaker &amp; audio',
  'MacBook speaker replacement',
  'Cracking, distorted or rattling sound. Most speaker replacements are done within the hour.',
- 'ykl-work-6.jpg', 'sound, sorted',
+ 'ykl-speaker-audio.jpg', 'sound, sorted',
  ['Cracking or distorted sound','Rattling or buzzing','Sounds muffled','Volume unusually low',
   'One side not working','Distorts at high volume','Intermittent audio','Microphone not picking up'],
  """<h2>Is your MacBook speaker cracking or distorting?</h2>
@@ -111,8 +111,8 @@ detail('mac-speaker-audio-repair.html',
 detail('mac-water-damage-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Water damage recovery',
  'MacBook water damage repair',
- 'Act quickly. Disconnect the charger, do not power it on, and get it to a bench. Our water damage repair carries a 90-day warranty, and if we cannot fix it you do not pay.',
- 'svc-water-damage.jpg', 'faster is<br>cheaper',
+ 'Act quickly. Disconnect the charger, do not power it on, and get it to a bench. Water damage repairs can carry a 90-day warranty, confirmed after the diagnosis, and if we cannot fix it you do not pay.',
+ 'ykl-water-damage-full.jpg', 'faster is<br>cheaper',
  ['Spilled water or coffee','Worked at first, then died','Screen went dark','Keys stopped responding',
   'Fans running constantly','Switches off randomly','Charges but will not boot','Burnt smell'],
  """<h2>Water damaged your MacBook?</h2>
@@ -125,7 +125,7 @@ detail('mac-water-damage-repair.html',
 <h3>Logic board damage</h3>
 <p>Liquid can damage the logic board and other internal components. In many cases <a href="mac-logicboard-repair.html">logic board repair</a> is what restores the machine, and that is part of what we offer for liquid-damaged devices rather than something we send away.</p>
 <h3>90-day warranty</h3>
-<p>Our water damage repair service comes with a 90-day warranty on the applicable repair. If we are unable to repair your water-damaged MacBook, you do not pay for the repair.</p>
+<p>Water damage repairs can come with a 90-day warranty on the applicable repair. Not every case qualifies, so the technician confirms the cover with your quote once the board has been inspected. If we are unable to repair your water-damaged MacBook, you do not pay for the repair.</p>
 <h3>Common causes of MacBook water damage</h3>
 """ + ul(['Spilled water','Spilled tea','Spilled coffee','Spilled soft drink','Spilled juice','Spilled milk',
           'Spilled beer','Spilled whisky','Air conditioner leaking','MacBook exposed to rain',
@@ -134,9 +134,9 @@ detail('mac-water-damage-repair.html',
 <h3>One thing that does not work</h3>
 <p>Rice. It absorbs a little surface moisture and leaves starch dust in the ports. The liquid that matters is already between the board and its components, and corrosion keeps spreading while the machine sits in a bowl.</p>""",
  'MacBook Water Damage Repair | 90-Day Warranty | YKL Mac Fix',
- 'Spilled on your MacBook? Professional liquid damage diagnosis and repair with a 90-day warranty. If we cannot fix it, you do not pay.',
+ 'Spilled on your MacBook? Professional liquid damage diagnosis and repair, with up to a 90-day warranty. If we cannot fix it, you do not pay.',
  faq=[('It still works. Do I need to bring it in?','Yes, ideally today. Corrosion continues after the liquid dries, so machines that survive the spill often fail days or weeks later.'),
       ('Should I put it in rice?','No. Rice only touches surface moisture and leaves dust in the ports. Disconnect the charger, do not power it on, stand it in a tent position and bring it in.'),
-      ('What if you cannot repair it?','Then you do not pay for the repair. Our water damage service carries a 90-day warranty on the work we do.')])
+      ('What if you cannot repair it?','Then you do not pay for the repair. Where the case qualifies, our water damage service carries a 90-day warranty on the work we do, and the technician confirms that with your quote.')])
 
 print("the client's copy is now on all four MacBook problem pages")

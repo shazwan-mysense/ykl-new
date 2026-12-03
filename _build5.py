@@ -19,14 +19,15 @@ detail('mac-touch-bar-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Touch Bar',
  'MacBook Touch Bar replacement',
  'Flickering, odd colours, or a Touch Bar that shows a picture but will not respond to touch. Diagnosed free, and no fix means no charge.',
- 'ykl-work-5.jpg', 'flicker gone,<br>touch back',
+ 'ykl-touch-bar.jpg', 'flicker gone,<br>touch back',
  ['Touch Bar not responding','Touch Bar flickering','Yellow, green or white display','Display but no touch',
-  'Touch but no display','Intermittent display','Physical damage','Completely blank'],
+  'Touch but no display','Intermittent display','Ghost touch','Physical damage','Completely blank'],
  """<h2>Is your MacBook Touch Bar not working properly?</h2>
 <p>Is your MacBook Touch Bar flickering, displaying unusual colours, or not responding to touch? These are the faults we see most:</p>
 """ + ul(['Touch Bar not working or responding','Touch Bar flickering','Yellow, green, white or distorted display',
           'Touch Bar responds to touch but has no display','Touch Bar displays normally but does not respond to touch',
-          'Touch Bar showing intermittent or inconsistent display','Physical damage to the Touch Bar',
+          'Touch Bar showing intermittent or inconsistent display','Ghost touch, where the bar reacts on its own',
+          'Physical damage to the Touch Bar',
           'Touch Bar completely blank or unresponsive']) + """
 <h2>A faulty Touch Bar can affect the rest of the machine</h2>
 <p>In some cases a faulty Touch Bar or related hardware issue can contribute to a kernel panic, which makes your MacBook restart or shut down unexpectedly.</p>
@@ -140,7 +141,10 @@ iphone_body += ('''
       <p><b>Settings &rarr; General &rarr; About &rarr; Parts &amp; Service History</b></p>
       <p>Depending on the model and iOS version, this shows information about the display and other replaced components, and marks a recognised Apple component as &ldquo;Genuine&rdquo;. It lets you verify the repair from the phone itself rather than taking the repairer&rsquo;s word for it.</p>
 
-      <h2>How long a screen replacement takes</h2>
+      <h2>Glass only, where the display is sound</h2>
+<p>A cracked front does not always mean a new screen. If there is no line across the picture and no dead pixel, the display underneath has survived and we replace the glass alone, which is the cheaper of the two repairs. A line or a dead pixel means the display itself is damaged and the screen is replaced instead. The free diagnosis tells you which one you are paying for.</p>
+<p><img src="assets/img/ykl-iphone-glass.jpg" alt="Cracked iPhone glass before a glass-only replacement" loading="lazy"></p>
+<h2>How long a screen replacement takes</h2>
       <p>Up to about two hours, depending on the model and the condition of the device.</p>
       <h3>1. Pre-repair diagnostics, 5 to 10 minutes</h3>
       <p>We check the condition of the phone and confirm which functions are working before the replacement starts.</p>
@@ -170,15 +174,21 @@ write('iphone-repair.html', 'iPhone Repair in Petaling Jaya &amp; Publika | YKL 
 # ---------------------------------------------------------------- iPad
 ipad_body = phero('<a href="devices.html">Devices</a><span>/</span>iPad', 'iPad repair',
   'Glass, screen, battery, charging port and logic board. The same bench and the same free diagnosis we give a Mac.',
-  art='ykl-work-7.jpg', script='glass only,<br>where we can')
+  art='ykl-ipad-bench-full.jpg', script='glass only,<br>where we can')
 ipad_body += ('''
 <section class="sec sec--airy sec--band">
   <div class="wrap rich">
     <div class="prose rv">
       <h2>iPad glass replacement</h2>
+      <p>The rule is simple. If there is no line across the picture and no dead pixel, the display underneath is sound and the glass alone is replaced. A line or a dead pixel means the LCD itself is damaged and that is replaced instead.</p>
       <p>On most iPads the glass and the digitiser are one part and the LCD underneath is another. If the LCD survived the drop we replace the glass and digitiser only, which costs less than a full screen. The free diagnosis is what tells us which of the two you actually need.</p>
+      <p><img src="assets/img/ykl-ipad-glass.jpg" alt="iPad with cracked front glass and a clean picture underneath, the glass-only case" loading="lazy"></p>
       <h2>iPad screen replacement</h2>
       <p>Where the display itself is damaged, cracked through, showing lines or not responding to touch in places, the screen assembly is replaced and tested for touch response and display quality before you collect.</p>
+      <p><img src="assets/img/ykl-ipad-lcd.jpg" alt="iPad display showing vertical lines, the case that needs an LCD replacement" loading="lazy"></p>
+      <h2>iPad backlight paper repair</h2>
+      <p>A pale cloudy patch or a dark blotch on an otherwise working screen is usually the backlight paper behind the LCD, not the LCD itself. It diffuses the light across the panel, and once it is creased or stained the mark shows on every bright image. Where the panel is sound we replace the paper rather than the screen, which is the cheaper repair of the two.</p>
+      <p><img src="assets/img/ykl-backlight-ipad.jpg" alt="iPad screen showing a backlight paper fault as a pale cloudy patch" loading="lazy"></p>
       <h2>iPad battery replacement</h2>
       <p>Draining by lunchtime, shutting down before it reaches zero, or swelling against the glass. iPad batteries are glued in, so the job takes longer than a MacBook, but the process and the free diagnosis are the same.</p>
       <h2>iPad charging port replacement</h2>

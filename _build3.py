@@ -204,11 +204,11 @@ def location(a):
     if a['branch']:
         how = f'''<h2>Walk in, or send it to us</h2>
 <p>{geo} No appointment is needed. Bring the device in during opening hours, describe what it is doing, and we will diagnose it free before quoting you.</p>
-<p>If you would rather not make the trip, pickup is free across the Klang Valley on jobs above RM500. Message us a photo of the problem on WhatsApp and we will arrange it.</p>'''
+<p>If you would rather not make the trip, pickup is free across the Klang Valley. Message us a photo of the problem on WhatsApp and we will arrange it.</p>'''
     else:
         how = f'''<h2>How {name} customers reach us</h2>
 <p>We do not have a shopfront in {name}. Our workshop is in Section 14, Petaling Jaya, and there are two ways to get your device onto that bench.</p>
-<p>{geo} You are welcome to walk in during opening hours, no appointment needed. Or use the free pickup: it covers the whole Klang Valley on jobs above RM500, so send us a photo of the problem on WhatsApp and we will collect the device and bring it back to you.</p>'''
+<p>{geo} You are welcome to walk in during opening hours, no appointment needed. Or use the free pickup: it covers the whole Klang Valley, so send us a photo of the problem on WhatsApp and we will collect the device and bring it back to you.</p>'''
 
     body = b + f'''
 <section class="sec sec--airy sec--band">
@@ -227,9 +227,9 @@ def location(a):
         <li>A written quote before anything is opened</li>
         <li>Same-day service on most screen and battery jobs</li>
         <li>Up to 3 years warranty on selected repairs and upgrades</li>
-        <li>Free pickup across the Klang Valley on jobs above RM500</li>
-        <li>Interest-free instalments with SPay Later</li>
-        <li>1,190+ Google reviews, rated Excellent</li>
+        <li>Free pickup across the Klang Valley</li>
+        <li>Instalments at the counter with BNPL or a credit card plan</li>
+        <li>1,300+ Google reviews, rated Excellent</li>
         <li>No fix, no charge</li>
       </ul>
     </div>
@@ -250,7 +250,7 @@ def location(a):
     {sec_head('good to know', f'Apple repair in {name}: questions', center=True, tier='sub')}
     <div class="faq rv">
       <div class="faq-i"><button class="faq-q">Where is the nearest Mac repair to {name}?{PLUS}</button><div class="faq-a"><p>Our workshop is at No 16, 3rd &amp; 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya. {geo}</p></div></div>
-      <div class="faq-i"><button class="faq-q">Do you collect from {name}?{PLUS}</button><div class="faq-a"><p>Yes. Pickup is free across the Klang Valley on jobs above RM500. Send us a photo of the problem on WhatsApp with your location and we will arrange a time.</p></div></div>
+      <div class="faq-i"><button class="faq-q">Do you collect from {name}?{PLUS}</button><div class="faq-a"><p>Yes. Pickup is free across the Klang Valley. Send us a photo of the problem on WhatsApp with your location and we will arrange a time.</p></div></div>
       <div class="faq-i"><button class="faq-q">How much does a diagnosis cost?{PLUS}</button><div class="faq-a"><p>Nothing. We test the device, find the actual fault and give you a price. Nothing is opened until you approve the quote.</p></div></div>
       <div class="faq-i"><button class="faq-q">Can you do a MacBook Pro battery replacement the same day?{PLUS}</button><div class="faq-a"><p>Most MacBook Air and MacBook Pro batteries are replaced the same day. Older models where the pack is glued into the top case take longer, and you get the timeline with your quote.</p></div></div>
       <div class="faq-i"><button class="faq-q">Is macbook repair in Malaysia covered by a warranty here?{PLUS}</button><div class="faq-a"><p>Selected repairs and upgrades carry up to 3 years of warranty on the work and the parts we fitted. The exact term for your job is stated on your invoice.</p></div></div>

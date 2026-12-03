@@ -75,7 +75,7 @@ detail('mac-screen-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Screen replacement',
  'Mac and iPad screen replacement',
  'Cracked glass, flickering panels, dark screens and dead pixels. Most MacBook screens are done the same day, colour-matched and tested before you collect.',
- 'ykl-work-1.jpg', 'same day,<br>most models',
+ 'ykl-lcd-macbook-full.jpg', 'same day,<br>most models',
  ['Cracked or shattered glass','Vertical or horizontal lines','Flickering backlight','Dark screen, machine still running',
   'Dead pixels or blotches','Stage light effect at the bottom','Lid will not stay on when opened','Ghosting or image retention'],
  """<h2>What we replace</h2>
@@ -83,16 +83,22 @@ detail('mac-screen-repair.html',
 <ul class="ticks">
   <li>MacBook Air and MacBook Pro display assemblies, all sizes</li>
   <li>iMac 21.5&quot;, 24&quot; and 27&quot; panels</li>
-  <li>iPad glass and digitiser, with LCD replacement where needed</li>
+  <li>iPad glass replacement, where there is no line and no dead pixel</li>
+  <li>iPad LCD replacement, where there is a line or a dead pixel</li>
+  <li>iPhone glass replacement, where there is no line and no dead pixel</li>
+  <li>Apple Watch glass replacement, where there is no line and no dead pixel</li>
   <li>Backlight cable repair on the MacBook Pro models known for it</li>
   <li>Backlight paper replacement on MacBook and iPad, where the panel itself is sound</li>
 </ul>
+<h2>Glass only, where the panel is sound</h2>
+<p>On an iPad, an iPhone and an Apple Watch the glass sits over the display rather than being bonded into one part, so a cracked front does not always mean a new screen. The test is simple. If there is no line across the picture and no dead pixel, the display underneath is fine and we replace the glass alone. A line or a dead pixel means the display itself is damaged and the LCD is replaced instead. You get that answer at the free diagnosis, before any price is agreed.</p>
+<p><img src="assets/img/ykl-watch-glass.jpg" alt="Apple Watch with cracked front glass, ready for a glass-only replacement" loading="lazy"></p>
 <h2>Why screens fail</h2>
 <p>Impact is the obvious one. The rest are quieter. A hinge that has stiffened stresses the display cable every time you open the lid, and on some MacBook Pro models that cable is short enough to wear through on its own. It shows up first as an uneven glow along the bottom of the screen, then the backlight goes completely.</p>
 <p>Lines and flicker usually mean the panel or its connector, but they can also come from the graphics side of the logic board. That difference matters, because replacing a perfectly good panel will not fix a board fault. We test both before quoting.</p>
 <h2>Backlight paper, the fault people describe as a stain</h2>
 <p>A dark blotch or a cloudy patch that looks like liquid under the glass, usually bottom-centre, is often the backlight paper rather than the panel. It sits behind the LCD and diffuses the backlight, and when it creases or delaminates you see it as a shadow that never goes away.</p>
-<p><img src="assets/img/svc-backlight-paper.jpg" alt="MacBook screen showing a backlight paper fault as a pale blotch on a dark background" loading="lazy"></p>
+<p><img src="assets/img/ykl-backlight-mb.jpg" alt="MacBook screen showing a backlight paper fault as a pale blotch on a dark background" loading="lazy"></p>
 <p>It is worth having looked at because it is not always a full screen replacement. We check whether the paper alone can be replaced before quoting you for a display assembly. It shows up most on a dark background, so if you are not sure, open a black image full screen.</p>
 
 <h2>How long it takes</h2>

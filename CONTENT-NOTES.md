@@ -196,3 +196,38 @@ live domain.
 
 **Still unanswered:** Instagram and YouTube follower counts (only TikTok's 12.1K is verified), and
 confirmation of how KL Mac Solutions should be described relative to YKL Mac Fix.
+
+## Round 6 (26 Nov 2026) — client edit list + "LATEST PICTURE" photo drop
+
+Applied from `LATEST UPDATE.docx` plus 27 screenshots whose filenames were the instructions.
+
+**Still needs the client:**
+- **Before/after pairs — not done, deliberately.** The supplied `GAMBAR BARU MACBOOK BEFORE`
+  (smashed MacBook Air screen) and `GAMBAR BARU MACBOOK AFTER` (a cracked iPhone) are two
+  different devices, and the "after" is still broken. The backlight pair is a silver MacBook
+  Pro before and a midnight MacBook Air after. Neither can honestly be shown as a pair.
+  Asked for re-shoots of the same unit. The iPhone shot was used instead as the iPhone
+  glass-repair illustration, which is what it actually shows.
+- **Instalment providers.** "Not only SPay Later, cards too" was applied as the generic
+  "BNPL or a credit card instalment plan". The actual list of banks/cards/BNPL providers
+  is still needed before naming any of them.
+- **"DELETE Touch ID repair"** (screenshot) contradicts the docx line asking for a new Touch
+  ID photo. Read as photo-swap: the service and its page are intact, the picture is new.
+  Confirm if the card really should come off the services grid.
+- **Sunday closed** applied to YKL Mac Fix PJ only. KL Mac Solutions Publika still shows
+  Mon-Sun 11-7, which matches its own listing. Their Google Business Profile and the Wix
+  page at /best-macbook-repair-in-petaling-jaya still say open Sunday - both need updating.
+- **"Up to 3 years warranty on selected SSD upgrades"** - the general "up to 3 years on
+  selected repairs and upgrades" was left as-is. Confirm whether the 3-year term is meant
+  to apply only to SSD upgrades, which would narrow the claim everywhere.
+- **Review count** set to the client's 1,300+. Google showed 1,329 on the PJ profile on
+  4 Nov, so this is safe, but it drifts upward and should be re-checked before launch.
+- **Apple IRP / "Apple Genuine Parts"** claims on iphone-repair.html still have no written
+  confirmation (carried over from round 4).
+- Homepage testimonials are still invented. Unchanged launch blocker.
+
+**Judgement calls made without asking:**
+- Justified body copy applied to the long-form prose columns only, with hyphenation, and
+  reverting to ragged-right under 680px where justify always breaks up.
+- All twelve service tiles now carry a distinct photo; three were previously duplicated.
+- Free pickup: the "jobs above RM500" condition was removed everywhere, per the edit list.
