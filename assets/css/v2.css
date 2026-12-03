@@ -1636,18 +1636,19 @@ body{font-size:19px}
 .mega-grid{grid-template-columns:.46fr .52fr 2fr 1.62fr 1.18fr .86fr}
 
 /* ------------------------------------------------------------------ round 6 */
-/* Justified, but only where the paragraphs are long enough to carry it: the
-   article columns, the story blocks and the FAQ answers. On short card copy and
-   leads it just pulls the words apart, so those stay ranged left. */
+/* Justified body copy, everywhere text runs onto more than one line. A single
+   line is unaffected either way, because justification never stretches the last
+   line of a paragraph, so this can be applied broadly and safely. Headings,
+   chips, buttons and the handwriting are left alone. */
 .prose p, .prose li,
-.split-copy > p:not(.script):not(.lead),
-.faq-a p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-@media (max-width:680px){
-  .prose p, .prose li,
-  .split-copy > p:not(.script):not(.lead),
-  .faq-a p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
-}
-
+.split-copy > p:not(.script),
+.faq-a p, .proc-i p, .tile-b p, .abox p, .dir p, .loc-copy p, .post p,
+.dev-block-copy p, .sec-head p, .phero p.lead, .nap .b,
+.why-copy p, .rows-b span, .cta p, .svc p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+/* centred blocks stay centred, and the handwriting is never justified */
+.sec-head--center p, .sec-head--c p, .head-c p, .cta--c p,
+.script, .phero-script, .why-script{text-align:center}
+.script, .phero-script, .why-script{text-align:inherit}
 /* Footer branches: name on its own line, number under it */
 .ft-branch{display:flex;flex-direction:column;gap:2px}
 .ft-branch b{color:#fff;font-weight:600}
