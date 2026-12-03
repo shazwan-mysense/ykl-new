@@ -1655,3 +1655,13 @@ body{font-size:19px}
 .team-note{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);
   color:var(--ink-70);max-width:72ch}
 .team-note b{color:var(--ink)}
+
+/* Device blocks: the 230px height cap left every portrait device marooned in a
+   landscape box (iPhone filled 10% of it, iPad 24%, the iMac 38%). Give them the
+   height instead, and restate the small-screen cap, because this layer loads last. */
+.dev-block-art img{max-height:300px}
+.dev-block{min-height:330px}
+@media (max-width:860px){
+  .dev-block-art img{max-height:170px}
+  .dev-block{min-height:0}
+}
