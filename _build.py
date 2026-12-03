@@ -216,13 +216,13 @@ DEVICES = [
   'M1 through the latest M-series, plus the older Intel bodies. Screens, batteries, keyboards, boards and spills.'),
  ('macbook-float-cut.png','MacBook Pro','MacBook Pro','macbook-pro',
   '13&quot;, 14&quot;, 15&quot;, 16&quot; and the Touch Bar models. Display assemblies, flexgate, board-level faults and thermal work.'),
- ('imac-yellow-cut.png','iMac','iMac','imac',
+ ('imac-apple.png','iMac','iMac','imac',
   '21.5&quot;, 24&quot; and 27&quot;. Panel replacement, fusion drive and SSD upgrades, power supply and board repair.'),
  ('dev-macmini.png','Mac mini','Mac mini','mac-mini',
   'Will not power on after a surge, no display output, storage upgrades and port repair.'),
  ('ipad-hero.png','iPad','iPad','ipad',
   'iPad, Air, mini and Pro. Glass and digitiser, batteries, charging ports, speakers and water damage.'),
- ('dev-iphone.png','iPhone','iPhone','iphone',
+ ('iphone-apple.png','iPhone','iPhone','iphone',
   'Screens, batteries, charging ports, rear glass and motherboard-level repair including reball.'),
 ]
 dev_tiles = []
