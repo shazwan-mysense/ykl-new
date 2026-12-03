@@ -1669,3 +1669,19 @@ body{font-size:19px}
 /* The air hero paints .btn--line white, which outranks .btn--line:hover and left
    the hover state white text on a white button. Restate it at matching weight. */
 .hero.hero--air .btn--line:hover{background:var(--ink);color:#fff;box-shadow:inset 0 0 0 1px var(--ink)}
+
+/* The polo in the old photo still carried "Fix Your Mac, Fast & Reliable". The
+   tagline is "WE FIX, YOU RELAX" now, so the line itself does the job the photo
+   was doing. Set on the dark panel the site already uses for its CTA block. */
+.tagline{background:var(--bar);border-radius:var(--r);color:#fff;
+  padding:clamp(30px,4vw,54px) clamp(26px,3.4vw,46px);position:relative;overflow:hidden}
+.tagline::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(74% 100% at 88% 0%,rgba(1,113,253,.34),transparent 68%);
+  pointer-events:none}
+.tagline-t{position:relative;z-index:1;font-weight:800;letter-spacing:-.022em;line-height:1.04;
+  font-size:clamp(34px,4.6vw,58px)}
+.tagline-t em{font-style:normal;color:var(--blue-pale,#7FB5FF)}
+.tagline-s{position:relative;z-index:1;margin-top:clamp(14px,1.6vw,20px);
+  color:rgba(255,255,255,.62);font-size:15px;font-weight:500;letter-spacing:0}
+/* inside the dark page hero the panel would disappear, so lift it off the background */
+.phero .tagline{background:rgba(255,255,255,.055);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}

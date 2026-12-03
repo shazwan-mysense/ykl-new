@@ -67,7 +67,7 @@ ART_ALT = {
 ARROW = '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 WA = 'https://wa.me/60374959092'
 
-def phero(crumb, h1, lead, art=None, script=None, plain=False, cta=True):
+def phero(crumb, h1, lead, art=None, script=None, plain=False, cta=True, art_html=None):
     c = ' phero--plain' if plain else ''
     s = f'''<section class="phero{c}">
   <div class="wrap">
@@ -82,7 +82,13 @@ def phero(crumb, h1, lead, art=None, script=None, plain=False, cta=True):
         <a class="btn btn--ghost" href="contact.html">Find a branch</a>
       </div>'''
     s += '\n    </div>'
-    if art:
+    if art_html:
+        sc = f'<p class="script phero-script rv">{script}</p>' if script else ''
+        s += f'''
+    <div class="phero-art rv" style="--d:.2s">{sc}
+      {art_html}
+    </div>'''
+    elif art:
         sc = f'<p class="script phero-script rv">{script}</p>' if script else ''
         alt = ART_ALT.get(art, '')
         s += f'''
@@ -291,7 +297,11 @@ STORES = [
 
 body = phero('About Us', 'Mac specialists, not a general phone shop',
   'Two service centres, one bench standard. We diagnose free, quote before we open anything, and back selected repairs with up to 3 years warranty.',
-  art='ykl-work-8.jpg', script='two service centres,<br>one standard')
+  script='two service centres,<br>one standard',
+  art_html='''<div class="tagline">
+          <p class="tagline-t">WE FIX,<br><em>YOU RELAX.</em></p>
+          <p class="tagline-s">YKL Mac Fix &middot; Petaling Jaya &amp; Publika</p>
+        </div>''')
 body += f'''
 <section class="sec sec--band">
   <div class="wrap">
