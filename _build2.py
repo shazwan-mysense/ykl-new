@@ -131,6 +131,13 @@ detail('mac-battery-replacement.html',
   <li>Battery health and charging behaviour verified before collection</li>
   <li>Old pack disposed of properly. We do not hand swollen cells back</li>
 </ul>
+<h2>A battery replacement, start to finish</h2>
+<p>This is a MacBook Pro 15-inch, model A1707. The old cells were lifted out of the bay, the adhesive cleaned off, and a new battery fitted and tested before the machine went back to its owner.</p>
+<div class="ba">
+  <figure class="ba-i"><span class="ba-tag">Before</span><img src="assets/img/ba-battery-mac-before.jpg" alt="The old battery lifted out and the bay cleaned" loading="lazy"><figcaption>The old battery lifted out and the bay cleaned</figcaption></figure>
+  <figure class="ba-i"><span class="ba-tag ba-tag--a">After</span><img src="assets/img/ba-battery-mac-after.jpg" alt="The new battery fitted and seated" loading="lazy"><figcaption>The new battery fitted and seated</figcaption></figure>
+</div>
+<p class="ba-cap">Same machine, same bench, photographed before and after the work.</p>
 <h2>Turnaround</h2>
 <p>Most MacBook Air and MacBook Pro batteries are replaced the same day. Older models where the pack is glued into the top case take longer, because the old adhesive has to come out cleanly. Either way you get a timeline with the quote.</p>""",
  'MacBook Battery Replacement in PJ and Publika | YKL Mac Fix',

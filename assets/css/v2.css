@@ -1688,3 +1688,19 @@ body{font-size:19px}
   color:rgba(255,255,255,.62);font-size:15px;font-weight:500;letter-spacing:0}
 /* inside the dark page hero the panel would disappear, so lift it off the background */
 .phero .tagline{background:rgba(255,255,255,.055);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+
+/* Before and after, side by side and labelled. Not a drag-to-compare wipe: the two
+   frames are separate photographs, and sliding one over the other would imply a
+   single shot. Both are cropped to 3:4 so the pair reads as a fair comparison. */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 10px}
+.ba-i{position:relative;margin:0;border-radius:var(--r);overflow:hidden;background:var(--band);
+  border:1px solid var(--line)}
+.ba-i img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:0;margin:0}
+.ba-tag{position:absolute;top:12px;left:12px;z-index:2;background:rgba(16,24,40,.84);color:#fff;
+  font-size:12px;font-weight:700;letter-spacing:.02em;padding:5px 11px;border-radius:999px;
+  backdrop-filter:saturate(140%) blur(6px)}
+.ba-tag--a{background:var(--green)}
+.ba-i figcaption{padding:12px 14px 14px;font-size:13.5px;line-height:1.45;color:var(--ink-70);
+  text-align:left;hyphens:none}
+.ba-cap{font-size:13.5px;color:var(--ink-50);margin-top:2px;text-align:left}
+@media (max-width:560px){ .ba{grid-template-columns:1fr} }
