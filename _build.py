@@ -170,8 +170,6 @@ SERVICES = [
   'Screens, batteries, charging ports, speakers, logic boards and water damage on iPad and iPhone.','ipad-iphone-repair.html'),
  ('ykl-touch-bar.jpg','MacBook Touch Bar assembly ready for replacement','Touch Bar replacement',
   'Flickering, odd colours, or a Touch Bar that shows a picture but will not respond to touch.','mac-touch-bar-repair.html'),
- ('ykl-touch-id.jpg','Touch ID sensor being paired after replacement','Touch ID repair',
-  'A fingerprint sensor that will not read, on a part that is serialised and paired to your logic board.','mac-touch-id-repair.html'),
  ('svc-studio-display.jpg','Technician repairing an Apple Studio Display','Apple Studio Display',
   'Panel, backlight and power repair on the 27-inch 5K display, done in-house rather than sent away.','apple-studio-display-repair.html'),
 ]
@@ -182,7 +180,7 @@ body = phero('Mac Repair', 'Every Apple repair, under one roof',
 body += f'''
 <section class="sec sec--airy sec--band">
   <div class="wrap">
-    {sec_head('what we fix', 'Mac repair services', 'Twelve of the jobs we handle most. If your symptom is not listed, message us and describe it.')}
+    {sec_head('what we fix', 'Mac repair services', 'Eleven of the jobs we handle most. If your symptom is not listed, message us and describe it.')}
     {tiles(SERVICES, 3)}
   </div>
 </section>

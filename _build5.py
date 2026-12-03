@@ -46,7 +46,7 @@ detail('mac-touch-id-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Touch ID',
  'MacBook Touch ID repair',
  'Touch ID that will not read your fingerprint, or has stopped working altogether. It is a serialised part, so it needs the right procedure rather than a straight swap.',
- 'ykl-work-6.jpg', 'paired parts,<br>done properly',
+ 'ykl-touch-id.jpg', 'paired parts,<br>done properly',
  ['Fingerprint not recognised','No response from the sensor','Cannot unlock with Touch ID',
   'Cannot authenticate with Touch ID','Touch ID stopped suddenly','Sensor feels loose'],
  """<h2>Is your MacBook Touch ID not working?</h2>
