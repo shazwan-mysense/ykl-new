@@ -293,6 +293,7 @@ STORES = [
  ('ykl-store-6.jpg','YKL Mac Fix entrance','Petaling Jaya','Our head office and main workshop, on the 3rd and 4th floor in Section 14.',None),
  ('ykl-store-1.jpg','Parts store at YKL Mac Fix','Our parts store','Screens, batteries, flex cables and board components kept in stock so most jobs do not wait on an order.',None),
  ('ykl-store-3.jpg','The YKL Mac Fix service counter','The service counter','Bring your Mac in, describe the symptom and we take it from there. No appointment needed.',None),
+ ('ykl-store-publika.jpg','The KL Mac Solutions entrance at Publika','KL Mac Solutions, Publika','Our second service centre, at B2-1-1, 1 Jalan Dutamas. Same bench, same standard, open Monday to Sunday.',None),
 ]
 
 body = phero('About Us', 'Mac specialists, not a general phone shop',
@@ -371,7 +372,7 @@ body += f'''
 <section class="sec sec--tight">
   <div class="wrap">
     {sec_head('inside the shop', 'Our workshop', tier='sub')}
-    {tiles(STORES, 3)}
+    {tiles(STORES, 4)}
   </div>
 </section>
 
