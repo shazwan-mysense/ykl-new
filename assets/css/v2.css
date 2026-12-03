@@ -1636,15 +1636,17 @@ body{font-size:19px}
 .mega-grid{grid-template-columns:.46fr .52fr 2fr 1.62fr 1.18fr .86fr}
 
 /* ------------------------------------------------------------------ round 6 */
-/* Client asked for every paragraph justified. Hyphenation keeps the word spacing
-   even, which is what stops justified text opening rivers down the column. */
+/* Justified, but only where the paragraphs are long enough to carry it: the
+   article columns, the story blocks and the FAQ answers. On short card copy and
+   leads it just pulls the words apart, so those stay ranged left. */
 .prose p, .prose li,
-.split-copy > p:not(.script),
-.tile-b p, .dev-block-copy p, .abox p,
-.sec-head p, .phero p.lead, .loc-copy p,
-.post p, .faq-a p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-/* centred headers keep their centring, justify would fight it */
-.sec-head--c p, .head-c p{text-align:center}
+.split-copy > p:not(.script):not(.lead),
+.faq-a p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:680px){
+  .prose p, .prose li,
+  .split-copy > p:not(.script):not(.lead),
+  .faq-a p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+}
 
 /* Footer branches: name on its own line, number under it */
 .ft-branch{display:flex;flex-direction:column;gap:2px}
