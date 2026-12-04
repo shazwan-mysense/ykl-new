@@ -286,7 +286,7 @@ for i,(img,name,role) in enumerate(TEAM):
       <div class="team-card rv"{d}><div class="ph"><img src="assets/img/{img}" alt="{name}, {role} at YKL Mac Fix" loading="lazy"></div><b>{name}</b><small>{role}</small></div>'''
 team_html += '\n    </div>'
 team_html += ('\n    <p class="team-note rv">Our second service centre, '
-              '<b>KL Mac Solutions at Publika</b>, is run by the same bench to the same standard. '
+              '<b>KL MAC SOLUTIONS AT STATION PUBLIKA</b>, is run by the same bench to the same standard. '
               'Walk in at B2-1-1, 1 Jalan Dutamas, or call +60 12-755 5416.</p>')
 
 STORES = [
