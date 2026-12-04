@@ -1726,3 +1726,6 @@ body{font-size:19px}
 .rev p,.rev--lead p{font-size:clamp(16px,1.3vw,18px);line-height:1.55;letter-spacing:normal;flex:1}
 .rev--lead .rev-who,.rev-who{margin-top:auto;padding-top:14px}
 @media (max-width:900px){.rev-grid{grid-template-columns:1fr}.rev,.rev--lead{border-right:0;border-bottom:1px solid var(--line)}.rev:last-child{border-bottom:0}}
+/* 5 easy steps: centre the intro text and add space above the steps */
+#process .sec-head .lead{text-align:center;margin-left:auto;margin-right:auto;hyphens:none}
+#process .sec-head .lead{margin-top:clamp(20px,2.2vw,32px)}
