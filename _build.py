@@ -277,17 +277,15 @@ TEAM = [
  ('ykl-team-huang.jpg','Huang','Board level specialist'),
  ('ykl-team-terence.jpg','Terence','Board level specialist'),
  ('ykl-team-ah-hong.jpg','Ah Hong','Mac technician'),
- ('ykl-team-han.jpg','Han','Mac technician'),
+ ('ykl-team-han.jpg','Han','Mac technician','KL MAC SOLUTIONS AT STATION PUBLIKA'),
 ]
 team_html = '<div class="team-grid reveal-group">'
-for i,(img,name,role) in enumerate(TEAM):
+for i,(img,name,role,*branch) in enumerate(TEAM):
+    branch_html = f'<small>{branch[0]}</small>' if branch else ''   # optional 4th item: branch shown under the role
     d = f' style="--d:{i*0.05:.2f}s"' if i else ''
     team_html += f'''
-      <div class="team-card rv"{d}><div class="ph"><img src="assets/img/{img}" alt="{name}, {role} at YKL Mac Fix" loading="lazy"></div><b>{name}</b><small>{role}</small></div>'''
+      <div class="team-card rv"{d}><div class="ph"><img src="assets/img/{img}" alt="{name}, {role} at YKL Mac Fix" loading="lazy"></div><b>{name}</b><small>{role}</small>{branch_html}</div>'''
 team_html += '\n    </div>'
-team_html += ('\n    <p class="team-note rv">Our second service centre, '
-              '<b>KL MAC SOLUTIONS AT STATION PUBLIKA</b>, is run by the same bench to the same standard. '
-              'Walk in at B2-1-1, 1 Jalan Dutamas, or call +60 12-755 5416.</p>')
 
 STORES = [
  ('ykl-store-6.jpg','YKL Mac Fix entrance','Petaling Jaya','Our head office and main workshop, on the 3rd and 4th floor in Section 14.',None),
