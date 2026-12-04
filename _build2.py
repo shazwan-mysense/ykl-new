@@ -75,7 +75,7 @@ detail('mac-screen-repair.html',
  '<a href="services.html">Mac Repair</a><span>/</span>Screen replacement',
  'Mac and iPad screen replacement',
  'Cracked glass, flickering panels, dark screens and dead pixels. Most MacBook screens are done the same day, colour-matched and tested before you collect.',
- 'ykl-mac-ipad-screens.jpg', 'same day,<br>most models',
+ 'ykl-mac-ipad-screens.png', 'same day, most models',
  ['Cracked or shattered glass','Vertical or horizontal lines','Flickering backlight','Dark screen, machine still running',
   'Dead pixels or blotches','Stage light effect at the bottom','Lid will not stay on when opened','Ghosting or image retention'],
  """<h2>What we replace</h2>
