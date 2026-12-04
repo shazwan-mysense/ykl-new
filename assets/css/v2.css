@@ -1716,3 +1716,13 @@ body{font-size:19px}
 .phero-art img[src*="ykl-ipad-bench-full"]{aspect-ratio:4/2.5;object-fit:cover;object-position:center 55%}
 /* Apple Watch page: crop the tall photo into a landscape shape */
 .phero-art img[src*="ykl-watch-glass"]{aspect-ratio:4/2.5;object-fit:cover;object-position:center 50%}
+/* Home reviews: one divider line under the heading, big quote centred in its column */
+.sec-head + .rev-grid{border-top:0}
+.rev--lead{justify-content:center}
+/* Reviews: three equal columns, same text size */
+.rev-grid{grid-template-columns:repeat(3,1fr);border-top:0}
+.rev,.rev--lead{grid-row:auto;border-right:1px solid var(--line);border-bottom:0;justify-content:flex-start}
+.rev:last-child{border-right:0}
+.rev p,.rev--lead p{font-size:clamp(16px,1.3vw,18px);line-height:1.55;letter-spacing:normal;flex:1}
+.rev--lead .rev-who,.rev-who{margin-top:auto;padding-top:14px}
+@media (max-width:900px){.rev-grid{grid-template-columns:1fr}.rev,.rev--lead{border-right:0;border-bottom:1px solid var(--line)}.rev:last-child{border-bottom:0}}
