@@ -1729,3 +1729,5 @@ body{font-size:19px}
 /* 5 easy steps: centre the intro text and add space above the steps */
 #process .sec-head .lead{text-align:center;margin-left:auto;margin-right:auto;hyphens:none}
 #process .sec-head .lead{margin-top:clamp(20px,2.2vw,32px)}
+/* Devices page: space under the title, description left-aligned in 2–3 lines */
+.dev-block-copy .lead{margin-top:18px;max-width:none;text-align:left;hyphens:none}
