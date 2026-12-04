@@ -1704,3 +1704,15 @@ body{font-size:19px}
   text-align:left;hyphens:none}
 .ba-cap{font-size:13.5px;color:var(--ink-50);margin-top:2px;text-align:left}
 @media (max-width:560px){ .ba{grid-template-columns:1fr} }
+/* Bigger banner picture on the screen repair page only */
+.phero:has(img[src*="ykl-mac-ipad-screens"]) .wrap{grid-template-columns:1fr 1fr}
+/* Keyboard page: crop the tall photo into a landscape shape */
+.phero-art img[src*="ykl-bench-1-full"]{aspect-ratio:4/2.5;object-fit:cover;object-position:center 55%}
+/* Section intro text: normal spacing, no word-splitting */
+.sec-head p{text-align:left;hyphens:none}
+/* Banner paragraph: normal word spacing, no word-splitting */
+.phero p.lead{text-align:left;hyphens:none}
+/* iPad page: crop the tall photo into a landscape shape */
+.phero-art img[src*="ykl-ipad-bench-full"]{aspect-ratio:4/2.5;object-fit:cover;object-position:center 55%}
+/* Apple Watch page: crop the tall photo into a landscape shape */
+.phero-art img[src*="ykl-watch-glass"]{aspect-ratio:4/2.5;object-fit:cover;object-position:center 50%}
