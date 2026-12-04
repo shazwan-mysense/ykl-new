@@ -178,6 +178,44 @@ write('iphone-repair.html', 'iPhone Repair in Petaling Jaya &amp; Publika | YKL 
       'iPhone screen replacement, battery, charging port and board-level repair. Most jobs same day, free diagnosis, no fix no charge.',
       iphone_body)
 
+# ---------------------------------------------------------------- Apple Watch
+# Added 4 Dec 2026: Apple Watch glass repair (client brief: "no line, no dead pixel").
+# Hero photo: assets/img/ykl-watch-glass.jpg  (cropped to landscape in v2.css)
+watch_body = phero('<a href="devices.html">Devices</a><span>/</span>Apple Watch', 'Apple Watch glass repair',
+  'Cracked or chipped front glass on your Apple Watch. If the display underneath still works, we replace the glass alone. Diagnosed free, and no fix means no charge.',
+  art='ykl-watch-glass.jpg', script='new glass,<br>same watch')
+watch_body += ('''
+<section class="sec sec--airy sec--band">
+  <div class="wrap rich">
+    <div class="prose rv">
+      <h2>Glass only, when the display is sound</h2>
+      <p>On an Apple Watch the glass sits over the display rather than being one part with it, so a cracked front does not always mean a new screen. If the picture underneath still looks normal, the display has survived and we replace the glass alone, which is the cheaper repair.</p>
+      ''' + ul(['The glass is cracked or chipped, but the picture looks normal',
+                'No line across the display',
+                'No dead pixel, black patch or stuck colour',
+                'Touch still responds where you tap']) + '''
+      <p>If all of that is true, it is a glass repair. You get that answer at the free diagnosis, before any price is agreed.</p>
+      <p><img src="assets/img/ykl-watch-glass-2.jpg" alt="Apple Watch with cracked glass, ready for a glass-only repair" loading="lazy"></p>
+      <h2>When it is more than the glass</h2>
+      <p>A line across the picture, a dead pixel or a dark patch means the display itself is damaged, and new glass alone will not fix it. We check for this before quoting, so you are never charged for a glass repair that would not solve the problem, and we tell you plainly what the options are.</p>
+
+      <h2>Do not wait too long</h2>
+      <p>Cracks tend to spread, and broken edges can catch your skin. Getting the glass replaced while the display underneath is still undamaged keeps it a glass-only repair.</p>
+
+      <h2>What happens at the counter</h2>
+      ''' + ul(['Free diagnosis of the glass, the display and touch response',
+                'A clear quote before any work starts',
+                'The cracked glass replaced at our own bench',
+                'Display and touch tested before you collect']) + '''
+    </div>
+    ''' + aside_block() + '''
+  </div>
+</section>
+''' + PROCESS)
+write('apple-watch-repair.html', 'Apple Watch Glass Repair in Petaling Jaya &amp; Publika | YKL Mac Fix',
+      'Cracked Apple Watch glass replaced on its own when the display underneath is undamaged. No line, no dead pixel: glass only. Free diagnosis, no fix no charge.',
+      watch_body)
+
 # ---------------------------------------------------------------- iPad
 ipad_body = phero('<a href="devices.html">Devices</a><span>/</span>iPad', 'iPad repair',
   'Glass, screen, battery, charging port and logic board. The same bench and the same free diagnosis we give a Mac.',
