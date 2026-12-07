@@ -1731,3 +1731,5 @@ body{font-size:19px}
 #process .sec-head .lead{margin-top:clamp(20px,2.2vw,32px)}
 /* Devices page: space under the title, description left-aligned in 2–3 lines */
 .dev-block-copy .lead{margin-top:18px;max-width:none;text-align:left;hyphens:none}
+/* Water damage page: crop the tall photo into a landscape shape */
+.phero-art img[src*="ykl-water-damage-full"]{aspect-ratio:5/3;object-fit:cover;object-position:center 80%}
