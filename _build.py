@@ -381,7 +381,7 @@ write('about.html', 'About YKL Mac Fix | Apple Repair Specialists in Malaysia',
 # ============================================================ CONTACT
 BRANCHES = [
  ('pj','YKL Mac Fix &mdash; Petaling Jaya (HQ)','ykl-store-3.jpg','No 16, 3rd &amp; 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya, Selangor',
-  'Mon&ndash;Fri 10:30am&ndash;7:00pm <br> Sat 10:30am&ndash;6:00pm &middot; Sun closed','+60 3-7495 9092','+60374959092','60374959092',
+  'Mon&ndash;Fri 10:30am&ndash;7:00pm <br> Sat 10:30am&ndash;6:00pm<br>Sun closed','+60 3-7495 9092','+60374959092','60374959092',
   'https://maps.app.goo.gl/6yDADgfPHVcnMYFh7','yklonehour@gmail.com','yklmacfix'),
  ('publika','KL Mac Solutions &mdash; Publika','ykl-store-publika.jpg','B2-1-1, 1 Jalan Dutamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur',
   'Mon&ndash;Sun 11:00am&ndash;7:00pm','+60 12-755 5416','+60127555416','60127555416',
