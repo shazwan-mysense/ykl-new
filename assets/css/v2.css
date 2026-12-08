@@ -1733,3 +1733,8 @@ body{font-size:19px}
 .dev-block-copy .lead{margin-top:18px;max-width:none;text-align:left;hyphens:none}
 /* Water damage page: crop the tall photo into a landscape shape */
 .phero-art img[src*="ykl-water-damage-full"]{aspect-ratio:5/3;object-fit:cover;object-position:center 80%}
+/* "Good to know" / "What is included" lists: line up the descriptions */
+.abox ul li:has(> b){display:grid;grid-template-columns:6.6em 1fr;column-gap:12px;align-items:baseline}
+/* 5 easy steps: tidy on MacBook and laptop screens */
+.proc-i p{text-align:left;hyphens:none;max-width:none}
+@media (min-width:981px){ .proc-i b{min-height:2.6em} }
