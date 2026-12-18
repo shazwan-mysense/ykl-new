@@ -1,0 +1,57 @@
+{
+ "phero \u00b7 tagline \u00b7 statrow \u00b7 prose \u00b7 aside \u00b7 team-grid \u00b7 tiles \u00b7 proc \u00b7 cta": [
+  "about.html"
+ ],
+ "phero \u00b7 prose \u00b7 aside \u00b7 tiles \u00b7 faq \u00b7 cta": [
+  "apple-repair-ampang.html",
+  "apple-repair-bangsar-south.html",
+  "apple-repair-kuala-lumpur.html",
+  "apple-repair-mont-kiara.html",
+  "apple-repair-petaling-jaya.html",
+  "apple-repair-publika.html"
+ ],
+ "phero \u00b7 sym \u00b7 prose \u00b7 aside \u00b7 faq \u00b7 proc \u00b7 cta": [
+  "apple-studio-display-repair.html",
+  "ipad-iphone-repair.html",
+  "mac-charging-port-repair.html",
+  "mac-keyboard-trackpad-repair.html",
+  "mac-logicboard-repair.html",
+  "mac-screen-repair.html",
+  "mac-speaker-audio-repair.html",
+  "mac-ssd-ram-upgrade.html",
+  "mac-touch-bar-repair.html",
+  "mac-touch-id-repair.html",
+  "mac-water-damage-repair.html",
+  "macbook-neo-repair.html"
+ ],
+ "phero \u00b7 prose \u00b7 aside \u00b7 cta": [
+  "blog-mac-battery-health.html",
+  "blog-professional-mac-repair.html",
+  "blog-water-damage-first-hour.html"
+ ],
+ "phero \u00b7 post \u00b7 cta": [
+  "blog.html"
+ ],
+ "phero \u00b7 aside \u00b7 tiles \u00b7 cta": [
+  "contact.html"
+ ],
+ "phero \u00b7 dev-block \u00b7 sym \u00b7 mtable \u00b7 cta": [
+  "devices.html"
+ ],
+ "phero \u00b7 prose \u00b7 aside \u00b7 mtable \u00b7 proc \u00b7 cta": [
+  "imac-repair.html",
+  "ipad-repair.html"
+ ],
+ "hero \u00b7 trust \u00b7 svc \u00b7 why-split \u00b7 tagline \u00b7 proc \u00b7 statrow \u00b7 socialrow \u00b7 faq \u00b7 cta": [
+  "index.html"
+ ],
+ "phero \u00b7 prose \u00b7 ba \u00b7 aside \u00b7 mtable \u00b7 proc \u00b7 cta": [
+  "iphone-repair.html"
+ ],
+ "phero \u00b7 sym \u00b7 prose \u00b7 ba \u00b7 aside \u00b7 faq \u00b7 proc \u00b7 cta": [
+  "mac-battery-replacement.html"
+ ],
+ "phero \u00b7 tiles \u00b7 sym \u00b7 proc \u00b7 cta": [
+  "services.html"
+ ]
+}
