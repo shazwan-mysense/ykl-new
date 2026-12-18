@@ -92,9 +92,7 @@ Send a photo of the problem and describe the fault. Most quotes come back the sa
 
 The same faces you will hand your Mac to.
 
-ChrisSenior technician Ah WeiSenior technician HuangBoard level specialist TerenceBoard level specialist Ah HongMac technician HanMac technician
-
-Our second service centre, KL Mac Solutions at Publika, is run by the same bench to the same standard. Walk in at B2-1-1, 1 Jalan Dutamas, or call +60 12-755 5416.
+ChrisSenior technician Ah WeiSenior technician HuangBoard level specialist TerenceBoard level specialist Ah HongMac technician HanMac technicianKL MAC SOLUTIONS AT STATION PUBLIKA
 
 ## Our workshop
 

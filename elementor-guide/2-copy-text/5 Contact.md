@@ -60,7 +60,7 @@ Walk in during opening hours. No appointment needed.
 
 No 16, 3rd & 4th Floor, Jalan 14/20, Section 14, 46100 Petaling Jaya, Selangor
 
-Mon–Fri 10:30am–7:30pm · Sat 10:30am–6:00pm · Sun closed
+Mon–Fri 10:30am–7:00pm Sat 10:30am–6:00pm Sun closed
 - **Button / link:** +60 3-7495 9092  →  `tel:+60374959092`
 - **Button / link:** yklonehour@gmail.com  →  `mailto:yklonehour@gmail.com`
 

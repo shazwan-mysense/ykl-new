@@ -1655,3 +1655,114 @@ Free diagnosis at both service centres, and no fix means no charge. Tell us the 
 - **Button / link:** Book a repair  →  `contact.html`
 
 ---
+
+## apple-watch-repair.html
+
+**Search title:** Apple Watch Glass Repair in Petaling Jaya & Publika | YKL Mac Fix
+
+**Search description:** Cracked Apple Watch glass replaced on its own when the display underneath is undamaged. No line, no dead pixel: glass only. Free diagnosis, no fix no charge.
+
+---
+
+
+Free diagnosis, no fix no charge Same-day service on most repairs Up to 3 years warranty
+- **Button / link:** +60 3-7495 9092  →  `tel:+60374959092`
+- **Button / link:** WhatsApp us  →  `https://wa.me/60374959092`
+- **Button / link:** Home  →  `index.html`
+
+/
+- **Button / link:** Devices  →  `devices.html`
+
+/Apple Watch
+
+# Apple Watch glass repair
+
+
+Cracked or chipped front glass on your Apple Watch. If the display underneath still works, we replace the glass alone. Diagnosed free, and no fix means no charge.
+- **Button / link:** Get a free quote  →  `https://wa.me/60374959092`
+- **Button / link:** Find a branch  →  `contact.html`
+
+new glass, same watch
+
+## Glass only, when the display is sound
+
+
+On an Apple Watch the glass sits over the display rather than being one part with it, so a cracked front does not always mean a new screen. If the picture underneath still looks normal, the display has survived and we replace the glass alone, which is the cheaper repair.
+- The glass is cracked or chipped, but the picture looks normal
+- No line across the display
+- No dead pixel, black patch or stuck colour
+- Touch still responds where you tap
+
+If all of that is true, it is a glass repair. You get that answer at the free diagnosis, before any price is agreed.
+
+## When it is more than the glass
+
+
+A line across the picture, a dead pixel or a dark patch means the display itself is damaged, and new glass alone will not fix it. We check for this before quoting, so you are never charged for a glass repair that would not solve the problem, and we tell you plainly what the options are.
+
+## Do not wait too long
+
+
+Cracks tend to spread, and broken edges can catch your skin. Getting the glass replaced while the display underneath is still undamaged keeps it a glass-only repair.
+
+## What happens at the counter
+
+- Free diagnosis of the glass, the display and touch response
+- A clear quote before any work starts
+- The cracked glass replaced at our own bench
+- Display and touch tested before you collect
+
+### Free diagnosis, then a price
+
+
+Send a photo and describe the fault. Most quotes come back the same day.
+- **Button / link:** WhatsApp us  →  `https://wa.me/60374959092`
+
+### What is included
+
+- Freediagnostics and quote
+- In-houserepaired at our own bench
+- Up to 3 yearswarranty on selected repairs
+- Testedfull function check before collection
+
+### Other repairs
+
+- **Button / link:** Screen replacement  →  `mac-screen-repair.html`
+- **Button / link:** Battery replacement  →  `mac-battery-replacement.html`
+- **Button / link:** Logic board repair  →  `mac-logicboard-repair.html`
+- **Button / link:** Water damage recovery  →  `mac-water-damage-repair.html`
+- **Button / link:** All services  →  `services.html`
+
+## 5 easy steps to get your device fixed
+
+
+At YKL Mac Fix we make every repair simple, reliable and stress-free. From the first inspection to the moment you collect your device.
+
+Complimentary device inspection
+
+We assess your device carefully to identify the issue and determine the necessary repairs before proceeding.
+
+Clear and honest pricing
+
+Receive an upfront quotation based on the diagnosed problem. No unexpected charges or unnecessary repairs.
+
+Professional repair service
+
+Our experienced technicians handle every repair with care, using professional techniques to deliver dependable results.
+
+Quality testing
+
+Before returning your device, we carry out essential functionality tests to ensure everything works as expected.
+
+Collect your repaired device
+
+Your device is ready. Pick it up and get back to work with a device that has been professionally serviced.
+
+## Send us a photo. Get a price today.
+
+
+Free diagnosis at both service centres, and no fix means no charge. Tell us the symptom and we will tell you what it takes to fix it.
+- **Button / link:** WhatsApp us  →  `https://wa.me/60374959092`
+- **Button / link:** Book a repair  →  `contact.html`
+
+---

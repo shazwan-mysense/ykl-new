@@ -145,7 +145,7 @@ Your device is ready. Pick it up and get back to work with a device that has bee
 0Google reviewsRated Excellent 0Apple devices repairedAnd counting 0Service centresPetaling Jaya & Publika 0Years of warranty, up toOn selected repairs
 - **Button / link:** Facebook@yklmacfix  →  `https://www.facebook.com/yklmacfix`
 - **Button / link:** Instagram@yklmacfix  →  `https://www.instagram.com/yklmacfix/`
-- **Button / link:** TikTok12.1K followers  →  `https://www.tiktok.com/@yklmacfix`
+- **Button / link:** TikTokYKL Mac Fix 🇲🇾  →  `https://www.tiktok.com/@yklmacfix`
 - **Button / link:** YouTube@yklmacfix  →  `https://www.youtube.com/@yklmacfix`
 - **Button / link:** Threads@yklmacfix  →  `https://www.threads.net/@yklmacfix`
 
@@ -155,17 +155,17 @@ Your device is ready. Pick it up and get back to work with a device that has bee
 Rated Excellent across 1,300+ Google reviews.
 - **Button / link:** Read all reviews  →  `https://g.page/r/CRu31clAADLHEBM/review`
 
-Brought in a MacBook Pro that would not turn on after a spill. They diagnosed it free, told me exactly what was corroded and had it running again. Honest pricing.
+MacBook suddenly developed lines across the screen. They provided clear explanations, honest recommendations, and efficient service without unnecessary complications. My experience with YKL Mac Fix was truly satisfying.
 
-Sarah L. · Petaling Jaya
+Helmi Ahmad · Google review
 
-Screen replaced on my MacBook Air the same afternoon. Another shop wanted a week and more money. The colour match is perfect.
+Very impressed with YKL Mac Fix! My MacBook had suffered liquid damage, and I was concerned about the condition of its internal components. Their technicians provided a thorough diagnosis and handled the repair with great care and professionalism.
 
-Adrian H. · Kuala Lumpur
+MsBliss246 · Google review
 
-My iMac was declared dead elsewhere. YKL repaired the board instead of selling me a new machine. Explained everything without the jargon.
+My battery was no longer holding its charge properly, making it difficult to use my laptop throughout the day. If you're looking for a reliable place for MacBook battery replacement, YKL Mac Fix is definitely worth considering
 
-Muhammad F. · Shah Alam
+Nurfathiha Ahmad · Google review
 
 ## Frequently asked questions
 

@@ -17,7 +17,7 @@ GROUPS = [
    "mac-logicboard-repair.html","mac-water-damage-repair.html","mac-keyboard-trackpad-repair.html",
    "mac-ssd-ram-upgrade.html","mac-speaker-audio-repair.html","mac-charging-port-repair.html",
    "mac-touch-bar-repair.html","mac-touch-id-repair.html","ipad-iphone-repair.html",
-   "apple-studio-display-repair.html"]),
+   "apple-studio-display-repair.html","apple-watch-repair.html"]),
  ("8 Device pages",         ["imac-repair.html","ipad-repair.html","iphone-repair.html",
    "macbook-neo-repair.html"]),
  ("9 Area pages",           ["apple-repair-petaling-jaya.html","apple-repair-bangsar-south.html",

@@ -44,6 +44,7 @@ SERVICE_PAGES = [
  ("mac-touch-id-repair","MacBook Touch ID repair"),
  ("ipad-iphone-repair","iPad and iPhone repair"),
  ("apple-studio-display-repair","Apple Studio Display repair"),
+ ("apple-watch-repair","Apple Watch repair"),
 ]
 AREA_PAGES = [("apple-repair-petaling-jaya","Petaling Jaya"),("apple-repair-bangsar-south","Bangsar South"),
  ("apple-repair-mont-kiara","Mont Kiara"),("apple-repair-kuala-lumpur","Kuala Lumpur"),
@@ -138,7 +139,7 @@ BODY.append(step("Add the Mac Repair dropdown",
   p(path("Templates","Saved Templates","Add New","Section") + ", name it <code>Mega menu</code>."),
   p("One container, CSS Class <code>mega-grid</code>, with six columns inside, each CSS Class <code>mega-col</code>. "
     "Column headings use CSS Class <code>mega-top</code>, the link lists use <code>mega-list</code>. "
-    "The Mac Repair column has ten links, so give that one container the extra class "
+    "The Mac Repair column has twelve links, so give that one container the extra class "
     "<code>mega-col--split</code> and it will run in two columns by itself."),
   p("All the link names and where each one goes are in <code>Header and footer.md</code>.")))
 BODY.append(step("Make the footer template",
@@ -218,7 +219,7 @@ BODY.append(step("Why choose YKL Mac Fix",
   note("Under the panel sits the handwritten note <i>on every bench, both branches</i> — a Text Editor with "
        "CSS Class <code>script why-script</code>, using the Caveat font.")))
 BODY.append(step("Numbers, socials, reviews and FAQ",
-  shot("statrow","Four counters and the social row under them."),
+  shot("statrow","Four counters and the social row under them."), shot("revs","The reviews. These are real Google reviews - do not reword them."),
   ul("Container CSS Class <code>statrow</code> — four Counter widgets. Set them to <b>1300</b>, <b>13341</b>, <b>2</b> and <b>3</b>, each with its label underneath",
      "Container CSS Class <code>socialrow</code> — five links: Facebook, Instagram, TikTok, YouTube, Threads, all <code>@yklmacfix</code>",
      "The reviews block, CSS Class <code>revs</code>",
@@ -227,13 +228,13 @@ BODY.append(step("Numbers, socials, reviews and FAQ",
 BODY.append("</section>")
 
 # ---------------------------------------------------------------- Part 5
-BODY.append(part(5, "The four layouts that cover 25 pages",
+BODY.append(part(5, "The four layouts that cover 26 pages",
   "Build each layout once as a real page, check it, then duplicate it and swap the words. "
-  "This is where the time is saved: 25 of the 31 pages are one of these four."))
+  "This is where the time is saved: 26 of the 32 pages are one of these four."))
 
-BODY.append(step("Layout A — a service page (12 pages)",
+BODY.append(step("Layout A — a service page (13 pages)",
   shot("phero","The page hero every inside page uses."), shot("sym","The symptom chips."), shot("prose_aside","The article and the three sidebar boxes."), shot("faq","The FAQ block."),
-  p("Build <b>Mac and iPad screen replacement</b> first and get it right. The other eleven are the same shape."),
+  p("Build <b>Mac and iPad screen replacement</b> first and get it right. The other twelve are the same shape."),
   tbl(["Order","Container CSS Class","What goes in it"],
    [["1","<code>phero</code>","Breadcrumb, H1, lead, two buttons, and the photo on the right"],
     ["2","<code>sym</code>","A row of pill-shaped chips, one per symptom. Each is a Text Editor with CSS Class <code>chip</code>"],
@@ -244,7 +245,7 @@ BODY.append(step("Layout A — a service page (12 pages)",
   p("The sidebar has three boxes, each CSS Class <code>abox</code>: a dark <i>Free diagnosis, then a price</i> box "
     "(add <code>abox--dark</code>), a <i>What is included</i> list, and an <i>Other repairs</i> link list. "
     "It is the same on all twelve pages, so build it once here and copy it over."),
-  p("<b>The twelve pages:</b>"),
+  p("<b>The thirteen pages:</b>"),
   tbl(["Page title","URL"], [[t, f"/{s}/"] for s,t in SERVICE_PAGES]),
   note("Two of these have one extra block. <b>MacBook battery replacement</b> and <b>iPhone repair</b> each carry a "
        "before-and-after pair — see Step 30.")))
@@ -363,7 +364,7 @@ BODY.append("</section>")
 BODY.append(part(7, "Menus, search settings and the checks before you hand it over"))
 BODY.append(step("Build the menu",
   p(path("Appearance","Menus") + ", create one called <code>Main</code>, and add, in this order:"),
-  ul("Home","About us","Mac Repair — with the eleven service pages under it",
+  ul("Home","About us","Mac Repair — with the twelve service pages under it",
      "Devices — with the eight device anchors under it","Blog","Contact"),
   p("Then go back to the header template and point the Nav Menu widget at it.")))
 BODY.append(step("Search titles and descriptions",
@@ -391,6 +392,7 @@ BODY.append(step("Facts that must not drift",
     ["Free pickup","Across the Klang Valley. No minimum spend."],
     ["Water damage warranty","Up to 90 days, confirmed by the technician after the diagnosis. Not automatic."],
     ["Legal name","YKL Mac Fix Trading"],
+    ["Homepage reviews","Real Google reviews, copied word for word. Do not reword, shorten or invent more."],
     ["Tagline","WE FIX, YOU RELAX."]])))
 BODY.append("</section>")
 
@@ -438,7 +440,7 @@ HTML = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <div class="cover">
   <div class="k">Build guide</div>
   <h1>YKL Mac Fix</h1>
-  <h1 style="font-size:30px;color:#475467;font-weight:600">Full site, 31 pages, in Elementor</h1>
+  <h1 style="font-size:30px;color:#475467;font-weight:600">Full site, 32 pages, in Elementor</h1>
   <p class="sub">Everything needed to rebuild the approved design in WordPress. Work straight through:
      the site setup first, then the header and footer, then the pages.</p>
   <div class="meta">
@@ -450,14 +452,14 @@ HTML = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
   <h2>What is in here</h2>
   <ol>
     <li><b>Set the site up</b> — plugins, theme, colours, fonts, the CSS file, the pictures</li>
-    <li><b>The header and the footer</b> — two templates that cover all 31 pages</li>
+    <li><b>The header and the footer</b> — two templates that cover all 32 pages</li>
     <li><b>Two blocks you build once and reuse</b> — the five steps, and the closing CTA</li>
     <li><b>The home page</b> — the only page with its own shape</li>
-    <li><b>The four layouts that cover 25 pages</b> — service, area, device, blog article</li>
+    <li><b>The four layouts that cover 26 pages</b> — service, area, device, blog article</li>
     <li><b>The six one-off pages</b> — services, devices, about, contact, blog list</li>
     <li><b>Menus, search settings and the checks before you hand it over</b></li>
   </ol>
-  <div class="note"><b>Read this first.</b> 31 pages sounds like a lot. It is not: 25 of them are one of
+  <div class="note"><b>Read this first.</b> 32 pages sounds like a lot. It is not: 26 of them are one of
   four layouts, so you build four pages carefully and then duplicate. The slowest part is Part 1, and
   everything afterwards depends on getting it right, so do not rush it.</div>
 </div>
