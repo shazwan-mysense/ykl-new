@@ -66,7 +66,7 @@ BODY.append(step("Check what you have been given",
   tbl(["Folder","What it is","Used in"],
       [["<code>1-upload-images</code>","84 pictures. Upload all of them and keep the file names exactly as they are.","Step 4"],
        ["<code>2-copy-text</code>","Every word on the site, one file per page, in the order you build them. Search titles and descriptions are at the top of each page's part.","Parts 4 to 6"],
-       ["<code>3-code/site-css.css</code>","The whole look of the site as CSS.","Step 6"],
+       ["<code>3-code/</code>","The look of the site as CSS, plus one small script for the rotating headline.","Steps 6 and 15"],
        ["<code>Reference</code>","The finished site. Open it beside you while you build.","Throughout"]]),
   note("The finished site is live at <b>shazwan-mysense.github.io/ykl-new</b>. Keep it open in a "
        "second tab the whole time. If anything in this guide is unclear, that page is the answer.")))
@@ -107,6 +107,11 @@ BODY.append(step("Paste in the site CSS",
     "select all, copy, and paste the whole thing in. Click <b>Update</b>."),
   warn("Every class in that file is written twice on purpose, like <code>.svc.svc</code>. That is what makes it "
        "beat Elementor's own styling. Do not tidy it up, and do not reformat the file."),
+  note("<b>About the fade-in animations.</b> On the reference site the sections slide up as you scroll. "
+       "That is driven by the site's own JavaScript, which is not part of this build. The CSS is written so "
+       "everything is simply visible without it, so nothing disappears. If you want the movement back, use "
+       "Elementor's own <b>Motion Effects &rsaquo; Entrance Animation</b> on the containers - Fade In Up, "
+       "duration Normal. Do not add an animation plugin."),
   p("This is the step that does most of the work. From here on, when the guide tells you to put a "
     "<b>CSS Class</b> on a container, that class is what pulls the design in. Get the class wrong and the "
     "section will look like plain Elementor.")))
@@ -191,12 +196,30 @@ BODY.append(step("Hero",
   shot("hero","The finished hero. The blue words are a span with CSS Class <code>grad</code>."),
   p("Container CSS Class <code>hero hero--air</code>. Inside, in this order:"),
   ul("Text Editor, CSS Class <code>eyebrow</code> — <i>Based in Petaling Jaya</i>",
-     "Heading H1, CSS Class <code>mask</code>. The words <i>Real Expertise.</i> sit in their own span with CSS Class <code>grad</code> so they come out blue",
+     "Heading H1, CSS Class <code>h1</code>. See step 15 — the blue words rotate, so this one is not a plain heading",
      "Text Editor, CSS Class <code>lead</code>",
      "A container CSS Class <code>hero-cta</code> with the two buttons",
      "A container CSS Class <code>trust</code> with the four small claims across the bottom"),
   p("Then the product photo below, CSS Class <code>hero-shot</code>."),
   warn("The H1 must stay one H1. Do not add a second one anywhere on this page.")))
+BODY.append(step("The rotating words in the headline",
+  p("The blue part of the homepage H1 cycles through four phrases every three seconds: "
+    "<i>Real Expertise.</i>, <i>Same-Day Speed.</i>, <i>3-Year Warranty.</i>, <i>Board-Level Skill.</i> "
+    "No Elementor widget does this, so it is built as markup plus one small script."),
+  p("<b>1.</b> Set the Heading widget's HTML Tag to H1, then switch its text field to the code view and put in exactly:"),
+  p('<code>Mac Repair Backed by&lt;br&gt;&lt;span class="grad-text rotator"&gt;&lt;span class="word" '
+    'data-rotate=\'["Real Expertise.","Same-Day Speed.","3-Year Warranty.","Board-Level Skill."]\'&gt;'
+    'Real Expertise.&lt;/span&gt;&lt;/span&gt;</code>'),
+  p("<b>2.</b> Open " + path("Elementor","Custom Code","Add New Code") + ", name it <code>Hero rotator</code>, "
+    "set Location to <b>Body - End</b>, and paste in <code>3-code/hero-rotator.js</code>. "
+    "Publish it with the condition <b>Entire Site</b>."),
+  p("<b>3.</b> Load the homepage and watch it for ten seconds. The words should change four times and come back round."),
+  warn("If the words sit still, the script did not load or the markup is wrong. Check in this order: the inner "
+       "span has class <code>word</code>; the <code>data-rotate</code> value is wrapped in single quotes, because "
+       "the phrases themselves use double quotes; the Custom Code entry is published and set to Entire Site."),
+  note("The animation is switched off for anyone who has turned on reduce motion in their system settings. "
+       "That is deliberate - leave that part of the script alone.")))
+
 BODY.append(step("What we fix",
   shot("svc","Six blocks in one <code>svc</code> container. The hairlines between them are the gap, not borders."),
   p("Container CSS Class <code>sec sec--band</code>, inner <code>wrap</code>. A Heading and lead, then a container "

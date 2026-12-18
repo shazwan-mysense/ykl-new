@@ -7,10 +7,11 @@ Start with the PDF. The folders below are the materials it tells you to use.
 
 | Folder / file | What it is | Used in |
 |---|---|---|
-| **YKL Mac Fix - Full site - Elementor build guide.pdf** | The build guide. 34 numbered steps, 25 pages, with a picture of each block. | Read first |
+| **YKL Mac Fix - Full site - Elementor build guide.pdf** | The build guide. 35 numbered steps, 26 pages, with a picture of each block. | Read first |
 | `1-upload-images/` | 84 pictures, every image the site uses. Upload them all and keep the file names exactly. | Part 1, step 4 |
 | `2-copy-text/` | Every word on the site, one file per group of pages, in page order. Search titles and descriptions at the top of each page. | Parts 4–7 |
 | `3-code/site-css.css` | The whole look of the site as CSS. Paste into Site Settings → Custom CSS. | Part 1, step 6 |
+| `3-code/hero-rotator.js` | The rotating words in the homepage headline. Goes in Elementor → Custom Code. | Part 4, step 15 |
 | `guide-build/` | How the guide was made (section screenshots and the fragments they came from). Not needed to build the site. | — |
 | `tools/` | The scripts that generate the guide and the copy files. Re-run `python3 tools/guide.py` after editing. | — |
 
