@@ -55,6 +55,16 @@
   /* ---------- mobile drawer ---------- */
   var burger = document.getElementById('burger');
   var drawer = document.getElementById('drawer');
+  /* The header now sits above the open drawer so the burger-turned-X can be
+     tapped. Its height changes with the viewport and with whether the top bar
+     has scrolled away, so the drawer reserves room for whatever it measures
+     rather than a padding tuned for one width. */
+  function fitDrawer() {
+    if (!drawer || !hdr) return;
+    var b = Math.round(hdr.getBoundingClientRect().bottom);
+    drawer.style.paddingTop = Math.max(90, b + 22) + 'px';
+  }
+
   function closeDrawer() {
     if (!drawer) return;
     drawer.classList.remove('open');
@@ -69,12 +79,17 @@
       burger.classList.toggle('open', open);
       burger.setAttribute('aria-expanded', String(open));
       document.body.classList.toggle('locked', open);
+      /* after the classes, so the header is measured where it ends up */
+      if (open) fitDrawer();
       if (lenis) { open ? lenis.stop() : lenis.start(); }
     });
     drawer.addEventListener('click', function (e) { if (e.target.tagName === 'A') closeDrawer(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
   }
-  window.addEventListener('resize', function () { if (window.innerWidth > 980) closeDrawer(); });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 980) closeDrawer();
+    else if (drawer && drawer.classList.contains('open')) fitDrawer();
+  });
 
   /* ---------- scroll reveals ---------- */
   var targets = document.querySelectorAll('.rv, .mask, .zoom, .proc, .proc-track, .words, .hero-script, #stats');

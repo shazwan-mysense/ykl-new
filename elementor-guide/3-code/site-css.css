@@ -621,5 +621,7 @@ body{font-size:19px}.lead.lead{font-size:clamp(18px,1.5vw,22px);line-height:1.52
 @media (min-width:981px){.proc-i.proc-i b,.proc-i.proc-i .ykl-t-b{min-height:2.6em} }/* ---- 49. the drawer sits at z-index 95 and the header at 90, so the open
    drawer painted over the burger. On a phone that left no way to tap the menu
    shut (Escape is the only other close, and there is no Escape key there).
-   Lift the header while the drawer is open. ---- */
-body.locked .hdr.hdr{z-index:96}
+   Lift the header over the drawer. body.locked sets overflow:hidden, which
+   stops position:sticky from holding it at the top, so pin it outright for as
+   long as the drawer is open. ---- */
+body.locked .hdr.hdr{position:fixed;top:0;left:0;right:0;z-index:96}
