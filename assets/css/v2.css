@@ -1738,3 +1738,9 @@ body{font-size:19px}
 /* 5 easy steps: tidy on MacBook and laptop screens */
 .proc-i p{text-align:left;hyphens:none;max-width:none}
 @media (min-width:981px){ .proc-i b{min-height:2.6em} }
+
+/* ---- 49. the drawer sits at z-index 95 and the header at 90, so the open
+   drawer painted over the burger. On a phone that left no way to tap the menu
+   shut (Escape is the only other close, and there is no Escape key there).
+   Lift the header while the drawer is open. ---- */
+body.locked .hdr{z-index:96}

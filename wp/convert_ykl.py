@@ -82,6 +82,24 @@ def html_widget(markup, name='Decoration'):
 def text_of(el): return el.get_text().strip()
 def inner(el):   return el.decode_contents().strip()
 
+def wp_href(h):
+    """Turn a static site link into a WordPress one.
+
+    The static pages are flat files (services.html, devices.html). Left alone,
+    a browser reads "services.html" in a WP page as a hostname and the link
+    goes to http://services.html. Map them onto WordPress paths instead.
+    """
+    h = (h or '#').strip()
+    if not h or h.startswith(('#', 'http://', 'https://', '//', 'tel:',
+                              'mailto:', 'javascript:', 'wa.me', '/')):
+        return h or '#'
+    h = h[2:] if h.startswith('./') else h
+    m = re.match(r'^([A-Za-z0-9._\-/]+)\.html(.*)$', h)
+    if not m:
+        return h
+    slug, rest = m.group(1), m.group(2)
+    return ('/' + rest.lstrip('/')) if slug in ('index', 'home') else '/%s/%s' % (slug, rest.lstrip('/'))
+
 def is_icon_only(el):
     return (isinstance(el, Tag) and not text_of(el)
             and not el.find('img') and el.name not in ('img','br','input','hr'))
@@ -101,8 +119,13 @@ def leaf_widget(el):
     if tag == 'p' and len(text_of(el)) > 90:
         s.update(editor='<p>' + inner(el) + '</p>')
         return W('text-editor', s, title_of(el))
+    # Elementor can only render h1-h6, p, div and span, so <b>, <small> and the
+    # rest lose their tag. Leave a marker class behind; make_css.py teaches the
+    # ported CSS to match it wherever the stylesheet selects on the tag.
     s.update(title=inner(el),
              header_size='p' if tag=='p' else ('span' if tag in INLINE else 'div'))
+    if tag not in ('p', 'div', 'span'):
+        s['_css_classes'] = (s.get('_css_classes', '') + ' ykl-t-' + tag).strip()
     return W('heading', s, title_of(el))
 
 def text_run(t):
@@ -113,7 +136,7 @@ def button_widget(el):
     s = {'_css_classes': ' '.join(el.get('class') or []), 'size':'sm'}
     sp = el.find('span')
     s['text'] = (sp.get_text().strip() if sp else text_of(el))
-    s['link'] = {'url': el.get('href') or '#',
+    s['link'] = {'url': wp_href(el.get('href')),
                  'is_external': 'on' if el.get('target')=='_blank' else '',
                  'nofollow':'', 'custom_attributes':''}
     a = attrs(el)
@@ -137,8 +160,18 @@ def convert(el):
     if el.name in ('script','style','template'): return []
     if el.name == 'svg': return [html_widget(str(el), 'Icon')]
     if el.name == 'img': return [image_widget(el)]
-    if el.name in ('a','button') and ('btn' in cls or 'btn--wa' in cls):
-        return [button_widget(el)]
+    # NOT an Elementor Button widget: that nests an <a> with Elementor's own green
+    # chrome inside our .btn box. Keep the anchor itself, exactly like the static page.
+    if el.name in ('a','button') and ('btn' in cls or 'fab' in cls):
+        s = base_settings(el, True)
+        s['html_tag'] = 'a' if el.name == 'a' else 'div'
+        if el.name == 'a':
+            s['link'] = {'url': wp_href(el.get('href')),
+                         'is_external': 'on' if el.get('target')=='_blank' else '',
+                         'nofollow':'', 'custom_attributes':''}
+        kids = []
+        for ch in el.children: kids += convert(ch)
+        return [C(s, kids, ('Button: ' + text_of(el))[:40])]
     if el.name in ('form','input','select','textarea','details','dialog','table'):
         return [html_widget(str(el), title_of(el))]
     if el.get('aria-hidden') == 'true' or is_icon_only(el):
@@ -148,7 +181,7 @@ def convert(el):
     s = base_settings(el, True)
     s['html_tag'] = el.name if el.name in KEEP_TAGS else 'div'
     if el.name == 'a':
-        s['link'] = {'url': el.get('href') or '#',
+        s['link'] = {'url': wp_href(el.get('href')),
                      'is_external': 'on' if el.get('target')=='_blank' else '',
                      'nofollow':'', 'custom_attributes':''}
     kids = []
