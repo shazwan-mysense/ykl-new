@@ -27,9 +27,14 @@
 .elementor-widget-button .elementor-button-wrapper{ display:contents; }
 .ykl-raw.ykl-raw, .ykl-raw .elementor-widget-container{ display:contents; }
 
-/* Elementor puts the real text in .elementor-heading-title, while our classes
-   land on the widget wrapper. Make the inner element take the wrapper's type. */
+/* Elementor renders a heading as <div class="... t-h2"><h2
+   class="elementor-heading-title">, so there are two boxes where the static
+   page has one, and our classes land on the outer one. display:contents drops
+   the inner box entirely: the text still inherits the wrapper's type, and
+   display, position, padding and flex now mean what they mean on the static
+   page. The .t-<tag> twins in the ported sheet aim at the wrapper to match. */
 .elementor-widget-heading .elementor-heading-title{
+  display:contents;
   font:inherit; color:inherit; letter-spacing:inherit; line-height:inherit;
   text-transform:inherit; text-align:inherit; text-decoration:inherit; margin:0;
 }
@@ -48,3 +53,49 @@
    the wrappers out of the box tree so .hdr sticks to the page, as it does on
    the static site. */
 header.msb-header, header.msb-header > .elementor{ display:contents; }
+
+/* Elementor binds each widget to its kit typography, so rules like
+   .elementor-widget-text-editor{font-family:var(--e-global-typography-text-font-family)}
+   apply Roboto directly to the widget. That beats inheritance from body, which
+   is where our Inter stack sits, and quietly re-typesets the page in the wrong
+   face: text wraps at different points and every section ends up a different
+   height. Point the kit's families at ours and let the widgets inherit. */
+body[class*="elementor-kit-"]{
+  --e-global-typography-primary-font-family:'Inter';
+  --e-global-typography-secondary-font-family:'Inter';
+  --e-global-typography-text-font-family:'Inter';
+  --e-global-typography-accent-font-family:'Inter';
+}
+.elementor-widget-heading,
+.elementor-widget-text-editor,
+.elementor-widget-text-editor .elementor-widget-container,
+.elementor-widget-button .elementor-button{ font-family:inherit; }
+
+/* The ported sheet is scoped with html:not(#_), which adds (1,0,1) to every
+   selector, so its tag rules (h1-h6{line-height:1.15}) now outrank the
+   inherit rules above on the INNER element and it stops following its
+   wrapper: a heading whose wrapper says 1.06 renders its text at 1.15 and the
+   section grows a few px. Repeat the scope so the inner element always
+   follows the wrapper. display stays out of this on purpose, so
+   .mask > * keeps its block box and the reveal still slides. */
+html:not(#_):not(#_) .elementor-widget-heading .elementor-heading-title,
+html:not(#_):not(#_) .elementor-widget-text-editor .elementor-widget-container,
+html:not(#_):not(#_) .elementor-widget-text-editor .elementor-widget-container > p{
+  font:inherit; color:inherit; letter-spacing:inherit; line-height:inherit;
+  text-transform:inherit; text-align:inherit; text-decoration:inherit;
+  text-wrap:inherit; margin:0; padding:0;
+}
+
+/* Every Elementor widget is a block. On the static page a <b> or <small>
+   sitting on its own between two blocks is INLINE, so its line box is set by
+   the parent's line-height, not its own, and it takes a few px more room.
+   As a block widget it collapses to its own line-height and the card comes
+   out shorter. Put the inline tags back inline; as a flex or grid item, or
+   positioned, they blockify again on their own, exactly as they did before. */
+.elementor-widget.t-b, .elementor-widget.t-strong, .elementor-widget.t-em,
+.elementor-widget.t-i, .elementor-widget.t-u, .elementor-widget.t-s,
+.elementor-widget.t-small, .elementor-widget.t-span, .elementor-widget.t-mark,
+.elementor-widget.t-sup, .elementor-widget.t-sub, .elementor-widget.t-code,
+.elementor-widget.t-abbr, .elementor-widget.t-time, .elementor-widget.t-w{
+  display:inline;
+}

@@ -12,8 +12,10 @@ import io, re, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC  = os.path.join(ROOT, 'assets', 'css', 'v2.css')
 OUT  = os.path.join(ROOT, 'elementor-guide', '3-code', 'site-css.css')
+HERE = os.path.join(ROOT, 'wp')
 
 css = io.open(SRC, encoding='utf-8').read()
+css_src_for_check = css
 
 # ---- 1. strip the global reset -------------------------------------------
 # *{margin:0;padding:0;box-sizing:border-box} and friends. Only the bare
@@ -103,20 +105,47 @@ built = ''.join(res)
 # <b>, <small> and friends cannot survive as Elementor widgets, so the
 # converter leaves a .ykl-t-b / .ykl-t-small class in their place. Any rule
 # that selects on one of those tags gets a twin selector for the class.
-TAGS = ('b', 'small', 'strong', 'em', 'i', 'u')
+# Elementor renders a widget as h1-h6, p, div or span, and a container as one
+# of div/header/footer/main/article/section/aside/nav/a. Every other tag the
+# stylesheet selects on is gone in the WordPress build. The converter stamps
+# every element with .t-<tag>, so each such selector gets a twin matching that
+# class instead. A selector naming two lost tags needs all the combinations, because one
+# of them may survive on a page built by hand.
+# h1-h6, p and span are in the list too. Elementor does render those tags, but
+# it renders them INSIDE the widget: <div class="... t-h2"><h2
+# class="elementor-heading-title">. The box our CSS means to style is the
+# wrapper, not the inner element, so a rule that sets display, position or
+# padding has to reach the wrapper. The reset gives the inner element
+# display:contents so there is only ever one box, as on the static page.
+TAGS = ('b', 'small', 'strong', 'em', 'i', 'u', 'sup', 'sub', 'mark', 'code',
+        'figcaption', 'summary', 'address', 'blockquote', 'dl', 'dt', 'dd',
+        'table', 'thead', 'tbody', 'tr', 'th', 'td',
+        'textarea', 'input', 'select', 'label', 'button', 'iframe', 'w',
+        'p', 'span', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6')
 TAG_RE = {t: re.compile(r'(^|[\s>+~(])' + t + r'(?=$|[\s,:.#\[>+~)])') for t in TAGS}
 
-def twin(sel):
-    out = sel
+def twins(sel):
+    """Every combination of swapping a lost tag for its marker class."""
+    out = [sel]
     for t in TAGS:
-        out = TAG_RE[t].sub(lambda m: m.group(1) + '.ykl-t-' + t, out)
-    return out if out != sel else None
+        if not TAG_RE[t].search(sel):
+            continue
+        grown = []
+        for v in out:
+            sw = TAG_RE[t].sub(lambda m: m.group(1) + '.t-' + t, v)
+            grown.append(v)
+            if sw != v:
+                grown.append(sw)
+        out = grown
+    return out[1:]
 
 def widen(sellist):
     parts, extra = [p.strip() for p in sellist.split(',')], []
     for p in parts:
-        tw = twin(p)
-        if tw: extra.append(tw)
+        extra += twins(p)
+    # keep it sane: a selector naming many lost tags would explode
+    if len(extra) > 24:
+        extra = extra[:24]
     return ','.join(parts + extra) if extra else sellist
 
 res2, i, n, sel_start = [], 0, len(built), 0
@@ -125,7 +154,7 @@ while i < n:
     ch = built[i]
     if ch == '{':
         head = built[sel_start:i]
-        st = head.strip()
+        st = re.sub(r'^(?:\x00C\d+\x00\s*)+', '', head.strip()).strip()
         if st.startswith('@'):
             stack.append(st.split()[0].lower()); res2.append(head)
         else:
@@ -140,14 +169,119 @@ while i < n:
 res2.append(built[sel_start:])
 built = ''.join(res2)
 
+# ---- 4. lift the whole sheet above Elementor -----------------------------
+# Doubling a class gives (0,2,0). Elementor ships rules like
+# ".elementor.elementor .e-con > .elementor-widget" at (0,4,0), which beat it
+# and reinstated max-width:100% on anything we had capped. Prefixing every
+# selector with html:not(#_) adds (1,0,1) to all of them at once, so Elementor
+# can never win and our own cascade order is left exactly as it was.
+SCOPE = 'html:not(#_)'
+
+def scope_one(sel):
+    sel = sel.strip()
+    if not sel or sel.startswith('@'):
+        return sel
+    # A comment stashed between two rules rides on the front of the next
+    # selector. Prefixing in front of it would push the scope outside the
+    # real selector: "html:not(#_) /*c*/ :root" reads as a DESCENDANT :root,
+    # which matches nothing and would take every custom property with it.
+    lead = ''
+    while True:
+        m = re.match(r'^(\x00C\d+\x00\s*)', sel)
+        if not m:
+            break
+        lead += m.group(1)
+        sel = sel[m.end():]
+    if not sel or sel.startswith('@'):
+        return lead + sel
+    low = sel.lower()
+    if low.startswith('html') or low.startswith(':root'):
+        # keep it rooted: html{...} -> html:not(#_){...}
+        # :root is html, so cap it in place rather than nesting under it
+        if low.startswith(':root'):
+            return lead + ':root:not(#_)' + sel[5:]
+        for i, ch in enumerate(sel):
+            if ch in ' >+~,:[.#' and i > 0:
+                return lead + sel[:i] + ':not(#_)' + sel[i:]
+        return lead + sel + ':not(#_)'
+    return lead + SCOPE + ' ' + sel
+
+def scope_list(sellist):
+    parts, depth, cur = [], 0, ''
+    for ch in sellist:
+        if ch in '([': depth += 1
+        elif ch in ')]': depth -= 1
+        if ch == ',' and depth == 0:
+            parts.append(cur); cur = ''
+        else:
+            cur += ch
+    parts.append(cur)
+    return ','.join(scope_one(p) for p in parts)
+
+def scope_sheet(src):
+    res3, i, n, sel_start = [], 0, len(src), 0
+    stack = []
+    while i < n:
+        ch = src[i]
+        if ch == '{':
+            head = src[sel_start:i]
+            # A comment stashed between rules rides on the front of the next
+            # head, so test what follows it: otherwise an @media preceded by a
+            # comment is read as a selector and prefixed, which voids the whole
+            # block and silently drops every rule inside it.
+            st = re.sub(r'^(?:\x00C\d+\x00\s*)+', '', head.strip()).strip()
+            if st.startswith('@'):
+                stack.append(st.split()[0].lower()); res3.append(head)
+            else:
+                kf = any(a in ('@keyframes', '@-webkit-keyframes') for a in stack)
+                stack.append(None); res3.append(head if kf else scope_list(head))
+            res3.append('{'); i += 1; sel_start = i; continue
+        if ch == '}':
+            res3.append(src[sel_start:i]); res3.append('}')
+            if stack: stack.pop()
+            i += 1; sel_start = i; continue
+        i += 1
+    res3.append(src[sel_start:])
+    return ''.join(res3)
+
+built = scope_sheet(built)
+
 built = re.sub(r'\x00C(\d+)\x00', lambda m: _comments[int(m.group(1))], built)
 
 io.open(OUT, 'w', encoding='utf-8').write(built)
+
+# The converter's inline-style classes need the same lift, or Elementor's
+# (0,4,0) rules beat them too. Build the single file the staging site gets.
+INL = os.path.join(HERE, 'inline-styles.css')
+if os.path.exists(INL):
+    inl = io.open(INL, encoding='utf-8').read()
+    ic = []
+    inl = re.sub(r'/\*.*?\*/', lambda m: (ic.append(m.group(0)), '\x00C%d\x00' % (len(ic) - 1))[1], inl, flags=re.S)
+    inl = scope_sheet(inl)
+    inl = re.sub(r'\x00C(\d+)\x00', lambda m: ic[int(m.group(1))], inl)
+    io.open(os.path.join(HERE, 'wp-site.css'), 'w', encoding='utf-8').write(built + '\n' + inl)
+    print('wp/wp-site.css:', len(built) + 1 + len(inl), 'bytes')
 
 # ---- report ---------------------------------------------------------------
 print('dropped reset rules:')
 for d in dropped: print('   ', d)
 print('braces balanced:', built.count('{') == built.count('}'), built.count('{'), 'rules')
 print('bytes:', len(built))
-und = re.findall(r'(?m)^\s*(\.trust-i[^{,\n]*)\{[^}]*text-align', built)
-print('trust-i text-align selectors:', und)
+# ---- sanity: the scope step must not touch at-rules or :root -------------
+bad_at = re.findall(r'html:not\(#_\)\s*@', built)
+src_media = len(re.findall(r'@media', css_src_for_check))
+out_media = len(re.findall(r'@media', built))
+problems = []
+if bad_at:
+    problems.append('%d at-rules got the scope prefix (the whole block is void)' % len(bad_at))
+if src_media != out_media:
+    problems.append('@media count %d -> %d' % (src_media, out_media))
+if re.search(r'html:not\(#_\)\s+:root', built):
+    problems.append(':root turned into a descendant selector (all custom properties lost)')
+if built.count('{') != built.count('}'):
+    problems.append('unbalanced braces')
+print('checks:', 'OK' if not problems else 'FAILED')
+for pr in problems:
+    print('   !!', pr)
+if problems:
+    sys.exit(1)
