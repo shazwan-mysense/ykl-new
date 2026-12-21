@@ -96,6 +96,12 @@ html:not(#_):not(#_) .elementor-widget-text-editor .elementor-widget-container >
 .elementor-widget.t-i, .elementor-widget.t-u, .elementor-widget.t-s,
 .elementor-widget.t-small, .elementor-widget.t-span, .elementor-widget.t-mark,
 .elementor-widget.t-sup, .elementor-widget.t-sub, .elementor-widget.t-code,
-.elementor-widget.t-abbr, .elementor-widget.t-time, .elementor-widget.t-w{
+.elementor-widget.t-abbr, .elementor-widget.t-time, .elementor-widget.t-w,
+/* a loose run of text the converter had to give its own widget */
+.elementor-widget.t-text,
+/* and a link: inline is what <a> is on the page. Every anchor that needs to
+   be a block or a flex row (.btn, .arrow-link, a card wrapper) says so in the
+   ported sheet, which outranks this. */
+.e-con.t-a{
   display:inline;
 }
