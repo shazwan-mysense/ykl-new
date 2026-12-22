@@ -12,19 +12,24 @@ ROOT = os.path.dirname(HERE)
 M    = json.load(open(os.path.join(HERE, 'media.json')))
 BASE, MAP = M['base'], M['map']
 
-soup = BeautifulSoup(open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read(), 'html.parser')
-for c in soup.find_all(string=lambda s: isinstance(s, Comment)): c.extract()
-for p in soup.find_all('picture'): p.unwrap()
-
-# point every asset at the WordPress upload
 MISSING = set()
-for el in soup.find_all(True):
-    for a in ('src', 'data-img', 'poster'):
-        v = el.get(a)
-        if v and v.startswith('assets/img/'):
-            f = v.split('/')[-1]
-            if f in MAP: el[a] = BASE + f
-            else: MISSING.add(f)
+
+def load(filename):
+    """Read one static page and get it ready: no comments, no <picture>, and every
+       asset pointed at the WordPress upload instead of assets/img/."""
+    s = BeautifulSoup(open(os.path.join(ROOT, filename), encoding='utf-8').read(), 'html.parser')
+    for c in s.find_all(string=lambda x: isinstance(x, Comment)): c.extract()
+    for p in s.find_all('picture'): p.unwrap()
+    for el in s.find_all(True):
+        for a in ('src', 'data-img', 'poster'):
+            v = el.get(a)
+            if v and v.startswith('assets/img/'):
+                f = v.split('/')[-1]
+                if f in MAP: el[a] = BASE + f
+                else: MISSING.add('%s: %s' % (filename, f))
+    return s
+
+soup = load('index.html')
 
 _n = [0]
 def eid():
@@ -217,6 +222,18 @@ print('converting:')
 emit('header', [ubar, hdr, drawer])
 emit('footer', [ft, fab])
 emit('home',   secs)
+
+# The inner pages. Header and footer come from the two SenseBuild templates, so only the
+# sections are converted. They are done AFTER home on purpose: the ysN inline-style classes
+# are numbered in the order they are first seen, and a page added here must never renumber
+# the classes a page already on the website is using.
+PAGES = [
+    ('about', 'about.html'),
+]
+for name, filename in PAGES:
+    page = load(filename)
+    emit(name, page.body.find_all('section', recursive=False))
+
 if MISSING: print('  !! images not in the media map:', sorted(MISSING))
 json.dump(STYLES, open(os.path.join(HERE,'_inline_styles.json'),'w'))
 css = '\n'.join('.%s.%s{%s}' % (c, c, st.rstrip(';')) for st, c in STYLES.items())

@@ -175,9 +175,20 @@
   });
 
   /* ---------- mark current nav item ---------- */
-  var here = location.pathname.split('/').pop() || 'index.html';
+  /* Works for both builds: the static pages are /about.html, the WordPress ones
+     are /about/. Reduce each to its slug and compare those. */
+  function navSlug(p) {
+    p = String(p || '').split('#')[0].split('?')[0];
+    p = p.replace(/^[a-z]+:\/\/[^\/]+/i, '');
+    p = p.replace(/\.html$/i, '').replace(/\/+$/, '');
+    p = p.split('/').pop() || 'index';
+    return (p === 'home') ? 'index' : p;
+  }
+  var here = navSlug(location.pathname);
   Array.prototype.forEach.call(document.querySelectorAll('.nav > li > a'), function (a) {
-    if (a.getAttribute('href') === here) a.parentNode.classList.add('on');
+    var h = a.getAttribute('href') || '';
+    if (/^(#|tel:|mailto:|javascript:)/i.test(h)) return;
+    if (navSlug(h) === here) a.parentNode.classList.add('on');
   });
 
 

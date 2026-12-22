@@ -121,6 +121,9 @@ TAGS = ('b', 'small', 'strong', 'em', 'i', 'u', 'sup', 'sub', 'mark', 'code',
         'figcaption', 'summary', 'address', 'blockquote', 'dl', 'dt', 'dd',
         'table', 'thead', 'tbody', 'tr', 'th', 'td',
         'textarea', 'input', 'select', 'label', 'button', 'iframe', 'w',
+        # A <li> with only text in it becomes a Heading widget, so it loses its tag;
+        # one holding a link or an icon stays an <li>. The twin covers the first case.
+        'li',
         'p', 'span', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6')
 TAG_RE = {t: re.compile(r'(^|[\s>+~(])' + t + r'(?=$|[\s,:.#\[>+~)])') for t in TAGS}
 
