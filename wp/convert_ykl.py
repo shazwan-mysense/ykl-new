@@ -156,7 +156,18 @@ def html_widget(markup, name='Decoration'):
     return W('html', {'html': markup, '_css_classes': 'ykl-raw'}, name)
 
 def text_of(el): return el.get_text().strip()
-def inner(el):   return el.decode_contents().strip()
+# The measuring ids go on every element so the browser can report that element's
+# real layout, and they are read back out of the measurement file by id, never
+# out of the page. A raw HTML block is serialised whole, though, so they have to
+# come off here or they ship inside the markup.
+RE_YM = re.compile(r'\s*data-ym="[^"]*"')
+
+
+def strip_ym(markup):
+    return RE_YM.sub('', markup)
+
+
+def inner(el):   return strip_ym(el.decode_contents().strip())
 
 def wp_href(h):
     """Turn a static site link into a WordPress one.
@@ -267,7 +278,7 @@ def convert(el):
     if not isinstance(el, Tag): return []
     cls = set(el.get('class') or [])
     if el.name in ('script','style','template'): return []
-    if el.name == 'svg': mark(el, 'raw'); return [html_widget(str(el), 'Icon')]
+    if el.name == 'svg': mark(el, 'raw'); return [html_widget(strip_ym(str(el)), 'Icon')]
     if el.name == 'img': mark(el, 'image'); return [image_widget(el)]
     # NOT an Elementor Button widget: that nests an <a> with Elementor's own green
     # chrome inside our .btn box. Keep the anchor itself, exactly like the static page.
@@ -284,9 +295,9 @@ def convert(el):
         for ch in el.children: kids += convert(ch)
         return [C(s, kids, ('Button: ' + text_of(el))[:40])]
     if el.name in ('form','input','select','textarea','details','dialog','table'):
-        mark(el, 'raw'); return [html_widget(str(el), title_of(el))]
+        mark(el, 'raw'); return [html_widget(strip_ym(str(el)), title_of(el))]
     if el.get('aria-hidden') == 'true' or is_icon_only(el):
-        mark(el, 'raw'); return [html_widget(str(el), title_of(el))]
+        mark(el, 'raw'); return [html_widget(strip_ym(str(el)), title_of(el))]
     # A box whose children all sit in the line, not under one another: a breadcrumb,
     # a sentence with a link in it, a price with its currency. An Elementor container
     # is always flex or grid, so built as one every child becomes its own row and the

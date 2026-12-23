@@ -8,23 +8,23 @@ Staging: **https://wordpress-1418972-6848036.cloudwaysapps.com/**
 
 | | Done | Left |
 |---|---|---|
-| Site setup, colours, fonts, CSS | ✅ | |
+| Site setup, colours, fonts, look-and-motion CSS | ✅ | |
 | All 84 pictures uploaded | ✅ | |
 | Header and footer templates | ✅ | |
 | Home page | ✅ matches the design exactly | |
 | The other 31 pages | | **this is the job** |
 
-Start with the PDF. Part 2 is the part that matters — this site is not built the way
-Elementor normally works.
+Start with the PDF. Part 2 is the method and Part 3 is the settings for every block —
+between them they are most of the job.
 
 | Folder / file | What it is | Used in |
 |---|---|---|
-| **YKL Mac Fix - Build guide - remaining 31 pages.pdf** | The build guide. 27 steps, 21 pages. | Read first |
+| **YKL Mac Fix - Build guide - remaining 31 pages.pdf** | The build guide. 48 steps. | Read first |
 | `1-upload-images/` | The 84 pictures. **Already uploaded** — kept here as the originals. | — |
-| `2-copy-text/` | Every word on the site, one file per group of pages, in build order. Search titles and descriptions at the top of each page's part. | Parts 3–6 |
-| `3-code/site-css.css` | The whole design as CSS. **Already on staging** as Custom code 57. Here for reference only. | — |
-| `3-code/elementor-reset.css` | What makes Elementor stop fighting that CSS. **Already on staging** as Custom code 61. | — |
+| `2-copy-text/` | Every word on the site, one file per group of pages, in build order. Search titles and descriptions at the top of each page's part. | Parts 4–7 |
+| `3-code/site-css.css` | The look and the motion — colours, corners, shadows, hovers, scroll animations. No layout. **Already on staging** in Site Settings → Custom CSS. Reference only. | — |
 | `3-code/hero-rotator.js` | The rotating words in the home page headline. Already live inside Custom code 82. | — |
+| `tools/blocks.json` | The measured settings behind every table in Part 3. Regenerate with `python3 tools/blockref.py`. | — |
 | `guide-build/`, `tools/` | How the guide is generated. Re-run `python3 tools/guide.py` after editing. | — |
 
 ## How the 31 pages break down
@@ -39,15 +39,26 @@ Elementor normally works.
 | Layout D — blog article | ×3 |
 | One-offs: services, devices, about, contact, blog list | 5 |
 
-## The one thing that will break it
+## The one thing to get right
 
-The design finds its sections by the **CSS Class** on each container. The padding, gap and
-alignment boxes in Elementor's left panel **do nothing** on these pages. If a section looks
-like plain Elementor — square corners, wrong spacing, no colour — the class on that
-container is wrong or missing. Check that before you change anything else.
+Layout lives in Elementor's **left panel** — direction, gap, padding, width, columns —
+and the numbers to type are in Part 3 of the guide, measured off the approved design at
+1440, 820 and 390. The **CSS Class** box adds only the look: colours, corners, shadows,
+hovers and the scroll animations.
 
-Second most common: your change is live but you are looking at a cached copy. Purge all
-cache from the black bar, then Shift-Reload.
+So there are two different symptoms, and they have different causes:
+
+| What you see | What it is |
+|---|---|
+| Right spacing, no colour or corners | Wrong or missing CSS Class |
+| Right colour, wrong spacing | The panel settings were not typed in |
+
+Third most common, and not your fault: your change is live but you are looking at a cached
+copy. Purge all cache from the black bar, then Shift-Reload.
+
+> **Note.** An earlier version of this pack said the opposite — that the panel does nothing
+> and the class does everything. That was true of the first build and is no longer true.
+> Throw that copy away.
 
 ## Already settled
 

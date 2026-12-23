@@ -146,12 +146,26 @@ out = []
 # inner <p> was already right to the pixel, only the box around it was not.
 RAW_RESET = ('.ykl-raw,.ykl-raw *,.ykl-raw *::before,.ykl-raw *::after'
              '{margin:0;padding:0;box-sizing:border-box}\n'
+             # Elementor 4.4.3 drops the .elementor-widget-container wrapper, so the
+             # page's own <p> or <h2> is a direct child of the widget box. That box is
+             # a flex item, which makes it a block formatting context, so the child's
+             # bottom margin cannot collapse out of it and every text widget came out
+             # 12 to 15px taller than the static page. Both shapes are covered.
+             # !important on purpose: the design's own spacing for a heading is
+             # already carried by the marker-class twin, which lands on the widget
+             # box where it belongs. The same rule also matches the tag inside the
+             # box, at a higher specificity than this reset, and there it would be
+             # counted a second time, inside the box's height.
+             '.elementor-widget>p,.elementor-widget>h1,.elementor-widget>h2,'
+             '.elementor-widget>h3,.elementor-widget>h4,.elementor-widget>h5,'
+             '.elementor-widget>h6,.elementor-widget>ul,.elementor-widget>ol,'
+             '.elementor-widget>figure,'
              '.elementor-widget-container>p,.elementor-widget-container>h1,'
              '.elementor-widget-container>h2,.elementor-widget-container>h3,'
              '.elementor-widget-container>h4,.elementor-widget-container>h5,'
              '.elementor-widget-container>h6,.elementor-widget-container>ul,'
              '.elementor-widget-container>ol,.elementor-widget-container>figure'
-             '{margin:0}\n')
+             '{margin:0!important}\n')
 for m in DROP.finditer(css):
     # only drop when it is a top-level rule (not inside a media block)
     out.append(css[pos:m.start()])

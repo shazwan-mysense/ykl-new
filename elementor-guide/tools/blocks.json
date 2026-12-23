@@ -1,0 +1,1276 @@
+{
+ "sec": {
+  "ym": "about:135",
+  "tag": "section",
+  "classes": [
+   "sec",
+   "sec--band"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 84, right 0, bottom 84, left 0",
+    "top 52, right 0, bottom 52, left 0",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1429,
+    384.2
+   ],
+   "820": [
+    809,
+    402.5
+   ],
+   "390": [
+    390,
+    719.6
+   ]
+  },
+  "what": "A plain section"
+ },
+ "sec--airy": {
+  "ym": "about:169",
+  "tag": "section",
+  "classes": [
+   "sec",
+   "sec--airy"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 104, right 0, bottom 104, left 0",
+    "top 62, right 0, bottom 62, left 0",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1429,
+    1449.9
+   ],
+   "820": [
+    809,
+    1648
+   ],
+   "390": [
+    390,
+    2312.9
+   ]
+  },
+  "what": "A section with more air"
+ },
+ "sec--tight": {
+  "ym": "about:233",
+  "tag": "section",
+  "classes": [
+   "sec",
+   "sec--tight"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 60, right 0, bottom 60, left 0",
+    "top 40, right 0, bottom 40, left 0",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1429,
+    574.5
+   ],
+   "820": [
+    809,
+    942.4
+   ],
+   "390": [
+    390,
+    1620.5
+   ]
+  },
+  "what": "A tighter section"
+ },
+ "sec--band": {
+  "ym": "about:135",
+  "tag": "section",
+  "classes": [
+   "sec",
+   "sec--band"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 84, right 0, bottom 84, left 0",
+    "top 52, right 0, bottom 52, left 0",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1429,
+    384.2
+   ],
+   "820": [
+    809,
+    402.5
+   ],
+   "390": [
+    390,
+    719.6
+   ]
+  },
+  "what": "A dark band section"
+ },
+ "phero": {
+  "ym": "about:117",
+  "tag": "section",
+  "classes": [
+   "phero"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 74, right 0, bottom 78, left 0",
+    "top 48, right 0, bottom 52, left 0",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1429,
+    506.8
+   ],
+   "820": [
+    809,
+    670.2
+   ],
+   "390": [
+    390,
+    808.4
+   ]
+  },
+  "what": "The page hero"
+ },
+ "wrap": {
+  "ym": "about:118",
+  "tag": "div",
+  "classes": [
+   "wrap"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Boxed",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Width",
+    "1330px",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Row",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Columns",
+    "\u2014",
+    "1",
+    ""
+   ],
+   [
+    "Layout",
+    "Align Items",
+    "Centre",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "38px",
+    "38px",
+    ""
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "Off",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 0, right 24, bottom 0, left 24",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Margin",
+    "top 0, right auto, bottom 0, left auto",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1330,
+    354.8
+   ],
+   "820": [
+    809,
+    570.2
+   ],
+   "390": [
+    390,
+    708.4
+   ]
+  },
+  "what": "The inner width holder"
+ },
+ "sec-head": {
+  "ym": "about:196",
+  "tag": "div",
+  "classes": [
+   "sec-head"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Row",
+    "",
+    "Column"
+   ],
+   [
+    "Layout",
+    "Justify Content",
+    "Space between",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Align Items",
+    "End",
+    "",
+    "Start"
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "28px",
+    "",
+    "14px"
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "On",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 0, right 0, bottom 20, left 0",
+    "",
+    "top 0, right 0, bottom 16, left 0"
+   ],
+   [
+    "Advanced",
+    "Margin",
+    "top 0, right 0, bottom 40, left 0",
+    "top 0, right 0, bottom 26, left 0",
+    "top 0, right 0, bottom 22, left 0"
+   ]
+  ],
+  "size": {
+   "1440": [
+    1282,
+    101.9
+   ],
+   "820": [
+    761,
+    85.8
+   ],
+   "390": [
+    342,
+    110.8
+   ]
+  },
+  "what": "A section heading block"
+ },
+ "sec-head--center": {
+  "ym": "about:266",
+  "tag": "div",
+  "classes": [
+   "sec-head",
+   "sec-head--center"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Row",
+    "",
+    "Column"
+   ],
+   [
+    "Layout",
+    "Justify Content",
+    "Centre",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Align Items",
+    "End",
+    "",
+    "Start"
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "28px",
+    "",
+    "14px"
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "On",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    "top 0, right 0, bottom 16, left 0"
+   ],
+   [
+    "Advanced",
+    "Margin",
+    "top 0, right 0, bottom 40, left 0",
+    "top 0, right 0, bottom 26, left 0",
+    "top 0, right 0, bottom 22, left 0"
+   ]
+  ],
+  "size": {
+   "1440": [
+    1282,
+    149.3
+   ],
+   "820": [
+    761,
+    109.5
+   ],
+   "390": [
+    342,
+    213.2
+   ]
+  },
+  "what": "A centred section heading"
+ },
+ "tiles": {
+  "ym": "about:239",
+  "tag": "div",
+  "classes": [
+   "tiles",
+   "tiles--4",
+   "reveal-group"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Columns",
+    "4",
+    "2",
+    "1"
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "28px across, 34px down",
+    "18px across, 20px down",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 30, right 0, bottom 0, left 0",
+    "top 20, right 0, bottom 0, left 0",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1282,
+    357.5
+   ],
+   "820": [
+    761,
+    789.9
+   ],
+   "390": [
+    342,
+    1474.4
+   ]
+  },
+  "what": "A grid of tiles"
+ },
+ "tile": {
+  "ym": "about:240",
+  "tag": "article",
+  "classes": [
+   "tile",
+   "rv"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "Off",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Align Self",
+    "\u2014",
+    "Start",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    299.5,
+    326.5
+   ],
+   "820": [
+    371.5,
+    374.5
+   ],
+   "390": [
+    342,
+    329
+   ]
+  },
+  "what": "One tile"
+ },
+ "proc": {
+  "ym": "about:273",
+  "tag": "div",
+  "classes": [
+   "proc",
+   "reveal-group"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Columns",
+    "5",
+    "",
+    "2"
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1282,
+    213.6
+   ],
+   "820": [
+    761,
+    296.7
+   ],
+   "390": [
+    342,
+    800.1
+   ]
+  },
+  "what": "The numbered steps row"
+ },
+ "proc-i": {
+  "ym": "about:274",
+  "tag": "div",
+  "classes": [
+   "proc-i",
+   "rv"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 26, right 23, bottom 0, left 0",
+    "top 26, right 13, bottom 0, left 0",
+    "top 20, right 12, bottom 20, left 0"
+   ],
+   [
+    "Advanced",
+    "Align Self",
+    "\u2014",
+    "",
+    "Start"
+   ]
+  ],
+  "size": {
+   "1440": [
+    256.4,
+    213.6
+   ],
+   "820": [
+    152.2,
+    296.7
+   ],
+   "390": [
+    171,
+    266.7
+   ]
+  },
+  "what": "One numbered step"
+ },
+ "abox": {
+  "ym": "about:188",
+  "tag": "div",
+  "classes": [
+   "abox",
+   "rv"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Width",
+    "\u2014",
+    "calc((100% - 16px) * 0.5)custom",
+    "100%"
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "20px all round",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Align Self",
+    "\u2014",
+    "",
+    "Start"
+   ]
+  ],
+  "size": {
+   "1440": [
+    340,
+    240.7
+   ],
+   "820": [
+    372.5,
+    262.3
+   ],
+   "390": [
+    342,
+    242
+   ]
+  },
+  "what": "A bordered box"
+ },
+ "faq-i": {
+  "ym": "index:553",
+  "tag": "div",
+  "classes": [
+   "faq-i"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    705.1,
+    82
+   ],
+   "820": [
+    761,
+    82
+   ],
+   "390": [
+    342,
+    78.8
+   ]
+  },
+  "what": "One FAQ row"
+ },
+ "statrow": {
+  "ym": "about:137",
+  "tag": "div",
+  "classes": [
+   "statrow",
+   "reveal-group"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Columns",
+    "4",
+    "2",
+    "1"
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1282,
+    216.2
+   ],
+   "820": [
+    761,
+    297.6
+   ],
+   "390": [
+    342,
+    615.6
+   ]
+  },
+  "what": "The figures row"
+ },
+ "cta": {
+  "ym": "about:309",
+  "tag": "div",
+  "classes": [
+   "cta",
+   "rv"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Row",
+    "",
+    "Column"
+   ],
+   [
+    "Layout",
+    "Justify Content",
+    "Space between",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Align Items",
+    "Centre",
+    "",
+    "Start"
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "26px",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "On",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "46px all round",
+    "30px all round",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1282,
+    274.2
+   ],
+   "820": [
+    761,
+    296.2
+   ],
+   "390": [
+    342,
+    426.1
+   ]
+  },
+  "what": "The closing call to action"
+ },
+ "split": {
+  "ym": "about:155",
+  "tag": "div",
+  "classes": [
+   "wrap",
+   "split",
+   "split--flip"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Boxed",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Width",
+    "1330px",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Columns",
+    "2",
+    "1",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "49px",
+    "28px",
+    "26px"
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "top 0, right 24, bottom 0, left 24",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Margin",
+    "top 0, right auto, bottom 0, left auto",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    1330,
+    617.9
+   ],
+   "820": [
+    809,
+    1135.9
+   ],
+   "390": [
+    390,
+    1033
+   ]
+  },
+  "what": "A two-column split"
+ },
+ "prose": {
+  "ym": "about:171",
+  "tag": "div",
+  "classes": [
+   "prose",
+   "rv"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Width",
+    "calc((100% - 51.84px) * 0.7236)custom",
+    "100%",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "0px",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Align Self",
+    "\u2014",
+    "Start",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    890.2,
+    1241.9
+   ],
+   "820": [
+    761,
+    1231.5
+   ],
+   "390": [
+    342,
+    1676.2
+   ]
+  },
+  "what": "A long body-copy column"
+ },
+ "aside": {
+  "ym": "about:187",
+  "tag": "aside",
+  "classes": [
+   "aside"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Width",
+    "calc((100% - 51.84px) * 0.2764)custom",
+    "100%",
+    ""
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "Row",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "16px",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "Off",
+    "On",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Align Self",
+    "Start",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    340,
+    483.3
+   ],
+   "820": [
+    761,
+    262.3
+   ],
+   "390": [
+    342,
+    484.6
+   ]
+  },
+  "what": "The sidebar beside the copy"
+ },
+ "ticks": {
+  "ym": "about:164",
+  "tag": "ul",
+  "classes": [
+   "ticks",
+   "rv"
+  ],
+  "rows": [
+   [
+    "Layout",
+    "Content Width",
+    "Full Width",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Width",
+    "\u2014",
+    "82%",
+    "100%"
+   ],
+   [
+    "Layout",
+    "Direction",
+    "Column",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Gaps",
+    "10px",
+    "",
+    ""
+   ],
+   [
+    "Layout",
+    "Wrap",
+    "Off",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Padding",
+    "0px all round",
+    "",
+    ""
+   ],
+   [
+    "Advanced",
+    "Margin",
+    "top 4, right 0, bottom 18, left 0",
+    "",
+    ""
+   ]
+  ],
+  "size": {
+   "1440": [
+    616.5,
+    151.6
+   ],
+   "820": [
+    623.3,
+    151.6
+   ],
+   "390": [
+    342,
+    260.4
+   ]
+  },
+  "what": "A ticked list"
+ }
+}

@@ -70,17 +70,17 @@ BODY.append(step("The staging site, as it stands today",
    [["Theme","Hello Elementor, theme header and footer switched off","Yes"],
     ["Plugins","Elementor (free), SenseBuild, Breeze, Object Cache Pro","Yes"],
     ["Colours and fonts","Site Settings. Inter everywhere, Caveat for the handwritten notes","Yes"],
-    ["<b>57</b> YKL site styles","Custom code &mdash; the whole design as CSS, plus the Google Fonts links","<b>Never edit</b>"],
-    ["<b>61</b> YKL Elementor container reset","Custom code &mdash; makes Elementor stop fighting that CSS","<b>Never edit</b>"],
+    ["Look and motion","Site Settings &rsaquo; Custom CSS &mdash; colours, corners, shadows, hovers and the scroll animations. No layout","<b>Never edit</b>"],
+    ["<b>57</b> YKL fonts","Custom code &mdash; the Google Fonts links","<b>Never edit</b>"],
     ["<b>81</b> YKL motion guard","Custom code &mdash; stops a flash of hidden sections before the script loads","<b>Never edit</b>"],
     ["<b>82</b> YKL site script","Custom code &mdash; smooth scrolling, the FAQ, the rotating headline","<b>Never edit</b>"],
     ["<b>58</b> Main header","SenseBuild template, shows on the whole site","Yes"],
     ["<b>63</b> Main footer","SenseBuild template, shows on the whole site","Yes"],
     ["<b>67</b> Home","The home page, set as the front page","Yes"],
     ["Pictures","All 84 are in the media library already","Yes"]]),
-  warn("The four Custom code entries are the design. If you edit one, every page on the site changes at once, "
-       "including the ones that were signed off. If something looks wrong, it is almost never these &mdash; "
-       "it is a CSS Class on your container. Read Part 2 before you touch anything."),
+  warn("The Custom CSS in Site Settings and the Custom code entries apply to every page on the site at once, "
+       "the ones already signed off included. Do not edit them to fix something on your page. If a block looks "
+       "wrong, it is your container's settings or its CSS Class &mdash; read Part 2 first."),
   note("There are a few leftover pages from the install &mdash; <i>Sample Page</i>, <i>Privacy Policy</i>, "
        "<i>Elementor #7</i> and <i>#11</i>. Ignore them, or move them to Trash. They are not part of the site.")))
 
@@ -104,70 +104,98 @@ BODY.append("</section>")
 
 # ---------------------------------------------------------------- Part 2
 BODY.append(part(2, "How these pages are put together",
-  "This is the most important part of the guide. The way this site is built is not the way Elementor normally "
-  "works, and if you build a page the normal way it will come out wrong. Ten minutes here saves you a day."))
+  "This is the most important part of the guide. Ten minutes here saves you a day, and it has changed since "
+  "the first version of these steps, so read it even if you have built on this site before."))
 
-BODY.append(step("The design comes from the CSS Class box, not the left panel",
-  p("Normally in Elementor you set a container's layout in the left panel &mdash; direction, gap, padding, "
-    "width. <b>On this site those boxes do nothing.</b> The design is held in the CSS file (entry 57), and it "
-    "finds each block by the <b>CSS Class</b> on its container."),
-  p("So building a section is really just two things:"),
-  ul("Make the containers in the right order, nested the right way",
-     "Put the right <b>CSS Class</b> on each one &mdash; " + path("Advanced", "CSS Classes")),
-  tbl(["If you...","What happens"],
-   [["Put the right class on","The block arrives finished &mdash; spacing, colour, corners, the lot"],
-    ["Put the wrong class on, or none","You get plain Elementor: square corners, grey text, wrong spacing"],
-    ["Change padding or gap in the left panel","Nothing happens. The CSS is stronger"],
-    ["Try to fix it with your own CSS","It fights the design. Do not. Find the wrong class instead"]]),
-  warn("<b>Almost every problem you will have on this build is a wrong or missing CSS Class.</b> "
-       "When a section looks like plain Elementor, do not start adjusting settings &mdash; check the class "
-       "against this guide first. That one habit will save you most of your debugging."),
-  note("This also means the team cannot restyle these pages from the editor later. That is a known trade-off "
-       "and it was accepted for this build, because it is what makes the pages match the design exactly.")))
+BODY.append(step("Layout goes in the left panel. The class carries the look",
+  p("Every container on this site is a real Elementor container. Its direction, its gap, its padding, its "
+    "width and how many columns it has are set in the <b>left panel</b>, the same as any other Elementor "
+    "site, and you can see and change them there."),
+  p("What the <b>CSS Class</b> box adds is the look: the colours, the corners, the shadows, the hover states "
+    "and the scroll animations. Nothing about where a box sits or how big it is."),
+  tbl(["What you want to change","Where it lives"],
+   [["Direction, gap, padding, width, columns, alignment","The left panel, on your container"],
+    ["Font size, weight, line height, colour of a heading or paragraph","The left panel, on that widget"],
+    ["Background colour, border, corner radius, shadow","The CSS Class"],
+    ["Hover states and the fade-in on scroll","The CSS Class"],
+    ["Anything on more than one page at once","Neither &mdash; tell Shazwan"]]),
+  warn("An older version of these steps said the opposite &mdash; that the padding and gap boxes do nothing "
+       "and everything comes from the class. That was true of the first build and it is no longer true. "
+       "If you have a copy of that version, throw it away."),
+  note("This is why the home page, About, Services and Contact can now be edited in the panel like a normal "
+       "page. If you open one and the panel seems to do nothing, stop and tell Shazwan before you build on "
+       "top of it &mdash; that page has not been converted yet.")))
+
+BODY.append(step("How to read the settings tables in Part 3",
+  p("Part 3 lists, for every block in the design, exactly what to put in the panel. The numbers come out of "
+    "the finished design itself, measured at each width, so they are not approximations &mdash; typing them "
+    "in gives you the design."),
+  p("Each table has three value columns:"),
+  tbl(["Column","What it means","Which tab in Elementor"],
+   [["<b>Desktop</b>","The normal value. Type it with the Desktop view selected","&mdash;"],
+    ["<b>Tablet</b>","Only if it differs. Switch to Tablet first, then type it","Tablet Portrait (up to 1024px)"],
+    ["<b>Mobile</b>","Only if it differs from Tablet","Mobile Portrait (up to 767px)"]]),
+  p("An <b>empty</b> Tablet or Mobile cell means <i>leave it alone</i> &mdash; Elementor carries the wider "
+    "value down by itself, and typing it again only makes the page heavier. A dash (&mdash;) in the Desktop "
+    "column means that box is not set at that width."),
+  warn("Set the responsive values with the right view selected. If you switch to Mobile and change a padding "
+       "while Desktop is selected, you have just changed every width at once, and the desktop page you "
+       "already checked is now wrong."),
+  note("Padding and margin are written as <i>top, right, bottom, left</i>, the same order as the four boxes "
+       "in the panel. Unlink them (the chain icon) before you type four different numbers.")))
 
 BODY.append(step("The five things every page is made of",
   p("The whole home page &mdash; all of it &mdash; is built from five element types. You will not need "
     "anything else, and most of them are not available anyway, because this site runs Elementor free "
     "with no Pro:"),
   tbl(["Element","Used for","How many on the home page"],
-   [["<b>Container</b>","Every section, row, column and card. This is what carries the CSS Class","193"],
+   [["<b>Container</b>","Every section, row, column and card","193"],
     ["<b>Heading</b>","Every heading, and also short lines of text that the design styles on their own","123"],
     ["<b>Image</b>","Photographs and logos","41"],
     ["<b>HTML</b>","Anything a widget cannot produce &mdash; see the next step","44"],
     ["<b>Text Editor</b>","Paragraphs and lead lines","20"]]),
   warn("Do not reach for a Toggle, Accordion, Counter, Icon, Icon Box, Form, Posts or Nav Menu widget. "
        "Some are Elementor Pro and are not installed; the rest do not produce the markup the design expects, "
-       "so the CSS will not find them. The home page uses none of them.")))
+       "so the look will not find them. The home page uses none of them.")))
 
 BODY.append(step("When to use an HTML widget",
   p("Several parts of this design are markup no Elementor widget makes. For those, drop in an <b>HTML</b> "
-    "widget and paste the markup from the copy file. The CSS does the rest."),
+    "widget and paste the markup from the copy file."),
   tbl(["Part of the design","Why it is an HTML widget"],
    [["The FAQ questions","They open and close by the site's own script, not an Elementor Accordion"],
     ["The model tables","152 rows of real table markup, already written out in <code>3 Devices.md</code>"],
     ["The symptom chips","A plain row of tagged words"],
-    ["The counters (1,300+ and so on)","Plain numbers the CSS sizes &mdash; not a Counter widget"],
+    ["The counters (1,300+ and so on)","Plain numbers &mdash; not a Counter widget"],
     ["The rotating words in the home page headline","Needs a <code>data-rotate</code> attribute on a span"],
     ["Any <code>&lt;details&gt;</code> &ldquo;Show all&rdquo; block","Opens and closes with no script at all"]]),
   p("All of this markup is already written for you in the copy files. Paste it in exactly &mdash; do not "
     "retype it and do not let the editor reformat it."),
-  note("In the HTML widget, paste into the code box as-is. If you paste markup into a <b>Text Editor</b> "
-       "instead, switch that widget to its <b>Text</b> tab first, or WordPress will show your tags as words.")))
+  note("An HTML widget brings its own markup, so it does not take panel settings the way a container does. "
+       "Give it the CSS Class the block reference shows and nothing else.")))
+
+BODY.append(step("A heading widget and the box around it",
+  p("Elementor draws a heading as a box with the heading itself inside it. Both can carry spacing, and the "
+    "design puts the spacing on the <b>box</b>."),
+  p("What this means for you: set a heading's size, weight, line height and colour in "
+    + path("Style", "Typography") + " on the widget, and set any space above or below it in "
+    + path("Advanced", "Margin") + " on the same widget. Do not try to space headings by putting empty "
+    "containers between them."),
+  note("Pick the right tag while you are there. " + path("Content", "HTML Tag") + " &mdash; the block "
+       "reference says which one each heading is. A page has exactly one H1.")))
 
 BODY.append(step("Five things that will catch you out",
-  p("These all came up while the home page was being built. Each one looks like a different problem than it is."),
+  p("These all came up while the first pages were being built. Each one looks like a different problem than it is."),
   tbl(["What you see","What it actually is","What to do"],
-   [["A section looks like plain Elementor","Wrong or missing CSS Class","Check the class against this guide"],
+   [["A block has the right spacing but no colour or corners","Wrong or missing CSS Class","Check the class against Part 3"],
+    ["A block is the right colour but the spacing is wrong","The panel settings were not typed in","Check the settings table in Part 3"],
     ["Your change does not show on the live page","Breeze served a saved copy of the page","Purge all cache, then Shift-Reload"],
-    ["Text is in the wrong typeface, and lines wrap in the wrong places","A widget is using Elementor's own font instead of Inter","Tell Shazwan. Do not fix it on the page &mdash; it is a site-wide setting"],
-    ["A heading sits a few pixels too low, or too tall","Elementor puts a second box inside every heading","Tell Shazwan. Same reason: it is fixed site-wide, not per page"],
-    ["A word or a link that should sit inside a sentence is on its own line","It was given its own widget, so it became its own block","Put it back in the same Text Editor as the sentence around it"]]),
-  warn("The last three are fixed in the site-wide CSS, not on your page. If you hit one, say so rather than "
-       "working around it &mdash; a workaround on one page will not match the other thirty-one.")))
+    ["It is right on desktop and wrong on a phone","A responsive value was typed with Desktop selected","Switch view first, then fix both"],
+    ["A word or link that should sit inside a sentence is on its own line","It was given its own widget, so it became its own block","Put it back in the same Text Editor as the sentence around it"]]),
+  warn("If a problem turns out to be the same on more than one page, stop and say so rather than fixing it "
+       "on yours. A workaround on one page will not match the other thirty-one.")))
 
 BODY.append(step("Before you call a page done",
-  p("Run this on the published page, not in the editor. The editor does not load the design, so a page can "
-    "look right there and be wrong to visitors."),
+  p("Run this on the published page, not in the editor."),
   ul("Purge the cache, then open the page in a normal tab",
      "Put it beside the same page on the reference site and compare the blocks top to bottom",
      "Look at it at <b>1440px</b> wide, at <b>820px</b>, and on a phone",
@@ -181,35 +209,78 @@ BODY.append(step("Before you call a page done",
 BODY.append("</section>")
 
 # ---------------------------------------------------------------- Part 3
-BODY.append(part(3, "Two blocks you build once and reuse",
-  "These two sit at the bottom of almost every page. Build each once, save it, and you place it with two "
-  "clicks for the rest of the build instead of rebuilding it thirty times."))
-BODY.append(step("Build the five steps block",
-  p("Build it on your first page, then right-click the container and choose <b>Save as Template</b>. "
-    "Name it <code>5 easy steps</code>."),
-  shot("proc","Five columns. The connecting line is drawn by the CSS."),
-  p("One container CSS Class <code>sec</code>, inner container CSS Class <code>wrap</code>. Inside:"),
-  ul("A Heading, <i>5 easy steps to get your device fixed</i>, CSS Class <code>h2</code>",
-     "A Text Editor under it with the lead line, CSS Class <code>lead</code>",
-     "A container CSS Class <code>proc</code> holding <b>five</b> containers, each CSS Class <code>proc-i</code>"),
-  p("Each of the five holds its icon (an HTML widget, CSS Class <code>proc-ic</code>), a Heading and a Text "
-    "Editor. The thin blue line joining them is drawn by the CSS &mdash; you do not build it."),
-  p("The five headings and their text are in <code>1 Home.md</code>."),
-  note("It has to be exactly five. The CSS spaces the connecting line for five, so with four or six it will "
-       "not line up.")))
-BODY.append(step("Build the closing call-to-action block",
-  p("Same again, saved as <code>Closing CTA</code>."),
-  shot("cta","The closing CTA, used at the bottom of every page."),
-  p("One container CSS Class <code>cta</code> holding a Heading (<i>Send us a photo. Get a price today.</i>), "
-    "a Text Editor, and two links: <i>WhatsApp us</i> with CSS Class <code>btn btn--wa</code> and "
-    "<i>Book a repair</i> with CSS Class <code>btn btn--ghost</code>."),
-  p("The dark background and the rounded corners come from the CSS."),
-  note("The buttons are links, not Button widgets &mdash; same reason as everything else: the CSS is looking "
-       "for an <code>&lt;a&gt;</code> with those classes.")))
+# The settings in this part are not typed out by hand. blockref.py reads the
+# finished design at 1440, 820 and 390 and writes blocks.json; the tables below
+# are printed from it. So the guide and the build cannot drift apart: if the
+# design changes, re-run blockref.py and rebuild this document.
+BLOCKS_JSON = os.path.join(HERE, "blocks.json")
+BLOCKS = json.load(open(BLOCKS_JSON)) if os.path.exists(BLOCKS_JSON) else {}
+
+# What each block is for, and the CSS Class to put on it, in build order.
+BLOCK_NOTES = [
+  ("sec",              "A plain section", "The ordinary full-width band. Most sections are this."),
+  ("sec--airy",        "A section with more air", "Same thing with more room top and bottom. The class is <code>sec sec--airy</code> &mdash; both."),
+  ("sec--tight",       "A tighter section", "Less room top and bottom. Class <code>sec sec--tight</code>."),
+  ("sec--band",        "A dark band", "A section on the dark background. Class <code>sec sec--band</code>."),
+  ("phero",            "The page hero", "The top block of every inside page."),
+  ("wrap",             "The inner width holder", "Goes straight inside a section and holds everything else. This is what stops the content touching the window edge."),
+  ("sec-head",         "A section heading block", "The heading and its lead line, above the content of a section."),
+  ("sec-head--center", "A centred section heading", "Same, centred. Class <code>sec-head sec-head--center</code>."),
+  ("tiles",            "A grid of cards", "The card grid. The number of columns is a real setting, and it changes at each width."),
+  ("tile",             "One card", "Goes inside <code>tiles</code>. Do not set a width on it &mdash; the grid places it."),
+  ("proc",             "The numbered steps row", "Holds exactly five <code>proc-i</code> boxes."),
+  ("proc-i",           "One numbered step", "Icon, heading, one line of text."),
+  ("abox",             "A bordered box", "The sidebar boxes. Add <code>abox--dark</code> for the dark one."),
+  ("faq-i",            "One FAQ row", "Built as HTML, not containers &mdash; the settings here are for the box around it."),
+  ("statrow",          "The figures row", "The four counters."),
+  ("cta",              "The closing call to action", "The dark block at the bottom of every page."),
+  ("split",            "A two-column split", "Copy on one side, a picture on the other."),
+  ("prose",            "A long body-copy column", "The article itself on a service, area, device or blog page."),
+  ("aside",            "The sidebar beside the copy", "The three boxes next to the article. It must not stretch to the article's height &mdash; see its Align Self."),
+  ("ticks",            "A ticked list", "The check-marked lists. The marks are drawn by the class."),
+]
+
+def block_table(key):
+    b = BLOCKS.get(key)
+    if not b:
+        return note("No measurement for <code>.%s</code> &mdash; ask Shazwan to re-run blockref.py." % key)
+    rows = [[r[0], "<b>%s</b>" % r[1], r[2] or "", r[3] or "", r[4] or ""] for r in b["rows"]]
+    if not rows:
+        return note("Nothing to set in the panel for this one &mdash; the CSS Class does all of it.")
+    return tbl(["Tab", "Box", "Desktop", "Tablet", "Mobile"], rows)
+
+BODY.append(part(3, "What to put in the panel, block by block",
+  "Every block in the design, with the settings to type into the left panel. The numbers were measured off "
+  "the finished design at each width, so a block built from its table here comes out matching. Keep this "
+  "part open while you build."))
+
+BODY.append(step("How a page is stacked",
+  p("Every page on this site is the same three layers, from the outside in:"),
+  tbl(["Layer","What it is","CSS Class"],
+   [["1","The section &mdash; a full-width band that holds one idea","<code>sec</code> and its variants"],
+    ["2","The wrap &mdash; keeps the content off the window edge and centres it","<code>wrap</code>"],
+    ["3","The content &mdash; headings, text, pictures, card grids","varies"]]),
+  p("So the first two containers of every section are always the same two, and they always take the same "
+    "settings. Build those two, then fill them."),
+  warn("Do not put content straight into a section. Without the wrap it runs to the window edges on a wide "
+       "screen and touches the sides on a phone.")))
+
+for _key, _title, _what in BLOCK_NOTES:
+    _b = BLOCKS.get(_key)
+    _size = ""
+    if _b:
+        _s = _b.get("size", {})
+        if _s.get("1440"):
+            _size = p("As built, this block is <b>%d&times;%d</b> at 1440px wide." %
+                      (round(_s["1440"][0] or 0), round(_s["1440"][1] or 0)))
+    BODY.append(step(".%s  \u2014  %s" % (_key, _title),
+      p(_what),
+      _size or "",
+      block_table(_key)))
 BODY.append("</section>")
 
 # ---------------------------------------------------------------- Part 4
-BODY.append(part(4, "The four layouts that cover 26 pages",
+BODY.append(part(5, "The four layouts that cover 26 pages",
   "This is where the time is saved. Build each layout once as a real page, check it properly, then duplicate "
   "it and swap the words. 26 of the 31 pages left are one of these four."))
 
@@ -276,7 +347,7 @@ BODY.append(step("Duplicating a layout",
 BODY.append("</section>")
 
 # ---------------------------------------------------------------- Part 5
-BODY.append(part(5, "The six one-off pages",
+BODY.append(part(6, "The six one-off pages",
   "These do not fit a layout. Build them after the repeatable ones, when you are quick with the containers."))
 BODY.append(step("Mac Repair &mdash; the services page",
   shot("tiles","The services page cards."),
@@ -363,7 +434,7 @@ BODY.append(step("Blog list",
 BODY.append("</section>")
 
 # ---------------------------------------------------------------- Part 6
-BODY.append(part(6, "The menu, the search settings and the hand-over"))
+BODY.append(part(7, "The menu, the search settings and the hand-over"))
 BODY.append(step("Build the menu",
   p(path("Appearance","Menus") + ", create one called <code>Main</code>, and add, in this order:"),
   ul("Home","About us","Mac Repair &mdash; with the thirteen service pages under it",

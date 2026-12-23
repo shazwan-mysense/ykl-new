@@ -20,6 +20,24 @@ NAMES = json.load(open(os.path.join(
 OK_CONTAINER = set(NAMES['elements']['container']) | set(NAMES['common'])
 OK_HEADING   = set(NAMES['elements']['heading'])   | set(NAMES['common'])
 OK_TEXT      = set(NAMES['elements']['text-editor']) | set(NAMES['common'])
+
+
+def known(key, ok):
+    """Is this a real setting name for this element?
+
+    names.json was read from a live install, where a responsive control is
+    declared once and Elementor makes padding_tablet and padding_mobile from it
+    at run time. So the suffixed names are not in the list, and a plain
+    membership test threw away every tablet and mobile value this emitter
+    produced - the build came out desktop-only and nobody saw it, because the
+    comparison runs were all at 1440.
+    """
+    if key in ok:
+        return True
+    for suf in ('_tablet', '_mobile', '_laptop', '_widescreen'):
+        if key.endswith(suf) and key[:-len(suf)] in ok:
+            return True
+    return False
 FONTS        = set(NAMES['fonts'])
 
 W_DESK, W_TAB, W_MOB = '1440', '820', '390'
@@ -211,6 +229,26 @@ def _width(recs, parent_recs, sibs=1):
     return out
 
 
+def _self_align(out, recs, parent_recs):
+    """Say so when a box does not stretch to the height of its row.
+
+    A row of boxes stretches its children to the tallest by default, in flex and in
+    grid alike. The design often does not want that - a short sidebar next to a long
+    article stays short - and the static page says so with align-self on the child or
+    align-items on the row. Read back from the measurement: a child shorter than the
+    row it sits in was never stretched, so it is pinned to the start.
+    """
+    for wkey in (W_DESK, W_TAB, W_MOB):
+        r, pr = recs.get(wkey), (parent_recs or {}).get(wkey)
+        if not r or not pr: continue
+        pd, pdir = effective(pr)
+        if pd not in ('flex', 'inline-flex', 'grid') or pdir not in ('row', 'row-reverse'):
+            continue
+        inside = (pr.get('h') or 0) - (px(g(pr, 'pt')) or 0) - (px(g(pr, 'pb')) or 0)
+        if inside > 2 and (r.get('h') or 0) < inside - 2:
+            out['_flex_align_self' + SUF[wkey]] = 'flex-start'
+
+
 def _recentre(out, recs, parent_recs):
     """Put back the "auto" that the browser reported as pixels.
 
@@ -244,7 +282,8 @@ def container(recs, parent_recs=None, sibs=1):
                 out[k + SUF[wkey]] = v
     out.update(_width(recs, parent_recs, sibs))
     _recentre(out, recs, parent_recs)
-    return {k: v for k, v in out.items() if k in OK_CONTAINER}
+    _self_align(out, recs, parent_recs)
+    return {k: v for k, v in out.items() if known(k, OK_CONTAINER)}
 
 
 # ---------- widgets ----------
@@ -291,7 +330,7 @@ def widget(recs, kind='heading'):
         out['align'] = {'left': 'left', 'center': 'center', 'right': 'right',
                         'justify': 'justify'}.get(r.get('ta'), '')
     ok = OK_HEADING if kind == 'heading' else OK_TEXT
-    return {k: v for k, v in out.items() if k in ok and v not in ('', None)}
+    return {k: v for k, v in out.items() if known(k, ok) and v not in ('', None)}
 
 
 # ---------- loading the measurements ----------
