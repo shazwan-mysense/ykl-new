@@ -1,0 +1,34 @@
+/* YKL: the font size each widget box needs so its own ch and em lengths
+   come out right. Elementor puts the type on the heading inside the box. */
+.ykl-fs-11_5.ykl-fs-11_5{font-size:11.5px}
+.ykl-fs-12_5.ykl-fs-12_5{font-size:12.5px}
+.ykl-fs-12_96.ykl-fs-12_96{font-size:12.96px}
+.ykl-fs-13_536.ykl-fs-13_536{font-size:13.536px}
+.ykl-fs-14.ykl-fs-14{font-size:14px}
+.ykl-fs-14_5.ykl-fs-14_5{font-size:14.5px}
+.ykl-fs-14_688.ykl-fs-14_688{font-size:14.688px}
+.ykl-fs-15.ykl-fs-15{font-size:15px}
+.ykl-fs-15_12.ykl-fs-15_12{font-size:15.12px}
+.ykl-fs-15_264.ykl-fs-15_264{font-size:15.264px}
+.ykl-fs-15_5.ykl-fs-15_5{font-size:15.5px}
+.ykl-fs-16.ykl-fs-16{font-size:16px}
+.ykl-fs-17.ykl-fs-17{font-size:17px}
+.ykl-fs-17_28.ykl-fs-17_28{font-size:17.28px}
+.ykl-fs-18.ykl-fs-18{font-size:18px}
+.ykl-fs-19.ykl-fs-19{font-size:19px}
+.ykl-fs-21.ykl-fs-21{font-size:21px}
+.ykl-fs-21_6.ykl-fs-21_6{font-size:21.6px}
+.ykl-fs-22.ykl-fs-22{font-size:22px}
+.ykl-fs-24.ykl-fs-24{font-size:24px}
+.ykl-fs-26.ykl-fs-26{font-size:26px}
+.ykl-fs-33.ykl-fs-33{font-size:33px}
+.ykl-fs-34.ykl-fs-34{font-size:34px}
+.ykl-fs-35.ykl-fs-35{font-size:35px}
+.ykl-fs-40.ykl-fs-40{font-size:40px}
+.ykl-fs-49.ykl-fs-49{font-size:49px}
+.ykl-fs-58.ykl-fs-58{font-size:58px}
+.ykl-fs-59.ykl-fs-59{font-size:59px}
+.ykl-fs-74.ykl-fs-74{font-size:74px}
+.ykl-fs-9_5.ykl-fs-9_5{font-size:9.5px}
+@media(max-width:1024px){.ykl-fs-t-11_5.ykl-fs-t-11_5{font-size:11.5px}.ykl-fs-t-12.ykl-fs-t-12{font-size:12px}.ykl-fs-t-12_5.ykl-fs-t-12_5{font-size:12.5px}.ykl-fs-t-14.ykl-fs-t-14{font-size:14px}.ykl-fs-t-14_5.ykl-fs-t-14_5{font-size:14.5px}.ykl-fs-t-15.ykl-fs-t-15{font-size:15px}.ykl-fs-t-15_5.ykl-fs-t-15_5{font-size:15.5px}.ykl-fs-t-16.ykl-fs-t-16{font-size:16px}.ykl-fs-t-17.ykl-fs-t-17{font-size:17px}.ykl-fs-t-18.ykl-fs-t-18{font-size:18px}.ykl-fs-t-19.ykl-fs-t-19{font-size:19px}.ykl-fs-t-21.ykl-fs-t-21{font-size:21px}.ykl-fs-t-21_32.ykl-fs-t-21_32{font-size:21.32px}.ykl-fs-t-24.ykl-fs-t-24{font-size:24px}.ykl-fs-t-26.ykl-fs-t-26{font-size:26px}.ykl-fs-t-26_24.ykl-fs-t-26_24{font-size:26.24px}.ykl-fs-t-32_8.ykl-fs-t-32_8{font-size:32.8px}.ykl-fs-t-37_72.ykl-fs-t-37_72{font-size:37.72px}.ykl-fs-t-39_36.ykl-fs-t-39_36{font-size:39.36px}.ykl-fs-t-45_1.ykl-fs-t-45_1{font-size:45.1px}.ykl-fs-t-9_5.ykl-fs-t-9_5{font-size:9.5px}}
+@media(max-width:767px){.ykl-fs-m-11_5.ykl-fs-m-11_5{font-size:11.5px}.ykl-fs-m-12.ykl-fs-m-12{font-size:12px}.ykl-fs-m-12_5.ykl-fs-m-12_5{font-size:12.5px}.ykl-fs-m-14.ykl-fs-m-14{font-size:14px}.ykl-fs-m-14_5.ykl-fs-m-14_5{font-size:14.5px}.ykl-fs-m-15.ykl-fs-m-15{font-size:15px}.ykl-fs-m-15_5.ykl-fs-m-15_5{font-size:15.5px}.ykl-fs-m-16.ykl-fs-m-16{font-size:16px}.ykl-fs-m-17.ykl-fs-m-17{font-size:17px}.ykl-fs-m-18.ykl-fs-m-18{font-size:18px}.ykl-fs-m-19.ykl-fs-m-19{font-size:19px}.ykl-fs-m-21.ykl-fs-m-21{font-size:21px}.ykl-fs-m-24.ykl-fs-m-24{font-size:24px}.ykl-fs-m-26.ykl-fs-m-26{font-size:26px}.ykl-fs-m-30.ykl-fs-m-30{font-size:30px}.ykl-fs-m-34.ykl-fs-m-34{font-size:34px}.ykl-fs-m-35.ykl-fs-m-35{font-size:35px}.ykl-fs-m-39.ykl-fs-m-39{font-size:39px}.ykl-fs-m-9_5.ykl-fs-m-9_5{font-size:9.5px}}
