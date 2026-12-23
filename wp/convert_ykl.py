@@ -228,7 +228,9 @@ emit('home',   secs)
 # are numbered in the order they are first seen, and a page added here must never renumber
 # the classes a page already on the website is using.
 PAGES = [
-    ('about', 'about.html'),
+    ('about',    'about.html'),
+    ('services', 'services.html'),
+    ('contact',  'contact.html'),
 ]
 for name, filename in PAGES:
     page = load(filename)

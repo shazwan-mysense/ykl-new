@@ -26,9 +26,18 @@ DROP = re.compile(r'(?m)^\s*(\*(\s*,\s*\*::?(before|after))*)\s*\{[^}]*\}\s*')
 kept, dropped = [], []
 pos = 0
 out = []
+# Dropping it outright leaves one gap: a raw HTML widget (.ykl-raw) holds the
+# static page's own markup, with none of Elementor's boxes, so inside one the
+# reset is exactly right and its absence shows — a <p> keeps the theme's
+# bottom margin, a form control keeps the browser's padding. Put the reset back
+# scoped to .ykl-raw. Every rule in this sheet that sets spacing does so through
+# a class, and step 2 doubles that class, so those rules still outrank this.
+RAW_RESET = ('.ykl-raw,.ykl-raw *,.ykl-raw *::before,.ykl-raw *::after'
+             '{margin:0;padding:0;box-sizing:border-box}\n')
 for m in DROP.finditer(css):
     # only drop when it is a top-level rule (not inside a media block)
     out.append(css[pos:m.start()])
+    out.append(RAW_RESET)
     dropped.append(' '.join(m.group(0).split())[:70])
     pos = m.end()
 out.append(css[pos:])
@@ -142,10 +151,27 @@ def twins(sel):
         out = grown
     return out[1:]
 
+# Elementor renders a heading as <div class="... t-h2"><h2 class="elementor-heading-title">,
+# so any <b>, <span> or other inline tag the static page had inside that heading ends up a
+# GRANDCHILD of the box our classes land on. The reset gives the inner box display:contents,
+# which hides it from layout but not from selectors, so a rule that asks for a direct child
+# ("li:has(> b)") stops matching. Relax that one step: ask for a descendant instead.
+HAS_CHILD = re.compile(r':has\(\s*>\s*('
+                       r'b|strong|em|i|u|s|small|span|mark|sup|sub|code|abbr|time|br'
+                       r')(?![\w-])')
+
+def reach_through(sel):
+    """A twin that reaches past the box Elementor puts around a heading's own text."""
+    out = HAS_CHILD.sub(lambda m: ':has(' + m.group(1), sel)
+    return [out] if out != sel else []
+
 def widen(sellist):
     parts, extra = [p.strip() for p in sellist.split(',')], []
     for p in parts:
         extra += twins(p)
+        extra += reach_through(p)
+        for t in twins(p):
+            extra += reach_through(t)
     # keep it sane: a selector naming many lost tags would explode
     if len(extra) > 24:
         extra = extra[:24]

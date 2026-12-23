@@ -442,7 +442,7 @@ ul.ticks li::before{content:"";flex:none;width:19px;height:19px;margin-top:2px;b
 .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .f{display:flex;flex-direction:column;gap:6px}
 .f--full{grid-column:1/-1}
-.f label{font-size:13px;font-weight:600}
+.f label{font-size:13px;font-weight:600;line-height:inherit}/* line-height stated on purpose: Elementor's reset.css has label{line-height:1} and this sheet would otherwise never say otherwise */
 .f input,.f select,.f textarea{
   font:inherit;font-size:14.5px;padding:11px 13px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);
   transition:border-color .2s,box-shadow .2s}
