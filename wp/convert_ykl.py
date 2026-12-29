@@ -231,6 +231,14 @@ PAGES = [
     ('about',    'about.html'),
     ('services', 'services.html'),
     ('contact',  'contact.html'),
+    # The six area pages. Layout B: hero, article plus the sidebar, service
+    # cards, FAQ, closing CTA - no five-steps block.
+    ('area-bangsar-south', 'apple-repair-bangsar-south.html'),
+    ('area-petaling-jaya', 'apple-repair-petaling-jaya.html'),
+    ('area-mont-kiara',    'apple-repair-mont-kiara.html'),
+    ('area-kuala-lumpur',  'apple-repair-kuala-lumpur.html'),
+    ('area-publika',       'apple-repair-publika.html'),
+    ('area-ampang',        'apple-repair-ampang.html'),
 ]
 for name, filename in PAGES:
     page = load(filename)

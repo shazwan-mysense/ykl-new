@@ -279,14 +279,22 @@ built = re.sub(r'\x00C(\d+)\x00', lambda m: _comments[int(m.group(1))], built)
 
 io.open(OUT, 'w', encoding='utf-8').write(built)
 
-# The converter's inline-style classes need the same lift, or Elementor's
-# (0,4,0) rules beat them too. Build the single file the staging site gets.
+# The converter's inline-style classes need MORE than the same lift. On the
+# static page these were style="..." attributes, which beat every rule in a
+# stylesheet. Turned into a class and doubled like the rest, .ys46.ys46 is
+# (1,2,0) - and it lost to the design's own .abox.abox ul at (1,2,1), so a
+# sidebar list came out 8px short on every page that has one. The widest real
+# selector in the sheet carries four classes, so five wins outright without
+# reaching for !important, which would also beat the design's !important rules
+# and an inline style does not do that.
+INLINE_LIFT = 5
 INL = os.path.join(HERE, 'inline-styles.css')
 if os.path.exists(INL):
     inl = io.open(INL, encoding='utf-8').read()
     ic = []
     inl = re.sub(r'/\*.*?\*/', lambda m: (ic.append(m.group(0)), '\x00C%d\x00' % (len(ic) - 1))[1], inl, flags=re.S)
     inl = scope_sheet(inl)
+    inl = re.sub(r'(\.ys\d+)\1', lambda m: m.group(1) * INLINE_LIFT, inl)
     inl = re.sub(r'\x00C(\d+)\x00', lambda m: ic[int(m.group(1))], inl)
     io.open(os.path.join(HERE, 'wp-site.css'), 'w', encoding='utf-8').write(built + '\n' + inl)
     print('wp/wp-site.css:', len(built) + 1 + len(inl), 'bytes')
